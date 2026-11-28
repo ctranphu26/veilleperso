@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:04:35.418Z",
+  "generatedAt": "2026-11-28T23:22:49.082Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,22 @@
   "count": 35,
   "items": [
     {
+      "id": "abenmic",
+      "title": "L’OTAN face à la multiplication des violations de son espace aérien par la Russie",
+      "summary": "L’ESSENTIEL Depuis le début de l’invasion à grande échelle de l’Ukraine en 2022, le nombre et la gravité des violations de l’espace aérien de l’OTAN attribuées à la Russie ont augmenté chaque année. En 2026, ces incidents ont atteint un niveau inédit, révélant une pression croissante sur les défenses de l’Alliance, y c",
+      "link": "https://theconversation.com/lotan-face-a-la-multiplication-des-violations-de-son-espace-aerien-par-la-russie-297797",
+      "image": "https://counter.theconversation.com/content/297797/count.gif",
+      "publishedAt": "2026-11-28T22:18:01.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 79,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "a8ea845",
       "title": "Faut-il renoncer à l’IA pour être un « bon élève » ?",
       "summary": "L’ESSENTIEL Dès la classe de cinquième, plus de la moitié des élèves auraient déjà utilisé l’intelligence artificielle pour leurs devoirs. Si certains y voient un appui pour comprendre un cours, d’autres se méfient des résultats de l’IA sur leur travail. Loin de plébisciter ou de condamner un outil, le rôle de l’école ",
@@ -135,7 +151,7 @@
       ],
       "relevance": 87,
       "relevanceLevel": "haute",
-      "urgency": 82,
+      "urgency": 74,
       "urgencyLevel": "haute"
     },
     {
@@ -154,7 +170,7 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 82,
+      "urgency": 74,
       "urgencyLevel": "haute"
     },
     {
@@ -170,7 +186,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 82,
+      "urgency": 74,
       "urgencyLevel": "haute"
     },
     {
@@ -188,8 +204,8 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 72,
-      "urgencyLevel": "haute"
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a8ze8ec",
@@ -204,8 +220,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 72,
-      "urgencyLevel": "haute"
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "az2shab",
@@ -220,8 +236,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 72,
-      "urgencyLevel": "haute"
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a3ye4tp",
@@ -236,8 +252,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 72,
-      "urgencyLevel": "haute"
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a8edxvl",
@@ -254,8 +270,8 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 63,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ao9gtfg",
@@ -270,7 +286,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 69,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -288,7 +304,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 62,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -306,7 +322,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 59,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -324,7 +340,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 59,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -340,7 +356,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 55,
+      "urgency": 49,
       "urgencyLevel": "moyenne"
     },
     {
@@ -356,7 +372,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 53,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -374,7 +390,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 52,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -390,7 +406,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 52,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -406,23 +422,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 52,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "az04re5",
-      "title": "What Cop31 tells us about small island states’ leadership in the global climate debate",
-      "summary": "KEY TAKEAWAYS Cop31 highlighted how, even though small island developing states’ climate leadership faces growing challenges, its influence is evolving. Two-speed multilateralism offers new opportunities but also creates risks. Pacific leadership on climate issues is visible through coordinated diplomatic positions, ef",
-      "link": "https://theconversation.com/what-cop31-tells-us-about-small-island-states-leadership-in-the-global-climate-debate-297568",
-      "image": "https://images.theconversation.com/files/774359/original/file-20261125-63-pv6hyi.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-11-27T07:39:37.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -440,7 +440,23 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 50,
+      "urgency": 45,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "az04re5",
+      "title": "What Cop31 tells us about small island states’ leadership in the global climate debate",
+      "summary": "KEY TAKEAWAYS Cop31 highlighted how, even though small island developing states’ climate leadership faces growing challenges, its influence is evolving. Two-speed multilateralism offers new opportunities but also creates risks. Pacific leadership on climate issues is visible through coordinated diplomatic positions, ef",
+      "link": "https://theconversation.com/what-cop31-tells-us-about-small-island-states-leadership-in-the-global-climate-debate-297568",
+      "image": "https://images.theconversation.com/files/774359/original/file-20261125-63-pv6hyi.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-11-27T07:39:37.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -458,7 +474,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 49,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -476,7 +492,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 49,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -492,7 +508,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 49,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -508,7 +524,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 49,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -527,8 +543,8 @@
       ],
       "relevance": 83,
       "relevanceLevel": "haute",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a3o5gf",
@@ -546,8 +562,8 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "aoqomyd",
@@ -562,8 +578,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "ai9tge6",
@@ -578,8 +594,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a2kheou",
@@ -594,7 +610,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 39,
+      "urgency": 36,
       "urgencyLevel": "basse"
     },
     {
@@ -610,7 +626,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -628,7 +644,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -646,7 +662,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -662,7 +678,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -678,7 +694,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -694,23 +710,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "ahtr6o6",
-      "title": "Pourquoi certains pays réussissent-ils mieux leur transition énergétique que d’autres ?",
-      "summary": "La transition énergétique est souvent présentée comme une affaire de technologies, de réglementations ou de financements. Pourtant, un facteur plus discret pourrait expliquer pourquoi certains pays avancent plus vite que d’autres : leur culture nationale. Depuis une quinzaine d’années, les obligations vertes se sont im",
-      "link": "https://theconversation.com/pourquoi-certains-pays-reussissent-ils-mieux-leur-transition-energetique-que-dautres-294223",
-      "image": "https://counter.theconversation.com/content/294223/count.gif",
-      "publishedAt": "2026-11-25T16:13:43.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     }
   ]
