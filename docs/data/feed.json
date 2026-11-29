@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:44:15.385Z",
+  "generatedAt": "2026-11-29T15:05:16.814Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,72 @@
   "count": 35,
   "items": [
     {
+      "id": "akremxi",
+      "title": "Au fondement du vote d’extrême droite, une hiérarchie raciale qui structure les sociétés",
+      "summary": "Abdellali Hajjat est l’auteur de Sociologie des racismes (Armand Colin, 2026). Il analyse la manière dont les groupes sociaux développent des émotions en fonction de leur position dans une hiérarchie ethnique et raciale. Extraits de son ouvrage. Depuis les années 1970, on observe un processus de normalisation (mainstre",
+      "link": "https://theconversation.com/au-fondement-du-vote-dextreme-droite-une-hierarchie-raciale-qui-structure-les-societes-296531",
+      "image": "https://images.theconversation.com/files/773331/original/file-20261120-62-xac1en.jpeg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
+      "publishedAt": "2026-11-29T07:03:40.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "inclusion",
+      "keywords": [
+        "racisme"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 81,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "ax2tqns",
+      "title": "Cet animal est dépourvu de neurones et de muscles, mais il peut tout de même se déplacer, découvrez « Trichoplax »",
+      "summary": "L’ESSENTIEL Certains animaux ne possèdent pas de systèmes nerveux. Trichoplax adhaerens, un petit animal marin est capable d’interagir finement avec son environnement sans avoir besoin de neurones. Mieux connaître Trichoplax pourrait nous permettre de comprendre les stratégies que les premiers animaux ont utilisées pou",
+      "link": "https://theconversation.com/cet-animal-est-depourvu-de-neurones-et-de-muscles-mais-il-peut-tout-de-meme-se-deplacer-decouvrez-trichoplax-291902",
+      "image": "https://counter.theconversation.com/content/291902/count.gif",
+      "publishedAt": "2026-11-29T07:04:31.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "akp0oyx",
+      "title": "Maladie de Lyme : la seconde génération de vaccins est en route",
+      "summary": "L’ESSENTIEL : À la fin des années 1990, le LYMErix, un vaccin contre la maladie de Lyme, a été retiré du marché sans réelle justification sanitaire ; Près de trois décennies plus tard, un nouveau vaccin pourrait enfin bientôt voir le jour, et d’autres approches préventives sont aussi en cours de développement ; Comme l",
+      "link": "https://theconversation.com/maladie-de-lyme-la-seconde-generation-de-vaccins-est-en-route-290706",
+      "image": "https://counter.theconversation.com/content/290706/count.gif",
+      "publishedAt": "2026-11-29T07:04:00.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "addwriy",
+      "title": "Psychologie des mobilisations : ce qui pousse des manifestants à se tourner vers la violence",
+      "summary": "L’ESSENTIEL S’engager dans des actions collectives dépend de facteurs psychologiques, comme la perception de l’injustice. Mais peut-on discerner des éléments de contexte qui génèrent un passage à la violence ? La recherche invite à considérer les actions collectives selon un répertoire flexible plutôt que comme des cat",
+      "link": "https://theconversation.com/psychologie-des-mobilisations-ce-qui-pousse-des-manifestants-a-se-tourner-vers-la-violence-297577",
+      "image": "https://counter.theconversation.com/content/297577/count.gif",
+      "publishedAt": "2026-11-29T07:03:13.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "abenmic",
       "title": "L’OTAN face à la multiplication des violations de son espace aérien par la Russie",
       "summary": "L’ESSENTIEL Depuis le début de l’invasion à grande échelle de l’Ukraine en 2022, le nombre et la gravité des violations de l’espace aérien de l’OTAN attribuées à la Russie ont augmenté chaque année. En 2026, ces incidents ont atteint un niveau inédit, révélant une pression croissante sur les défenses de l’Alliance, y c",
@@ -131,8 +197,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 72,
-      "urgencyLevel": "haute"
+      "urgency": 63,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a8ea845",
@@ -151,7 +217,7 @@
       ],
       "relevance": 87,
       "relevanceLevel": "haute",
-      "urgency": 68,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -170,7 +236,7 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 68,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -186,7 +252,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 68,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -204,7 +270,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -222,7 +288,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -238,7 +304,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -254,7 +320,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -270,7 +336,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -286,7 +352,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 49,
       "urgencyLevel": "moyenne"
     },
     {
@@ -304,7 +370,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 52,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -322,7 +388,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 50,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -340,7 +406,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 50,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -356,42 +422,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 45,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a2q00ow",
-      "title": "Comment une astuce utilisée en marketing incite les rats à entrer dans les pièges",
-      "summary": "L’ESSENTIEL En Australie, un appât inaccessible devant un tunnel a accru de 83 % les entrées de rats noirs. Emprunté au marketing, cet effet de « leurre fantôme » modifie la façon dont le rongeur évalue les choix disponibles. Sans nouveau modèle de piège, cette méthode peu coûteuse pourrait améliorer la dératisation co",
-      "link": "https://theconversation.com/comment-une-astuce-utilisee-en-marketing-incite-les-rats-a-entrer-dans-les-pieges-297752",
-      "image": "https://counter.theconversation.com/content/297752/count.gif",
-      "publishedAt": "2026-11-27T10:39:59.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 43,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "agm25b7",
-      "title": "Le journalisme scientifique est-il en train de mourir ? Ce qu’enseigne le « krach » de 1986",
-      "summary": "Un kiosque à journaux à New York en 2008. Aux États-Unis, la presse écrite généraliste et scientifique subit depuis plusieurs décennies l’érosion de la diffusion papier. Ray Dehler via Wikimedia Commons, CC BY L’ESSENTIEL Aux États-Unis, seuls 11 des 29 grands magazines de vulgarisation scientifique créés depuis le XIX",
-      "link": "https://theconversation.com/le-journalisme-scientifique-est-il-en-train-de-mourir-ce-quenseigne-le-krach-de-1986-297750",
-      "image": "https://images.theconversation.com/files/774677/original/file-20261127-62-gr39yw.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C3888%2C2592&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-11-27T09:14:56.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "journalisme"
-      ],
-      "relevance": 73,
-      "relevanceLevel": "haute",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 39,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a5e4gyl",
@@ -408,8 +440,42 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 38,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "a2q00ow",
+      "title": "Comment une astuce utilisée en marketing incite les rats à entrer dans les pièges",
+      "summary": "L’ESSENTIEL En Australie, un appât inaccessible devant un tunnel a accru de 83 % les entrées de rats noirs. Emprunté au marketing, cet effet de « leurre fantôme » modifie la façon dont le rongeur évalue les choix disponibles. Sans nouveau modèle de piège, cette méthode peu coûteuse pourrait améliorer la dératisation co",
+      "link": "https://theconversation.com/comment-une-astuce-utilisee-en-marketing-incite-les-rats-a-entrer-dans-les-pieges-297752",
+      "image": "https://counter.theconversation.com/content/297752/count.gif",
+      "publishedAt": "2026-11-27T10:39:59.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 38,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "agm25b7",
+      "title": "Le journalisme scientifique est-il en train de mourir ? Ce qu’enseigne le « krach » de 1986",
+      "summary": "Un kiosque à journaux à New York en 2008. Aux États-Unis, la presse écrite généraliste et scientifique subit depuis plusieurs décennies l’érosion de la diffusion papier. Ray Dehler via Wikimedia Commons, CC BY L’ESSENTIEL Aux États-Unis, seuls 11 des 29 grands magazines de vulgarisation scientifique créés depuis le XIX",
+      "link": "https://theconversation.com/le-journalisme-scientifique-est-il-en-train-de-mourir-ce-quenseigne-le-krach-de-1986-297750",
+      "image": "https://images.theconversation.com/files/774677/original/file-20261127-62-gr39yw.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C3888%2C2592&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-11-27T09:14:56.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "journalisme"
+      ],
+      "relevance": 73,
+      "relevanceLevel": "haute",
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "acqz2da",
@@ -424,8 +490,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a8l4xfm",
@@ -440,8 +506,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "az04re5",
@@ -456,8 +522,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "ajbs1rw",
@@ -474,8 +540,8 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 35,
+      "urgencyLevel": "basse"
     },
     {
       "id": "af74tzb",
@@ -492,8 +558,8 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 35,
+      "urgencyLevel": "basse"
     },
     {
       "id": "aszroro",
@@ -508,8 +574,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 35,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a14jllx",
@@ -524,8 +590,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 35,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a2kheou",
@@ -540,7 +606,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 34,
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -559,7 +625,7 @@
       ],
       "relevance": 83,
       "relevanceLevel": "haute",
-      "urgency": 33,
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -578,7 +644,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 33,
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -594,7 +660,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -610,7 +676,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -626,43 +692,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 31,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a7yz24t",
-      "title": "Santé mentale : entre le généraliste et l’hôpital, le chaînon manquant",
-      "summary": "L’ESSENTIEL En santé mentale, on déplore un manque de liens entre médecins généralistes, psychiatres, psychologues, centres médico-psychologiques et hôpitaux. Il manque un niveau de soins pour une prise en charge réellement coordonnée dans les situations qui ne relèvent pas de l’hôpital. Les centres de santé, ou d’autr",
-      "link": "https://theconversation.com/sante-mentale-entre-le-generaliste-et-lhopital-le-chainon-manquant-296613",
-      "image": "https://counter.theconversation.com/content/296613/count.gif",
-      "publishedAt": "2026-11-25T16:17:50.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [
-        "élève"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 24,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "avjn0px",
-      "title": "Émilie König : ce que révèlent des entretiens menés avant le départ de la djihadiste française pour la Syrie",
-      "summary": "L’ESSENTIEL Le procès d’Émilie König se tiendra du 26 au 30 novembre à Paris. Cette figure française de l’État islamique en Syrie est jugée pour association de malfaiteurs terroriste criminelle. Cette mère de deux enfants, issue d’une famille bretonne sans lien avec l’islam, a subi de nombreuses violences et une profon",
-      "link": "https://theconversation.com/emilie-konig-ce-que-revelent-des-entretiens-menes-avant-le-depart-de-la-djihadiste-francaise-pour-la-syrie-296189",
-      "image": "https://images.theconversation.com/files/772392/original/file-20261117-64-7arrtx.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-11-25T16:17:27.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "inclusion",
-      "keywords": [
-        "violences"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 24,
+      "urgency": 27,
       "urgencyLevel": "basse"
     },
     {
@@ -678,39 +708,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 24,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "ao6qktx",
-      "title": "Les Français ont globalement confiance en la science, mais il reste du travail pour en faire un bien commun",
-      "summary": "L’ESSENTIEL À 86,3 %, les Français déclarent faire confiance à la science selon la 9ᵉ vague de l’enquête « Les Français et la science ». Derrière ce chiffre flatteur se cachent des problèmes qu’il faudra résoudre pour faire de la science un bien commun à toute la société. Focus sur six chantiers à mener. Créée au début",
-      "link": "https://theconversation.com/les-francais-ont-globalement-confiance-en-la-science-mais-il-reste-du-travail-pour-en-faire-un-bien-commun-297180",
-      "image": "https://counter.theconversation.com/content/297180/count.gif",
-      "publishedAt": "2026-11-25T16:18:14.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 24,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a13wswb",
-      "title": "De la promesse de rédemption au complotisme : les ressorts de la gouvernance autoritaire de Kaïs Saïed en Tunisie",
-      "summary": "L’ESSENTIEL Depuis son élection en 2019, Kaïs Saïed promet de rendre au peuple tunisien sa souveraineté en démantelant les institutions existantes. Après le coup de force de 2021 et la présidentielle de 2024, son discours messianique a progressivement cédé la place à un complotisme omniprésent. En désignant des ennemis",
-      "link": "https://theconversation.com/de-la-promesse-de-redemption-au-complotisme-les-ressorts-de-la-gouvernance-autoritaire-de-ka-s-sa-ed-en-tunisie-295695",
-      "image": "https://counter.theconversation.com/content/295695/count.gif",
-      "publishedAt": "2026-11-25T16:16:53.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 24,
+      "urgency": 21,
       "urgencyLevel": "basse"
     }
   ]
