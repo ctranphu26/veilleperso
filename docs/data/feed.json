@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:22:49.082Z",
+  "generatedAt": "2026-11-29T05:44:15.385Z",
   "themes": [
     {
       "id": "education-medias",
@@ -131,7 +131,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 79,
+      "urgency": 72,
       "urgencyLevel": "haute"
     },
     {
@@ -151,8 +151,8 @@
       ],
       "relevance": 87,
       "relevanceLevel": "haute",
-      "urgency": 74,
-      "urgencyLevel": "haute"
+      "urgency": 68,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "alnkusa",
@@ -170,8 +170,8 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 74,
-      "urgencyLevel": "haute"
+      "urgency": 68,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "asdqc1r",
@@ -186,8 +186,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 74,
-      "urgencyLevel": "haute"
+      "urgency": 68,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ag4tane",
@@ -204,55 +204,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 64,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a8ze8ec",
-      "title": "Et si un champignon de Tchernobyl aidait un jour à détruire pesticides et agents innervants ?",
-      "summary": "À Tchernobyl, en Ukraine, le nouveau sarcophage recouvre le réacteur 4 de l’ancienne centrale, dont des moisissures noires gravissent les murs. Omar David Sandoval Sida via Wikimedia Commons, CC BY L’ESSENTIEL L’allomélanine, pigment que l’on retrouve dans des champignons qui poussent à Tchernobyl (Ukraine), agit comme",
-      "link": "https://theconversation.com/et-si-un-champignon-de-tchernobyl-aidait-un-jour-a-detruire-pesticides-et-agents-innervants-297753",
-      "image": "https://images.theconversation.com/files/774704/original/file-20261127-62-y7awqp.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C6000%2C4000&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-11-28T07:43:33.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 64,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "az2shab",
-      "title": "La rémunération des mineurs de bitcoin ne se fera plus en bitcoin",
-      "summary": "L’ESSENTIEL Les mineurs, ou miner, rassemblent et valident les transactions entre différents utilisateurs de cryptomonnaie, notamment le bitcoin. En échange, ils perçoivent une commission, à la fois en bitcoins nouvellement créés et en frais payés par les utilisateurs. Le hic : les frais payés par les utilisateurs de b",
-      "link": "https://theconversation.com/la-remuneration-des-mineurs-de-bitcoin-ne-se-fera-plus-en-bitcoin-288224",
-      "image": "https://images.theconversation.com/files/755532/original/file-20260822-50-xeko1k.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-11-28T07:41:18.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 64,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a3ye4tp",
-      "title": "Le renforcement d’une base industrielle de technologie de défense européenne : l’angle mort des structures de financement",
-      "summary": "L’ESSENTIEL Le succès, ou l’échec, de la future base industrielle de technologie de défense (BITD) européenne repose en bonne partie sur les solutions de financement de cet effort. Cet enjeu est d’autant plus important qu’il s’agit aussi de rattraper vingt ans de sous-investissement. À l’échelle européenne, la difficul",
-      "link": "https://theconversation.com/le-renforcement-dune-base-industrielle-de-technologie-de-defense-europeenne-langle-mort-des-structures-de-financement-294200",
-      "image": "https://counter.theconversation.com/content/294200/count.gif",
-      "publishedAt": "2026-11-28T07:39:47.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -270,7 +222,55 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 63,
+      "urgency": 58,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a8ze8ec",
+      "title": "Et si un champignon de Tchernobyl aidait un jour à détruire pesticides et agents innervants ?",
+      "summary": "À Tchernobyl, en Ukraine, le nouveau sarcophage recouvre le réacteur 4 de l’ancienne centrale, dont des moisissures noires gravissent les murs. Omar David Sandoval Sida via Wikimedia Commons, CC BY L’ESSENTIEL L’allomélanine, pigment que l’on retrouve dans des champignons qui poussent à Tchernobyl (Ukraine), agit comme",
+      "link": "https://theconversation.com/et-si-un-champignon-de-tchernobyl-aidait-un-jour-a-detruire-pesticides-et-agents-innervants-297753",
+      "image": "https://images.theconversation.com/files/774704/original/file-20261127-62-y7awqp.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C6000%2C4000&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-11-28T07:43:33.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 58,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "az2shab",
+      "title": "La rémunération des mineurs de bitcoin ne se fera plus en bitcoin",
+      "summary": "L’ESSENTIEL Les mineurs, ou miner, rassemblent et valident les transactions entre différents utilisateurs de cryptomonnaie, notamment le bitcoin. En échange, ils perçoivent une commission, à la fois en bitcoins nouvellement créés et en frais payés par les utilisateurs. Le hic : les frais payés par les utilisateurs de b",
+      "link": "https://theconversation.com/la-remuneration-des-mineurs-de-bitcoin-ne-se-fera-plus-en-bitcoin-288224",
+      "image": "https://images.theconversation.com/files/755532/original/file-20260822-50-xeko1k.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-11-28T07:41:18.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 58,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a3ye4tp",
+      "title": "Le renforcement d’une base industrielle de technologie de défense européenne : l’angle mort des structures de financement",
+      "summary": "L’ESSENTIEL Le succès, ou l’échec, de la future base industrielle de technologie de défense (BITD) européenne repose en bonne partie sur les solutions de financement de cet effort. Cet enjeu est d’autant plus important qu’il s’agit aussi de rattraper vingt ans de sous-investissement. À l’échelle européenne, la difficul",
+      "link": "https://theconversation.com/le-renforcement-dune-base-industrielle-de-technologie-de-defense-europeenne-langle-mort-des-structures-de-financement-294200",
+      "image": "https://counter.theconversation.com/content/294200/count.gif",
+      "publishedAt": "2026-11-28T07:39:47.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -286,7 +286,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -304,7 +304,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 56,
+      "urgency": 52,
       "urgencyLevel": "moyenne"
     },
     {
@@ -322,7 +322,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 54,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -340,7 +340,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 54,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -356,7 +356,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 49,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -372,7 +372,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -390,39 +390,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "acqz2da",
-      "title": "Hongrie, Serbie : pourquoi jouer l’Est contre l’Ouest pourrait ne plus rapporter aux petits États européens",
-      "summary": "Les États d’Europe centrale et orientale et des Balkans ont vu leur poids et leur influence augmenter nettement dans la dynamique interne de l’UE à 27, mais ils s’efforcent aussi de protéger leurs liens économiques avec la Chine et la Russie. iunewind/Shutterstock L’ESSENTIEL La Hongrie et la Serbie ont longtemps culti",
-      "link": "https://theconversation.com/hongrie-serbie-pourquoi-jouer-lest-contre-louest-pourrait-ne-plus-rapporter-aux-petits-etats-europeens-297251",
-      "image": "https://images.theconversation.com/files/773406/original/file-20261117-64-l95m3i.jpg?ixlib=rb-4.1.1&amp;rect=224%2C0%2C5251%2C3500&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-11-27T09:17:37.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a8l4xfm",
-      "title": "Pourquoi faire confiance à la science n’empêche pas de croire aux théories du complot",
-      "summary": "Lors de la deuxième Marche pour la science à Portland, dans l’Oregon, des manifestants défendent la recherche en 2018. Png Studio Photography/Shutterstock L’ESSENTIEL Selon une étude sur 843 résidents états-uniens, se représenter le progrès scientifique comme l’œuvre de « génies solitaires » favorise l’adhésion aux thé",
-      "link": "https://theconversation.com/pourquoi-faire-confiance-a-la-science-nempeche-pas-de-croire-aux-theories-du-complot-297664",
-      "image": "https://images.theconversation.com/files/774472/original/file-20260716-57-vk93h5.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C4742%2C3161&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-11-27T09:14:30.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
@@ -440,7 +408,39 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 45,
+      "urgency": 42,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "acqz2da",
+      "title": "Hongrie, Serbie : pourquoi jouer l’Est contre l’Ouest pourrait ne plus rapporter aux petits États européens",
+      "summary": "Les États d’Europe centrale et orientale et des Balkans ont vu leur poids et leur influence augmenter nettement dans la dynamique interne de l’UE à 27, mais ils s’efforcent aussi de protéger leurs liens économiques avec la Chine et la Russie. iunewind/Shutterstock L’ESSENTIEL La Hongrie et la Serbie ont longtemps culti",
+      "link": "https://theconversation.com/hongrie-serbie-pourquoi-jouer-lest-contre-louest-pourrait-ne-plus-rapporter-aux-petits-etats-europeens-297251",
+      "image": "https://images.theconversation.com/files/773406/original/file-20261117-64-l95m3i.jpg?ixlib=rb-4.1.1&amp;rect=224%2C0%2C5251%2C3500&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-11-27T09:17:37.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 42,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a8l4xfm",
+      "title": "Pourquoi faire confiance à la science n’empêche pas de croire aux théories du complot",
+      "summary": "Lors de la deuxième Marche pour la science à Portland, dans l’Oregon, des manifestants défendent la recherche en 2018. Png Studio Photography/Shutterstock L’ESSENTIEL Selon une étude sur 843 résidents états-uniens, se représenter le progrès scientifique comme l’œuvre de « génies solitaires » favorise l’adhésion aux thé",
+      "link": "https://theconversation.com/pourquoi-faire-confiance-a-la-science-nempeche-pas-de-croire-aux-theories-du-complot-297664",
+      "image": "https://images.theconversation.com/files/774472/original/file-20260716-57-vk93h5.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C4742%2C3161&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-11-27T09:14:30.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
@@ -456,7 +456,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 45,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -474,7 +474,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 44,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -492,7 +492,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 44,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -508,7 +508,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 44,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -524,8 +524,24 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 44,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a2kheou",
+      "title": "Is AI-assisted thinking devaluing business degrees?",
+      "summary": "As AI models improve, high-quality knowledge is becoming easier to access. A degree therefore has to certify something more durable than the ability to retrieve knowledge or produce a plausible answer. It must show that a student can exercise judgement, make decisions and defend them. Since mid-September, high-school s",
+      "link": "https://theconversation.com/is-ai-assisted-thinking-devaluing-business-degrees-297066",
+      "image": "https://images.theconversation.com/files/653322/original/file-20250305-56-uw659u.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
+      "publishedAt": "2026-11-25T16:18:39.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 34,
+      "urgencyLevel": "basse"
     },
     {
       "id": "ajesh99",
@@ -543,7 +559,7 @@
       ],
       "relevance": 83,
       "relevanceLevel": "haute",
-      "urgency": 36,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -562,7 +578,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 36,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -578,7 +594,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 36,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -594,23 +610,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 36,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a2kheou",
-      "title": "Is AI-assisted thinking devaluing business degrees?",
-      "summary": "As AI models improve, high-quality knowledge is becoming easier to access. A degree therefore has to certify something more durable than the ability to retrieve knowledge or produce a plausible answer. It must show that a student can exercise judgement, make decisions and defend them. Since mid-September, high-school s",
-      "link": "https://theconversation.com/is-ai-assisted-thinking-devaluing-business-degrees-297066",
-      "image": "https://images.theconversation.com/files/653322/original/file-20250305-56-uw659u.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
-      "publishedAt": "2026-11-25T16:18:39.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 36,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -626,7 +626,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -644,7 +644,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 26,
+      "urgency": 24,
       "urgencyLevel": "basse"
     },
     {
@@ -662,7 +662,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 26,
+      "urgency": 24,
       "urgencyLevel": "basse"
     },
     {
@@ -678,7 +678,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 26,
+      "urgency": 24,
       "urgencyLevel": "basse"
     },
     {
@@ -694,7 +694,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 26,
+      "urgency": 24,
       "urgencyLevel": "basse"
     },
     {
@@ -710,7 +710,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 26,
+      "urgency": 24,
       "urgencyLevel": "basse"
     }
   ]
