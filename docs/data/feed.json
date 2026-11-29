@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:05:16.814Z",
+  "generatedAt": "2026-11-29T23:42:47.760Z",
   "themes": [
     {
       "id": "education-medias",
@@ -133,7 +133,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 81,
+      "urgency": 73,
       "urgencyLevel": "haute"
     },
     {
@@ -149,8 +149,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 63,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "akp0oyx",
@@ -165,8 +165,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 63,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "addwriy",
@@ -181,8 +181,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 63,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "abenmic",
@@ -197,7 +197,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 63,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -217,7 +217,7 @@
       ],
       "relevance": 87,
       "relevanceLevel": "haute",
-      "urgency": 61,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -236,7 +236,7 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -252,7 +252,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -270,7 +270,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 51,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -288,7 +288,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 51,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -304,7 +304,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -320,7 +320,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -336,23 +336,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ao9gtfg",
-      "title": "Salaires : huit syndicats appellent à une nouvelle mobilisation le 1er décembre",
-      "summary": "Les huit organisations syndicales de la fonction publique appellent à une nouvelle journée de mobilisation le mardi 1er décembre. CGT, FO, CFDT, UNSA, FSU, Solidaires, CFE-CGC et FA-FP réclament une L’article Salaires : huit syndicats appellent à une nouvelle mobilisation le 1er décembre est apparu en premier sur Le Ca",
-      "link": "https://www.cafepedagogique.net/2026/11/28/salaires-huit-syndicats-appellent-a-une-nouvelle-mobilisation-le-1er-decembre/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/greve-1er-decembre-300x176.png",
-      "publishedAt": "2026-11-28T04:27:31.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 49,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -370,7 +354,23 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 47,
+      "urgency": 43,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ao9gtfg",
+      "title": "Salaires : huit syndicats appellent à une nouvelle mobilisation le 1er décembre",
+      "summary": "Les huit organisations syndicales de la fonction publique appellent à une nouvelle journée de mobilisation le mardi 1er décembre. CGT, FO, CFDT, UNSA, FSU, Solidaires, CFE-CGC et FA-FP réclament une L’article Salaires : huit syndicats appellent à une nouvelle mobilisation le 1er décembre est apparu en premier sur Le Ca",
+      "link": "https://www.cafepedagogique.net/2026/11/28/salaires-huit-syndicats-appellent-a-une-nouvelle-mobilisation-le-1er-decembre/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/greve-1er-decembre-300x176.png",
+      "publishedAt": "2026-11-28T04:27:31.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -388,7 +388,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 45,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -406,24 +406,8 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 45,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "at76f7t",
-      "title": "« Le Journal d’un prisonnier » de Nicolas Sarkozy, un tour de passe-passe rhétorique ?",
-      "summary": "L’ESSENTIEL L’ancien chef de l’État a été condamné, en 2025, à cinq ans d’emprisonnement pour association de malfaiteurs – il est en effet soupçonné de financement illégal de sa campagne présidentielle de 2007 par le régime de Mouammar Kadhafi. Ayant fait appel de cette condamnation, il n’a passé qu’une vingtaine de jo",
-      "link": "https://theconversation.com/le-journal-dun-prisonnier-de-nicolas-sarkozy-un-tour-de-passe-passe-rhetorique-297415",
-      "image": "https://counter.theconversation.com/content/297415/count.gif",
-      "publishedAt": "2026-11-27T12:51:40.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 39,
-      "urgencyLevel": "basse"
     },
     {
       "id": "a5e4gyl",
@@ -440,23 +424,23 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 35,
       "urgencyLevel": "basse"
     },
     {
-      "id": "a2q00ow",
-      "title": "Comment une astuce utilisée en marketing incite les rats à entrer dans les pièges",
-      "summary": "L’ESSENTIEL En Australie, un appât inaccessible devant un tunnel a accru de 83 % les entrées de rats noirs. Emprunté au marketing, cet effet de « leurre fantôme » modifie la façon dont le rongeur évalue les choix disponibles. Sans nouveau modèle de piège, cette méthode peu coûteuse pourrait améliorer la dératisation co",
-      "link": "https://theconversation.com/comment-une-astuce-utilisee-en-marketing-incite-les-rats-a-entrer-dans-les-pieges-297752",
-      "image": "https://counter.theconversation.com/content/297752/count.gif",
-      "publishedAt": "2026-11-27T10:39:59.000Z",
+      "id": "at76f7t",
+      "title": "« Le Journal d’un prisonnier » de Nicolas Sarkozy, un tour de passe-passe rhétorique ?",
+      "summary": "L’ESSENTIEL L’ancien chef de l’État a été condamné, en 2025, à cinq ans d’emprisonnement pour association de malfaiteurs – il est en effet soupçonné de financement illégal de sa campagne présidentielle de 2007 par le régime de Mouammar Kadhafi. Ayant fait appel de cette condamnation, il n’a passé qu’une vingtaine de jo",
+      "link": "https://theconversation.com/le-journal-dun-prisonnier-de-nicolas-sarkozy-un-tour-de-passe-passe-rhetorique-297415",
+      "image": "https://counter.theconversation.com/content/297415/count.gif",
+      "publishedAt": "2026-11-27T12:51:40.000Z",
       "source": "The Conversation (FR)",
       "sourceId": "the-conversation-fr",
       "themeId": "enseignement",
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 35,
       "urgencyLevel": "basse"
     },
     {
@@ -474,7 +458,23 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 37,
+      "urgency": 33,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "a2q00ow",
+      "title": "Comment une astuce utilisée en marketing incite les rats à entrer dans les pièges",
+      "summary": "L’ESSENTIEL En Australie, un appât inaccessible devant un tunnel a accru de 83 % les entrées de rats noirs. Emprunté au marketing, cet effet de « leurre fantôme » modifie la façon dont le rongeur évalue les choix disponibles. Sans nouveau modèle de piège, cette méthode peu coûteuse pourrait améliorer la dératisation co",
+      "link": "https://theconversation.com/comment-une-astuce-utilisee-en-marketing-incite-les-rats-a-entrer-dans-les-pieges-297752",
+      "image": "https://counter.theconversation.com/content/297752/count.gif",
+      "publishedAt": "2026-11-27T10:39:59.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -490,7 +490,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -506,7 +506,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -522,7 +522,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 36,
+      "urgency": 32,
       "urgencyLevel": "basse"
     },
     {
@@ -540,7 +540,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 35,
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -558,7 +558,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 35,
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -574,7 +574,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 35,
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -590,7 +590,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 35,
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -606,7 +606,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 31,
+      "urgency": 28,
       "urgencyLevel": "basse"
     },
     {
@@ -625,7 +625,7 @@
       ],
       "relevance": 83,
       "relevanceLevel": "haute",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -644,7 +644,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -660,7 +660,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -676,7 +676,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -692,7 +692,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 27,
+      "urgency": 24,
       "urgencyLevel": "basse"
     },
     {
@@ -708,7 +708,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 21,
+      "urgency": 18,
       "urgencyLevel": "basse"
     }
   ]
