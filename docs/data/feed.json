@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:17:12.762Z",
+  "generatedAt": "2026-12-04T07:31:27.770Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,184 +119,338 @@
   "count": 35,
   "items": [
     {
-      "id": "azeh9m9",
-      "title": "Violences policières au lycée Hélène-Boucher (Paris 20) : parents et professeurs dénoncent une stratégie « contre-productive »",
-      "summary": "« On ne peut pas reprendre après autant de violence. » Au lycée Hélène-Boucher (Paris 20e), la police est intervenue mardi 1er décembre dans un contexte de pression pour un retour L’article Violences policières au lycée Hélène-Boucher (Paris 20) : parents et professeurs dénoncent une stratégie « contre-productive » est",
-      "link": "https://www.cafepedagogique.net/2026/12/03/violences-policieres-au-lycee-helene-boucher-paris-20-parents-et-professeurs-denoncent-une-strategie-contre-productive/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Violences-policieres-au-lycee-Helene-Boucher-1-300x225.jpeg",
-      "publishedAt": "2026-12-03T05:00:21.000Z",
+      "id": "av85zfo",
+      "title": "Hélio : Canopé mise sur l’IA pour former les enseignants",
+      "summary": "L’intelligence artificielle au service de la formation continue des enseignants ? Réseau Canopé a présenté Hélio au salon Educatech Expo. Cet agent conversationnel propose des parcours personnalisés à partir d’un L’article Hélio : Canopé mise sur l’IA pour former les enseignants est apparu en premier sur Le Café pédago",
+      "link": "https://www.cafepedagogique.net/2026/12/04/helio-canope-mise-sur-lia-pour-former-les-enseignants/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/samuel-Vitel-225x300.jpeg",
+      "publishedAt": "2026-12-04T04:58:39.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "enseignant",
+        "formation"
+      ],
+      "relevance": 85,
+      "relevanceLevel": "haute",
+      "urgency": 77,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a3kj6uu",
+      "title": "Deux enseignants convoqués à Paris : les syndicats dénoncent une stratégie d’intimidation",
+      "summary": "Un rassemblement s’est tenu devant le rectorat de Paris, jeudi 3 décembre, en soutien à deux professeurs, militants syndicaux, convoqués au rectorat pour « manquement à leurs obligations professionnelles » pendant la L’article Deux enseignants convoqués à Paris : les syndicats dénoncent une stratégie d’intimidation est",
+      "link": "https://www.cafepedagogique.net/2026/12/04/deux-enseignants-convoques-a-paris-les-syndicats-denoncent-une-strategie-dintimidation/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/rectorat-de-Paris-1-300x169.jpg",
+      "publishedAt": "2026-12-04T05:10:36.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "enseignant",
+        "professeur"
+      ],
+      "relevance": 81,
+      "relevanceLevel": "haute",
+      "urgency": 77,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "agsscsu",
+      "title": "Le numérique éducatif n’existe pas encore : à nous de le construire",
+      "summary": "Habiter le numérique, équiper ou éduquer ? « Il n’y a pas encore de numérique éducatif : il y a des outils éducatifs dans un milieu qui ne l’est pas, et des L’article Le numérique éducatif n’existe pas encore : à nous de le construire est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/04/le-numerique-educatif-nexiste-pas-encore-a-nous-de-le-construire/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/FChery-240x300.jpeg",
+      "publishedAt": "2026-12-04T04:45:01.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "numérique éducatif"
+      ],
+      "relevance": 81,
+      "relevanceLevel": "haute",
+      "urgency": 77,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aafym9t",
+      "title": "Histoire-géographie : raconter la guerre au-delà des batailles",
+      "summary": "Et si les élèves racontaient les guerres napoléoniennes autrement ? Au lycée français de Tananarive, à Madagascar, Paul Lorvellec, professeur d’histoire-géographie, invite ses lycéens à remonter le temps derrière un L’article Histoire-géographie : raconter la guerre au-delà des batailles est apparu en premier sur Le Ca",
+      "link": "https://www.cafepedagogique.net/2026/12/04/histoire-geographie-raconter-la-guerre-au-dela-des-batailles/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/vieecole-1-300x300.png",
+      "publishedAt": "2026-12-04T04:30:27.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "élève",
+        "professeur"
+      ],
+      "relevance": 64,
+      "relevanceLevel": "moyenne",
+      "urgency": 77,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "ayu58yy",
+      "title": "Réorientation en première année d’études supérieures : quels effets sur la réussite des étudiants ?",
+      "summary": "Les « Rendez-vous de l’orientation », organisés par l’Onisep, donnent la parole à des spécialistes (inspecteurs et inspectrices de l’Éducation nationale, enseignants-chercheurs, enseignantes-chercheuses…) qui interviennent sur leur domaine d’expertise lors L’article Réorientation en première année d’études supérieures ",
+      "link": "https://www.cafepedagogique.net/2026/12/04/reorientation-en-premiere-annee-detudes-superieures-quels-effets-sur-la-reussite-des-etudiants/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Nagui_Bechichi_Image_1200_800-300x200.jpeg",
+      "publishedAt": "2026-12-04T04:29:30.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "enseignant"
+      ],
+      "relevance": 64,
+      "relevanceLevel": "moyenne",
+      "urgency": 77,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "afgs6nf",
+      "title": "Bac 2027 : les modalités des ECE en SVT et physique-chimie",
+      "summary": "Le Bulletin officiel du 3 décembre 2026 précise les modalités d’organisation des évaluations des compétences expérimentales (ECE) en SVT et en physique-chimie. Les banques de sujets seront accessibles à partir L’article Bac 2027 : les modalités des ECE en SVT et physique-chimie est apparu en premier sur Le Café pédagog",
+      "link": "https://www.cafepedagogique.net/2026/12/04/bac-2027-les-modalites-des-ece-en-svt-et-physique-chimie/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/01/ECE-laboratoire-chimie-300x200.jpg",
+      "publishedAt": "2026-12-04T04:29:20.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "évaluation",
+        "compétence"
+      ],
+      "relevance": 64,
+      "relevanceLevel": "moyenne",
+      "urgency": 77,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aww3c4o",
+      "title": "Présidentielle 2027 : un pacte pour en finir avec les renoncements éducatifs",
+      "summary": "À quelques mois de l’élection présidentielle, la Ligue de l’enseignement et huit organisations (CEMEA, Francas, PEP, Aroeven, RFVE, ANDEV, Fabrique des communs pédagogiques et la FCPE) lancent un pacte pour L’article Présidentielle 2027 : un pacte pour en finir avec les renoncements éducatifs est apparu en premier sur ",
+      "link": "https://www.cafepedagogique.net/2026/12/04/presidentielle-2027-un-pacte-pour-en-finir-avec-les-renoncements-educatifs/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Photo-portrait-Helene-1-1-1-300x200.jpeg",
+      "publishedAt": "2026-12-04T05:00:08.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "enseignement"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 77,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a9j0cm6",
+      "title": "Mobilisation lycéenne : voyage au sein des lycées marseillais #3 Le cas du lycée Saint-Charles",
+      "summary": "Chronique de la mobilisation lycéenne à Marseille. Entretien avec Jérémy* et Frédéric* professeurs au lycée Saint-Charles par Alain Barlatier. Cet article écrit il y a quelques jours ne relate pas L’article Mobilisation lycéenne : voyage au sein des lycées marseillais #3 Le cas du lycée Saint-Charles est apparu en prem",
+      "link": "https://www.cafepedagogique.net/2026/12/04/mobilisation-lyceenne-voyage-au-sein-des-lycees-marseillais-3-le-cas-du-lycee-saint-charles/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/lyceens-1-300x225.jpeg",
+      "publishedAt": "2026-12-04T04:55:07.000Z",
       "source": "Le Café pédagogique",
       "sourceId": "cafe-pedagogique",
       "themeId": "enseignement",
       "keywords": [
         "professeur"
       ],
-      "relevance": 77,
-      "relevanceLevel": "haute",
-      "urgency": 79,
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 77,
       "urgencyLevel": "haute"
     },
     {
-      "id": "a6lp5b2",
-      "title": "Salon Educatech Expo  : et si l’innovation consistait à ralentir ?",
-      "summary": "Dans un monde où tout s’accélère, l’École doit-elle suivre le rythme ? La question était au cœur de la conférence d’ouverture du salon Educatech Expo à Paris ce mercredi 2 L’article Salon Educatech Expo : et si l’innovation consistait à ralentir ? est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/03/salon-educatech-expo-et-si-linnovation-consistait-a-ralentir/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/educatech-300x225.jpeg",
-      "publishedAt": "2026-12-03T05:00:11.000Z",
+      "id": "abvcbtr",
+      "title": "EPS : bouger pour transformer le monde",
+      "summary": "L’EPS, une culture en mouvement, c’est ce que défend Bruno Cremonesi, membre de la direction nationale du SNEP-FSU, professeur d’EPS au lycée Saint-Exupéry à Marseille qui inscrit l’EPS dans « L’article EPS : bouger pour transformer le monde est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/04/eps-bouger-pour-transformer-le-monde/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2025/11/Capture-decran-.-2025-11-25-a-19.19.22-1-e1764100031789-300x281.png",
+      "publishedAt": "2026-12-04T04:50:09.000Z",
       "source": "Le Café pédagogique",
       "sourceId": "cafe-pedagogique",
       "themeId": "enseignement",
       "keywords": [
-        "école"
+        "professeur"
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 79,
+      "urgency": 77,
       "urgencyLevel": "haute"
     },
     {
-      "id": "abwtw17",
-      "title": "Grâce à vos dons, le Café pédagogique peut publier",
-      "summary": "Le Café pédagogique informe. Le Café pédagogique décrypte. Chaque jour, il donne la parole aux enseignant.es, aux chercheur.es, aux acteurs et actrices de l’École. Chaque jour, il défend une information L’article Grâce à vos dons, le Café pédagogique peut publier est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/03/comment-soutenir-le-cafe-pedagogique/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/05/appel-aux-dons-300x200.jpg",
-      "publishedAt": "2026-12-03T04:26:27.000Z",
+      "id": "axvnslp",
+      "title": "Mes 5 découvertes au salon Educatech Expo",
+      "summary": "Et si l’on découvrait le salon Educatec à travers les yeux d’un collégien ? Owen, notre stagiaire de 3e au Café pédagogique, a arpenté les allées du salon ce jeudi L’article Mes 5 découvertes au salon Educatech Expo est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/04/mes-5-decouvertes-au-salon-educatech-expo/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/bobine-225x300.jpeg",
+      "publishedAt": "2026-12-04T04:30:32.000Z",
       "source": "Le Café pédagogique",
       "sourceId": "cafe-pedagogique",
       "themeId": "enseignement",
-      "keywords": [
-        "école",
-        "enseignant",
-        "formation"
-      ],
-      "relevance": 71,
-      "relevanceLevel": "haute",
-      "urgency": 78,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "avzz8y2",
-      "title": "BAC : « 15/20 minimum pour tous·tes les élèves »",
-      "summary": "« Je ne bougerai pas » martèle Edouard Geffray. Depuis la mi-novembre, le ministre de l’éducation nationale le répète : il n’y aura pas d’aménagement du bac, que ce soit L’article BAC : « 15/20 minimum pour tous·tes les élèves » est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/03/bac-15-20-minimum-pour-tous%c2%b7tes-les-eleves/",
-      "image": null,
-      "publishedAt": "2026-12-03T04:27:00.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "élève"
-      ],
-      "relevance": 69,
+      "keywords": [],
+      "relevance": 47,
       "relevanceLevel": "moyenne",
-      "urgency": 78,
+      "urgency": 77,
       "urgencyLevel": "haute"
     },
     {
-      "id": "aexfrqi",
-      "title": "Le rejet de l’Autre",
-      "summary": "« L’école, pour certains élèves en situation de précarité sociale et relationnelle, n’est pas vécue comme une chance, mais comme une menace de disqualification » affirme Jacques Marpeau, docteur en science L’article Le rejet de l’Autre est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/03/le-rejet-de-lautre/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2025/09/Jacques-Marpeau-et-Daniel-Gostain-300x225.jpg",
-      "publishedAt": "2026-12-03T04:45:55.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
+      "id": "a9taay4",
+      "title": "Égypte ancienne : il y a plus de 3 000 ans, les ouvriers des tombes des pharaons se mettaient en grève",
+      "summary": "Des ouvriers halent la statue colossale de Djehoutyhotep, dans une gravure publiée par Gaston Maspero en 1897. Wikimedia Commons, CC BY L’ESSENTIEL À Deir el-Médineh, des artisans hautement qualifiés bâtissaient les tombes des pharaons, en échange de céréales fournies par l’État. En l’an 29 du règne de Ramsès III, priv",
+      "link": "https://theconversation.com/egypte-ancienne-il-y-a-plus-de-3-000-ans-les-ouvriers-des-tombes-des-pharaons-se-mettaient-en-greve-297252",
+      "image": "https://images.theconversation.com/files/773409/original/file-20261110-64-agl5j7.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C1524%2C1016&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-03T17:41:30.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
       "themeId": "enseignement",
-      "keywords": [
-        "école",
-        "élève"
-      ],
-      "relevance": 64,
+      "keywords": [],
+      "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 78,
+      "urgency": 76,
       "urgencyLevel": "haute"
     },
     {
-      "id": "adjypt8",
-      "title": "AFT-RN : « Si tu ne sais pas, demande… mais si tu sais, partage ! »",
-      "summary": "En cette année scolaire aux enjeux particulièrement cruciaux pour l’Ecole, le Café pédagogique a souhaité mettre en lumière les associations enseignantes, leur engagement et leurs projets. Pour le cinquième volet L’article AFT-RN : « Si tu ne sais pas, demande… mais si tu sais, partage ! » est apparu en premier sur Le ",
-      "link": "https://www.cafepedagogique.net/2026/12/03/aft-rn-si-tu-ne-sais-pas-demande-mais-si-tu-sais-partage/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Christian-Stracka-Cafe-pedagogique-225x300.jpeg",
-      "publishedAt": "2026-12-03T04:30:39.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
+      "id": "a3ebg7s",
+      "title": "Les 50 ans de la fondation du RPR : Une machine électorale créée par Chirac, une marque aujourd’hui convoitée par le Rassemblement national",
+      "summary": "Vue du meeting de Jacques Chirac, lors des assises du RPR à Toulouse, en Haute-Garonne, en 1982. André Cros, via Wikimedia Commons, CC BY-NC-SA L’ESSENTIEL Il y a cinquante ans, le 5 décembre 1976, Jacques Chirac créait le Rassemblement pour la République, ou RPR. Le parti gaulliste avait construit sa position vis-à-vi",
+      "link": "https://theconversation.com/les-50-ans-de-la-fondation-du-rpr-une-machine-electorale-creee-par-chirac-une-marque-aujourdhui-convoitee-par-le-rassemblement-national-297884",
+      "image": "https://images.theconversation.com/files/775098/original/file-20261130-90-q3or04.jpg?ixlib=rb-4.1.1&amp;rect=33%2C32%2C1646%2C1097&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-03T15:56:32.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
       "themeId": "enseignement",
-      "keywords": [
-        "école",
-        "enseignant"
-      ],
-      "relevance": 64,
+      "keywords": [],
+      "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 78,
+      "urgency": 74,
       "urgencyLevel": "haute"
     },
     {
-      "id": "aydto7b",
-      "title": "Les ados du numérique : savoir et agir",
-      "summary": "L’heure numérique est, elle aussi, à la répression : interdiction des smartphones dans les établissements scolaires, limitation d’âge pour les réseaux sociaux, chasse aux agents conversationnels dans les travaux d’élèves L’article Les ados du numérique : savoir et agir est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/03/les-ados-du-numerique-savoir-et-agir/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Sophie-Jehel-Ado-Privacy-Logo-236x300.png",
-      "publishedAt": "2026-12-03T04:50:14.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
+      "id": "a3g5x9f",
+      "title": "En Normandie, gérer la ressource en eau et prévenir les risques d’inondations",
+      "summary": "L’ESSENTIEL Les littoraux et les bassins versants, comme celui de la Seine, subissent particulièrement les effets du changement climatique. Les décideurs publics ont besoin d’outils capables d’anticiper les risques d’inondations. Notre projet de recherche développe des outils de prédiction pour le littoral normand, en ",
+      "link": "https://theconversation.com/en-normandie-gerer-la-ressource-en-eau-et-prevenir-les-risques-dinondations-293483",
+      "image": "https://counter.theconversation.com/content/293483/count.gif",
+      "publishedAt": "2026-12-03T15:56:49.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
       "themeId": "education-medias",
       "keywords": [
-        "réseaux sociaux"
+        "source"
       ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 78,
-      "urgencyLevel": "haute"
+      "relevance": 73,
+      "relevanceLevel": "haute",
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
     },
     {
-      "id": "acwzojb",
-      "title": "Educatech Expo : le regard du stagiaire",
-      "summary": "Cette semaine, le Café pédagogique accueille Owen, collégien en classe de 3ème. Présent au salon de l’éducation, le stagiaire suit les conférences et fait le tour des nouveautés présentées par L’article Educatech Expo : le regard du stagiaire est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/03/educatech-expo-le-regard-du-stagiaire/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/1107-300x225.jpg",
-      "publishedAt": "2026-12-03T04:27:20.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
+      "id": "a1muh2k",
+      "title": "Bennu asteroid samples reveal some of life’s essential chemistry, without life",
+      "summary": "The near-Earth asteroid Bennu approaching Earth at about 80 km away on December 3, 2018, as seen by NASA's OSIRIS-REx spacecraft. Geochemists analysing return-samples from NASA's mission confirm the presence of phosphoesters -- important compounds for the formation of life that until now had not been detected on Earth ",
+      "link": "https://theconversation.com/bennu-asteroid-samples-reveal-some-of-lifes-essential-chemistry-without-life-298088",
+      "image": "https://images.theconversation.com/files/775432/original/file-20261201-62-7d9pea.gif?ixlib=rb-4.1.1&amp;rect=0%2C0%2C960%2C640&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-03T15:57:08.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
       "themeId": "enseignement",
       "keywords": [
-        "classe"
+        "formation"
       ],
-      "relevance": 55,
+      "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 78,
-      "urgencyLevel": "haute"
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
     },
     {
-      "id": "aw47oyu",
-      "title": "Le musée d’art et d’histoire du Judaïsme se découvre en famille",
-      "summary": "Pendant les vacances de fin d’année, le musée d’art et d’histoire du Judaïsme (Paris 3e) propose aux enfants et aux familles, des ateliers qui permettent de découvrir de façon ludique L’article Le musée d’art et d’histoire du Judaïsme se découvre en famille est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/03/le-musee-dart-et-dhistoire-du-judaisme-se-decouvre-en-famille/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/09/MAHJ.jpg",
-      "publishedAt": "2026-12-03T04:28:14.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
+      "id": "aiixyj7",
+      "title": "Maquiller un crime en délit : quand la justice bricole, faute de place dans les tribunaux",
+      "summary": "L’ESSENTIEL « Requalifications » de viols en agressions sexuelles, de tentatives de meurtre en violences aggravées : pour désengorger les tribunaux, certains crimes sont jugés comme des délits. Une enquête menée entre 2017 et 2025 montre que cette « correctionnalisation » des crimes, illégale, est un phénomène importan",
+      "link": "https://theconversation.com/maquiller-un-crime-en-delit-quand-la-justice-bricole-faute-de-place-dans-les-tribunaux-293560",
+      "image": "https://images.theconversation.com/files/767057/original/file-20261019-60-8yu8vd.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-03T15:56:21.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "inclusion",
+      "keywords": [
+        "violences"
+      ],
+      "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 78,
-      "urgencyLevel": "haute"
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
     },
     {
-      "id": "adjay82",
-      "title": "Onisep : de nouvelles nominations au conseil d’administration",
-      "summary": "Un arrêté du 19 novembre 2026, publié au Journal officiel du 3 décembre, acte plusieurs nominations au conseil d’administration de l’Onisep. Simon Jombart, conseiller régional délégué à l’orientation des Hauts-de-France, L’article Onisep : de nouvelles nominations au conseil d’administration est apparu en premier sur L",
-      "link": "https://www.cafepedagogique.net/2026/12/03/onisep-de-nouvelles-nominations-au-conseil-dadministration/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2025/02/telechargement.png",
-      "publishedAt": "2026-12-03T04:26:10.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
+      "id": "ajroxph",
+      "title": "Accompagner les usages des IA génératives, est-ce vraiment formateur ?",
+      "summary": "L’ESSENTIEL Présenté comme inéluctable, l’essor des intelligences artificielles génératives (IAG) s’accompagne d’attentes croissantes en matière de formation et notamment d’esprit critique et de discernement. Les IAG sont des systèmes sociotechniques qui se caractérisent par leur indifférence à la vérité. Leurs applica",
+      "link": "https://theconversation.com/accompagner-les-usages-des-ia-generatives-est-ce-vraiment-formateur-283160",
+      "image": "https://images.theconversation.com/files/738026/original/file-20260526-71-c79v6t.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-03T15:55:27.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "esprit critique"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ayfnirw",
+      "title": "AUKUS : pourquoi l’Australie doute d’un accord qu’elle a elle-même voulu",
+      "summary": "La militante antinucléaire Karina Lester, ambassadrice de l’ONG ICAN (prix Nobel de la paix 2017), l’amiral Chris Barrie et l’ancien ministre (et accessoirement chanteur de Midnight Oil) Peter Garrett pendant une réunion de l’AUKUS Public Inquiry, commission indépendante qui a récemment rendu un rapport très sévère sur",
+      "link": "https://theconversation.com/aukus-pourquoi-laustralie-doute-dun-accord-quelle-a-elle-meme-voulu-296231",
+      "image": "https://images.theconversation.com/files/774790/original/file-20261127-62-x2znkg.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C3840%2C2560&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-03T15:56:09.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
       "themeId": "enseignement",
       "keywords": [],
-      "relevance": 48,
+      "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 78,
-      "urgencyLevel": "haute"
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ascfveo",
+      "title": "Quand Noël voyage : la vie d’une fête chrétienne en terres non chrétiennes",
+      "summary": "L’ESSENTIEL Nous associons volontiers Noël à des paysages enneigés et à des traditions ancrées dans la culture occidentale. Depuis quelques années pourtant, cette fête chrétienne s’exporte en terres musulmanes, avec l’adoption de certaines pratiques de consommation notamment. Les symboles de Noël sont alors détachés de",
+      "link": "https://theconversation.com/quand-noel-voyage-la-vie-dune-fete-chretienne-en-terres-non-chretiennes-296890",
+      "image": "https://counter.theconversation.com/content/296890/count.gif",
+      "publishedAt": "2026-12-03T15:55:50.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "axu8hxz",
+      "title": "Réduire la place de la voiture en ville : vingt-cinq ans de perdus sur la base d’un malentendu ?",
+      "summary": "L’ESSENTIEL Les mesures visant à réduire la place de la voiture en ville au profit d’autres modes de transport sont souvent taxées d’impopulaires, alors que les sondages disent le contraire, depuis déjà un quart de siècle. Ces idées reçues omettent de mentionner les coûts colossaux associés à l’omniprésence de la voitu",
+      "link": "https://theconversation.com/reduire-la-place-de-la-voiture-en-ville-vingt-cinq-ans-de-perdus-sur-la-base-dun-malentendu-295596",
+      "image": "https://images.theconversation.com/files/773243/original/file-20261120-62-vkscvu.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-03T10:57:14.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 60,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aa8y3nr",
@@ -311,8 +465,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 74,
-      "urgencyLevel": "haute"
+      "urgency": 55,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ati9crt",
@@ -327,8 +481,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 74,
-      "urgencyLevel": "haute"
+      "urgency": 55,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a3ufkj6",
@@ -343,7 +497,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 65,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -359,7 +513,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -375,7 +529,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -391,7 +545,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -407,7 +561,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -423,7 +577,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -439,7 +593,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -455,55 +609,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "al0kk8g",
-      "title": "Oscar Wilde chez les mineurs du Colorado : l’étonnante tournée d’un dandy dans le Far West en 1882",
-      "summary": "En 1882, Oscar Wilde (photographié ici par Napoléon Sarony) a sillonné les États-Unis pour donner des conférences sur l’art et l’esthétique. Napoleon Sarony/Wikimedia Commons, CC BY L’ESSENTIEL Pour Oscar Wilde, l’art n’était pas réservé à l’Europe raffinée : il devait faire partie de l’existence ordinaire. À Leadville",
-      "link": "https://theconversation.com/oscar-wilde-chez-les-mineurs-du-colorado-letonnante-tournee-dun-dandy-dans-le-far-west-en-1882-297088",
-      "image": "https://images.theconversation.com/files/773062/original/file-20261022-50-10qlay.jpg?ixlib=rb-4.1.1&amp;rect=0%2C30%2C3615%2C2410&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-02T11:14:46.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 61,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a2fr4sn",
-      "title": "Comment les Australiens sont passés de la honte à la fierté de leurs ancêtres bagnards",
-      "summary": "Une colonne de bagnards enchaînés (*chain gang*) à Hobart Town, en Terre de Van Diemen, l’actuelle Tasmanie. State Library of New South Wales L’ESSENTIEL En Australie, environ 162 000 bagnards ont été déportés entre 1788 et 1868 par l’Empire britannique, et beaucoup ont ensuite changé de nom. Dans les années 1920, la p",
-      "link": "https://theconversation.com/comment-les-australiens-sont-passes-de-la-honte-a-la-fierte-de-leurs-ancetres-bagnards-293455",
-      "image": "https://images.theconversation.com/files/763565/original/file-20260825-70-qjfyz6.jpg?ixlib=rb-4.1.1&amp;rect=183%2C0%2C2035%2C1356&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-02T11:14:27.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 61,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aovcwdy",
-      "title": "Ce que Karl Marx nous racontait des forêts",
-      "summary": "_Le Grand Chêne de la forêt grand-ducale d’Oldenbourg à Hasbrook_ (à gauche,) lithographie d’Eduard Mielck (1863) ; au centre, portrait de Karl Marx à Londres en 1861, photographie de Richard Beard ; à droite, gravure sur cuivre d’Adolf Neumann illustrant l’ouvrage d’Emil Adolf Roßmäßler, _la Forêt_ (1863). Wikimédia, ",
-      "link": "https://theconversation.com/ce-que-karl-marx-nous-racontait-des-forets-297409",
-      "image": "https://images.theconversation.com/files/774484/original/file-20261126-62-7f9kif.jpg?ixlib=rb-4.1.1&amp;rect=255%2C0%2C1338%2C892&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-02T11:13:56.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -521,44 +627,55 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 60,
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
-      "id": "aba5eut",
-      "title": "Filles littéraires, garçons scientifiques : Ces stéréotypes génèrent-ils des discriminations dans les évaluations ?",
-      "summary": "Les filles seraient plus « littéraires » et les garçons plus « scientifiques ». Voilà des représentations genrées qui demeurent très répandues chez les élèves. Elles sont loin d’être anodines : elles influencent la confiance en eux des adolescentes et adolescents, façonnent leurs choix d’orientation et, à terme, contri",
-      "link": "https://theconversation.com/filles-litteraires-garcons-scientifiques-ces-stereotypes-generent-ils-des-discriminations-dans-les-evaluations-297556",
-      "image": "https://counter.theconversation.com/content/297556/count.gif",
-      "publishedAt": "2026-12-01T14:49:23.000Z",
+      "id": "al0kk8g",
+      "title": "Oscar Wilde chez les mineurs du Colorado : l’étonnante tournée d’un dandy dans le Far West en 1882",
+      "summary": "En 1882, Oscar Wilde (photographié ici par Napoléon Sarony) a sillonné les États-Unis pour donner des conférences sur l’art et l’esthétique. Napoleon Sarony/Wikimedia Commons, CC BY L’ESSENTIEL Pour Oscar Wilde, l’art n’était pas réservé à l’Europe raffinée : il devait faire partie de l’existence ordinaire. À Leadville",
+      "link": "https://theconversation.com/oscar-wilde-chez-les-mineurs-du-colorado-letonnante-tournee-dun-dandy-dans-le-far-west-en-1882-297088",
+      "image": "https://images.theconversation.com/files/773062/original/file-20261022-50-10qlay.jpg?ixlib=rb-4.1.1&amp;rect=0%2C30%2C3615%2C2410&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-02T11:14:46.000Z",
       "source": "The Conversation (FR)",
       "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "représentation",
-        "stéréotype"
-      ],
-      "relevance": 79,
-      "relevanceLevel": "haute",
-      "urgency": 56,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ab61eba",
-      "title": "La drogue du XXIᵉ siècle ? Le « scrolling », ce mécanisme conçu pour capter l’attention sur les réseaux sociaux",
-      "summary": "L’ESSENTIEL Les réseaux sociaux misent sur le scrolling, à savoir faire défiler des contenus sur nos écrans de smartphones. Une étude a cherché à comprendre les motivations des lurkers, ces utilisateurs d’Instagram qui ne postent ni like, ni commentaire, ni partage. Contre-intuitivement, à force d’exposition, c’est un ",
-      "link": "https://theconversation.com/la-drogue-du-xxi-siecle-le-scrolling-ce-mecanisme-concu-pour-capter-lattention-sur-les-reseaux-sociaux-279279",
-      "image": "https://counter.theconversation.com/content/279279/count.gif",
-      "publishedAt": "2026-12-01T14:49:14.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "réseaux sociaux"
-      ],
-      "relevance": 56,
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 42,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a2fr4sn",
+      "title": "Comment les Australiens sont passés de la honte à la fierté de leurs ancêtres bagnards",
+      "summary": "Une colonne de bagnards enchaînés (*chain gang*) à Hobart Town, en Terre de Van Diemen, l’actuelle Tasmanie. State Library of New South Wales L’ESSENTIEL En Australie, environ 162 000 bagnards ont été déportés entre 1788 et 1868 par l’Empire britannique, et beaucoup ont ensuite changé de nom. Dans les années 1920, la p",
+      "link": "https://theconversation.com/comment-les-australiens-sont-passes-de-la-honte-a-la-fierte-de-leurs-ancetres-bagnards-293455",
+      "image": "https://images.theconversation.com/files/763565/original/file-20260825-70-qjfyz6.jpg?ixlib=rb-4.1.1&amp;rect=183%2C0%2C2035%2C1356&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-02T11:14:27.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 42,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aovcwdy",
+      "title": "Ce que Karl Marx nous racontait des forêts",
+      "summary": "_Le Grand Chêne de la forêt grand-ducale d’Oldenbourg à Hasbrook_ (à gauche,) lithographie d’Eduard Mielck (1863) ; au centre, portrait de Karl Marx à Londres en 1861, photographie de Richard Beard ; à droite, gravure sur cuivre d’Adolf Neumann illustrant l’ouvrage d’Emil Adolf Roßmäßler, _la Forêt_ (1863). Wikimédia, ",
+      "link": "https://theconversation.com/ce-que-karl-marx-nous-racontait-des-forets-297409",
+      "image": "https://images.theconversation.com/files/774484/original/file-20261126-62-7f9kif.jpg?ixlib=rb-4.1.1&amp;rect=255%2C0%2C1338%2C892&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-02T11:13:56.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
@@ -574,8 +691,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
+      "urgency": 32,
+      "urgencyLevel": "basse"
     },
     {
       "id": "arekgav",
@@ -590,122 +707,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aefa2m",
-      "title": "Comment l’Allemagne a basculé dans la dictature : l’année 1933 disséquée par l’historien Johann Chapoutot",
-      "summary": "Le dernier ouvrage de Johann Chapoutot, la Bascule. Allemagne, 1933 (Gallimard, 2026), analyse l’extension ultrarapide du pouvoir nazi à l’ensemble de la société allemande après l’accession de Hitler à la chancellerie en janvier 1933. Quelles comparaisons sont pertinentes avec notre époque, marquée par la montée en pui",
-      "link": "https://theconversation.com/comment-lallemagne-a-bascule-dans-la-dictature-lannee-1933-dissequee-par-lhistorien-johann-chapoutot-294104",
-      "image": "https://images.theconversation.com/files/774954/original/file-20261130-62-moen7v.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
-      "publishedAt": "2026-12-01T14:50:00.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ayshg0y",
-      "title": "Ce que le virage politique espagnol signifie pour Vox… et pour l’ensemble de l’extrême droite européenne",
-      "summary": "L’ESSENTIEL À l’issue des législatives anticipées, l’Espagne a basculé à droite : à eux deux, le PP et Vox disposent d’une majorité au Congrès des députés. Les affaires qui ont entaché la réputation du premier ministre sortant Pedro Sanchez et la crise du logement ont nourri le rejet d’un pouvoir socialiste en place de",
-      "link": "https://theconversation.com/ce-que-le-virage-politique-espagnol-signifie-pour-vox-et-pour-lensemble-de-lextreme-droite-europeenne-298015",
-      "image": "https://images.theconversation.com/files/775297/original/file-20261201-62-bxgxw6.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-01T14:49:47.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aqqmyzu",
-      "title": "Réguler les pollutions de l’eau : pourquoi est-ce si complexe de fixer un seuil à ne pas dépasser pour les PFAS ?",
-      "summary": "Comment fixe-t-on un seuil à ne pas dépasser pour l’eau potable ? Imani/Unsplash, CC BY L’ESSENTIEL L’acide trifluoroacétique (TFA) est l’un des PFAS les plus présents dans l’eau potable en France. L’Union européenne n’a, pour l’instant, pas fixé de seuil limite de TFA dans l’eau potable. Différents pays ont, en attend",
-      "link": "https://theconversation.com/reguler-les-pollutions-de-leau-pourquoi-est-ce-si-complexe-de-fixer-un-seuil-a-ne-pas-depasser-pour-les-pfas-294703",
-      "image": "https://images.theconversation.com/files/767013/original/file-20261019-70-m1vant.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C5184%2C3456&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-01T14:49:38.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a3rwb76",
-      "title": "Pouvoir d’achat sous Chirac, Sarkozy, Hollande et Macron : pourquoi les Français attendent-ils toujours plus de l’État ?",
-      "summary": "L’ESSENTIEL Le pouvoir d’achat, qui fait partie des principales préoccupations des Français, devrait être un des thèmes de la future présidentielle. Il est perçu comme étant en baisse ou au mieux stagnant. Depuis près de vingt-cinq ans, les données montrent que le pouvoir d’achat continue de progresser. Sous les quinqu",
-      "link": "https://theconversation.com/pouvoir-dachat-sous-chirac-sarkozy-hollande-et-macron-pourquoi-les-francais-attendent-ils-toujours-plus-de-letat-297558",
-      "image": "https://counter.theconversation.com/content/297558/count.gif",
-      "publishedAt": "2026-12-01T14:49:00.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aoxp0na",
-      "title": "Management toxique, précarité et bullshit jobs : le miroir glaçant de la série « Dead-End Job »",
-      "summary": "Dans *Dead-End Job*, on se tue littéralement au travail. Capture d’écran/Netflix L’ESSENTIEL Sortie il y a un mois sur Netflix, la série sud-coréenne Dead-End Job (Un job mortel) rencontre un franc succès. Comme dans bon nombre de dystopies japonaises, sud-coréennes et états-uniennes contemporaines, l’action de cette s",
-      "link": "https://theconversation.com/management-toxique-precarite-et-bullshit-jobs-le-miroir-glacant-de-la-serie-dead-end-job-297338",
-      "image": "https://images.theconversation.com/files/774043/original/file-20261124-62-7a3dxx.jpg?ixlib=rb-4.1.1&amp;rect=150%2C0%2C898%2C598&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-01T14:48:52.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a4hlshz",
-      "title": "Les proches des personnes âgées leur fournissent une aide informelle, même en maison de retraite",
-      "summary": "L’ESSENTIEL Contrairement à une image largement répandue, nombre de personnes âgées qui résident en Ehpad ne sont pas si isolées. Leurs proches – le plus souvent, le ou la partenaire en bonne santé ainsi que les enfants – leur apportent une aide informelle et conséquente à la vie quotidienne. L’ampleur de ce phénomène ",
-      "link": "https://theconversation.com/les-proches-des-personnes-agees-leur-fournissent-une-aide-informelle-meme-en-maison-de-retraite-297703",
-      "image": "https://counter.theconversation.com/content/297703/count.gif",
-      "publishedAt": "2026-12-01T09:51:25.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "image"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ak418sl",
-      "title": "Quiz Histoire - Pain, fromage et sauce de poisson : que savez-vous du régime méditerranéen antique ?",
-      "summary": "Une fresque de Pompéi, conservée au musée archéologique national de Naples, représente une distribution ou une vente de pain. domaine public (Marie-Lan Nguyen/Wikimedia Commons), CC BY Quand on évoque le régime méditerranéen, on imagine volontiers une table baignée de soleil, garnie d’huile d’olive, de légumes frais et",
-      "link": "https://theconversation.com/quiz-histoire-pain-fromage-et-sauce-de-poisson-que-savez-vous-du-regime-mediterraneen-antique-298022",
-      "image": "https://images.theconversation.com/files/775267/original/file-20261201-62-l5rphc.jpg?ixlib=rb-4.1.1&amp;rect=0%2C365%2C1280%2C853&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-01T09:51:57.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 32,
+      "urgencyLevel": "basse"
     }
   ]
 }
