@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:20:28.124Z",
+  "generatedAt": "2026-12-05T06:07:54.344Z",
   "themes": [
     {
       "id": "education-medias",
@@ -131,7 +131,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 65,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -150,7 +150,7 @@
       ],
       "relevance": 85,
       "relevanceLevel": "haute",
-      "urgency": 64,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -169,7 +169,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 64,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -187,7 +187,77 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 64,
+      "urgency": 56,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aww3c4o",
+      "title": "Présidentielle 2027 : un pacte pour en finir avec les renoncements éducatifs",
+      "summary": "À quelques mois de l’élection présidentielle, la Ligue de l’enseignement et huit organisations (CEMEA, Francas, PEP, Aroeven, RFVE, ANDEV, Fabrique des communs pédagogiques et la FCPE) lancent un pacte pour L’article Présidentielle 2027 : un pacte pour en finir avec les renoncements éducatifs est apparu en premier sur ",
+      "link": "https://www.cafepedagogique.net/2026/12/04/presidentielle-2027-un-pacte-pour-en-finir-avec-les-renoncements-educatifs/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Photo-portrait-Helene-1-1-1-300x200.jpeg",
+      "publishedAt": "2026-12-04T05:00:08.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "enseignement"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 56,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a9j0cm6",
+      "title": "Mobilisation lycéenne : voyage au sein des lycées marseillais #3 Le cas du lycée Saint-Charles",
+      "summary": "Chronique de la mobilisation lycéenne à Marseille. Entretien avec Jérémy* et Frédéric* professeurs au lycée Saint-Charles par Alain Barlatier. Cet article écrit il y a quelques jours ne relate pas L’article Mobilisation lycéenne : voyage au sein des lycées marseillais #3 Le cas du lycée Saint-Charles est apparu en prem",
+      "link": "https://www.cafepedagogique.net/2026/12/04/mobilisation-lyceenne-voyage-au-sein-des-lycees-marseillais-3-le-cas-du-lycee-saint-charles/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/lyceens-1-300x225.jpeg",
+      "publishedAt": "2026-12-04T04:55:07.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "professeur"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 56,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "abvcbtr",
+      "title": "EPSillades 2.0 : une culture en mouvement en EPS",
+      "summary": "L’EPS, une culture en mouvement, c’est ce que défend Bruno Cremonesi, membre de la direction nationale du SNEP-FSU, professeur d’EPS au lycée Saint-Exupéry à Marseille qui inscrit l’EPS dans « L’article EPSillades 2.0 : une culture en mouvement en EPS est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/04/eps-bouger-pour-transformer-le-monde/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2025/11/Capture-decran-.-2025-11-25-a-19.19.22-1-e1764100031789-300x281.png",
+      "publishedAt": "2026-12-04T04:50:09.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "professeur"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 56,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a3ebg7s",
+      "title": "Les 50 ans de la fondation du RPR : Une machine électorale créée par Chirac, une marque aujourd’hui convoitée par le Rassemblement national",
+      "summary": "Vue du meeting de Jacques Chirac, lors des assises du RPR à Toulouse, en Haute-Garonne, en 1982. André Cros, via Wikimedia Commons, CC BY-NC-SA L’ESSENTIEL Il y a cinquante ans, le 5 décembre 1976, Jacques Chirac créait le Rassemblement pour la République, ou RPR. Le parti gaulliste avait construit sa position vis-à-vi",
+      "link": "https://theconversation.com/les-50-ans-de-la-fondation-du-rpr-une-machine-electorale-creee-par-chirac-une-marque-aujourdhui-convoitee-par-le-rassemblement-national-297884",
+      "image": "https://images.theconversation.com/files/775098/original/file-20261130-90-q3or04.jpg?ixlib=rb-4.1.1&amp;rect=33%2C32%2C1646%2C1097&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-03T15:56:32.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -206,7 +276,7 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -224,7 +294,7 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -243,61 +313,7 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aww3c4o",
-      "title": "Présidentielle 2027 : un pacte pour en finir avec les renoncements éducatifs",
-      "summary": "À quelques mois de l’élection présidentielle, la Ligue de l’enseignement et huit organisations (CEMEA, Francas, PEP, Aroeven, RFVE, ANDEV, Fabrique des communs pédagogiques et la FCPE) lancent un pacte pour L’article Présidentielle 2027 : un pacte pour en finir avec les renoncements éducatifs est apparu en premier sur ",
-      "link": "https://www.cafepedagogique.net/2026/12/04/presidentielle-2027-un-pacte-pour-en-finir-avec-les-renoncements-educatifs/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Photo-portrait-Helene-1-1-1-300x200.jpeg",
-      "publishedAt": "2026-12-04T05:00:08.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "enseignement"
-      ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 64,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a9j0cm6",
-      "title": "Mobilisation lycéenne : voyage au sein des lycées marseillais #3 Le cas du lycée Saint-Charles",
-      "summary": "Chronique de la mobilisation lycéenne à Marseille. Entretien avec Jérémy* et Frédéric* professeurs au lycée Saint-Charles par Alain Barlatier. Cet article écrit il y a quelques jours ne relate pas L’article Mobilisation lycéenne : voyage au sein des lycées marseillais #3 Le cas du lycée Saint-Charles est apparu en prem",
-      "link": "https://www.cafepedagogique.net/2026/12/04/mobilisation-lyceenne-voyage-au-sein-des-lycees-marseillais-3-le-cas-du-lycee-saint-charles/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/lyceens-1-300x225.jpeg",
-      "publishedAt": "2026-12-04T04:55:07.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "professeur"
-      ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 64,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "abvcbtr",
-      "title": "EPSillades 2.0 : une culture en mouvement en EPS",
-      "summary": "L’EPS, une culture en mouvement, c’est ce que défend Bruno Cremonesi, membre de la direction nationale du SNEP-FSU, professeur d’EPS au lycée Saint-Exupéry à Marseille qui inscrit l’EPS dans « L’article EPSillades 2.0 : une culture en mouvement en EPS est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/04/eps-bouger-pour-transformer-le-monde/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2025/11/Capture-decran-.-2025-11-25-a-19.19.22-1-e1764100031789-300x281.png",
-      "publishedAt": "2026-12-04T04:50:09.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "professeur"
-      ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -313,23 +329,7 @@
       "keywords": [],
       "relevance": 47,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a3ebg7s",
-      "title": "Les 50 ans de la fondation du RPR : Une machine électorale créée par Chirac, une marque aujourd’hui convoitée par le Rassemblement national",
-      "summary": "Vue du meeting de Jacques Chirac, lors des assises du RPR à Toulouse, en Haute-Garonne, en 1982. André Cros, via Wikimedia Commons, CC BY-NC-SA L’ESSENTIEL Il y a cinquante ans, le 5 décembre 1976, Jacques Chirac créait le Rassemblement pour la République, ou RPR. Le parti gaulliste avait construit sa position vis-à-vi",
-      "link": "https://theconversation.com/les-50-ans-de-la-fondation-du-rpr-une-machine-electorale-creee-par-chirac-une-marque-aujourdhui-convoitee-par-le-rassemblement-national-297884",
-      "image": "https://images.theconversation.com/files/775098/original/file-20261130-90-q3or04.jpg?ixlib=rb-4.1.1&amp;rect=33%2C32%2C1646%2C1097&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-03T15:56:32.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 63,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -347,7 +347,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 53,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -365,7 +365,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 53,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -383,7 +383,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 53,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -401,7 +401,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 53,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -417,7 +417,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 53,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -433,7 +433,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 53,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -449,7 +449,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 50,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -465,7 +465,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
@@ -481,7 +481,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
@@ -497,7 +497,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -513,7 +513,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 32,
       "urgencyLevel": "basse"
     },
     {
@@ -529,7 +529,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 32,
       "urgencyLevel": "basse"
     },
     {
@@ -545,7 +545,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 32,
       "urgencyLevel": "basse"
     },
     {
@@ -561,7 +561,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 32,
       "urgencyLevel": "basse"
     },
     {
@@ -577,7 +577,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 32,
       "urgencyLevel": "basse"
     },
     {
@@ -593,7 +593,71 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 32,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "a1yxzp7",
+      "title": "Aux États-Unis, le peloton d’exécution fait son retour malgré une histoire sanglante",
+      "summary": "Ce dessin d’Alfred Wordsworth Thompson, *The Execution Of The Deserter William Johnson In General Franklin's Division Army Of The Potomac*, représente l’exécution le 13 décembre 1861 d’un déserteur par l’armée du Potomac (principale armée nordiste opérant sur le théâtre oriental, autour de Washington D.C. et en Virgini",
+      "link": "https://theconversation.com/aux-etats-unis-le-peloton-dexecution-fait-son-retour-malgre-une-histoire-sanglante-297910",
+      "image": "https://images.theconversation.com/files/775407/original/file-20261201-62-iaxwol.jpeg?ixlib=rb-4.1.1&amp;rect=0%2C5%2C1000%2C666&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-02T11:14:58.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 31,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "al0kk8g",
+      "title": "Oscar Wilde chez les mineurs du Colorado : l’étonnante tournée d’un dandy dans le Far West en 1882",
+      "summary": "En 1882, Oscar Wilde (photographié ici par Napoléon Sarony) a sillonné les États-Unis pour donner des conférences sur l’art et l’esthétique. Napoleon Sarony/Wikimedia Commons, CC BY L’ESSENTIEL Pour Oscar Wilde, l’art n’était pas réservé à l’Europe raffinée : il devait faire partie de l’existence ordinaire. À Leadville",
+      "link": "https://theconversation.com/oscar-wilde-chez-les-mineurs-du-colorado-letonnante-tournee-dun-dandy-dans-le-far-west-en-1882-297088",
+      "image": "https://images.theconversation.com/files/773062/original/file-20261022-50-10qlay.jpg?ixlib=rb-4.1.1&amp;rect=0%2C30%2C3615%2C2410&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-02T11:14:46.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 31,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "a2fr4sn",
+      "title": "Comment les Australiens sont passés de la honte à la fierté de leurs ancêtres bagnards",
+      "summary": "Une colonne de bagnards enchaînés (*chain gang*) à Hobart Town, en Terre de Van Diemen, l’actuelle Tasmanie. State Library of New South Wales L’ESSENTIEL En Australie, environ 162 000 bagnards ont été déportés entre 1788 et 1868 par l’Empire britannique, et beaucoup ont ensuite changé de nom. Dans les années 1920, la p",
+      "link": "https://theconversation.com/comment-les-australiens-sont-passes-de-la-honte-a-la-fierte-de-leurs-ancetres-bagnards-293455",
+      "image": "https://images.theconversation.com/files/763565/original/file-20260825-70-qjfyz6.jpg?ixlib=rb-4.1.1&amp;rect=183%2C0%2C2035%2C1356&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-02T11:14:27.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 31,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "aovcwdy",
+      "title": "Ce que Karl Marx nous racontait des forêts",
+      "summary": "_Le Grand Chêne de la forêt grand-ducale d’Oldenbourg à Hasbrook_ (à gauche,) lithographie d’Eduard Mielck (1863) ; au centre, portrait de Karl Marx à Londres en 1861, photographie de Richard Beard ; à droite, gravure sur cuivre d’Adolf Neumann illustrant l’ouvrage d’Emil Adolf Roßmäßler, _la Forêt_ (1863). Wikimédia, ",
+      "link": "https://theconversation.com/ce-que-karl-marx-nous-racontait-des-forets-297409",
+      "image": "https://images.theconversation.com/files/774484/original/file-20261126-62-7f9kif.jpg?ixlib=rb-4.1.1&amp;rect=255%2C0%2C1338%2C892&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-02T11:13:56.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -611,71 +675,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 35,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a1yxzp7",
-      "title": "Aux États-Unis, le peloton d’exécution fait son retour malgré une histoire sanglante",
-      "summary": "Ce dessin d’Alfred Wordsworth Thompson, *The Execution Of The Deserter William Johnson In General Franklin's Division Army Of The Potomac*, représente l’exécution le 13 décembre 1861 d’un déserteur par l’armée du Potomac (principale armée nordiste opérant sur le théâtre oriental, autour de Washington D.C. et en Virgini",
-      "link": "https://theconversation.com/aux-etats-unis-le-peloton-dexecution-fait-son-retour-malgre-une-histoire-sanglante-297910",
-      "image": "https://images.theconversation.com/files/775407/original/file-20261201-62-iaxwol.jpeg?ixlib=rb-4.1.1&amp;rect=0%2C5%2C1000%2C666&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-02T11:14:58.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 35,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "al0kk8g",
-      "title": "Oscar Wilde chez les mineurs du Colorado : l’étonnante tournée d’un dandy dans le Far West en 1882",
-      "summary": "En 1882, Oscar Wilde (photographié ici par Napoléon Sarony) a sillonné les États-Unis pour donner des conférences sur l’art et l’esthétique. Napoleon Sarony/Wikimedia Commons, CC BY L’ESSENTIEL Pour Oscar Wilde, l’art n’était pas réservé à l’Europe raffinée : il devait faire partie de l’existence ordinaire. À Leadville",
-      "link": "https://theconversation.com/oscar-wilde-chez-les-mineurs-du-colorado-letonnante-tournee-dun-dandy-dans-le-far-west-en-1882-297088",
-      "image": "https://images.theconversation.com/files/773062/original/file-20261022-50-10qlay.jpg?ixlib=rb-4.1.1&amp;rect=0%2C30%2C3615%2C2410&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-02T11:14:46.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 35,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a2fr4sn",
-      "title": "Comment les Australiens sont passés de la honte à la fierté de leurs ancêtres bagnards",
-      "summary": "Une colonne de bagnards enchaînés (*chain gang*) à Hobart Town, en Terre de Van Diemen, l’actuelle Tasmanie. State Library of New South Wales L’ESSENTIEL En Australie, environ 162 000 bagnards ont été déportés entre 1788 et 1868 par l’Empire britannique, et beaucoup ont ensuite changé de nom. Dans les années 1920, la p",
-      "link": "https://theconversation.com/comment-les-australiens-sont-passes-de-la-honte-a-la-fierte-de-leurs-ancetres-bagnards-293455",
-      "image": "https://images.theconversation.com/files/763565/original/file-20260825-70-qjfyz6.jpg?ixlib=rb-4.1.1&amp;rect=183%2C0%2C2035%2C1356&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-02T11:14:27.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 35,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "aovcwdy",
-      "title": "Ce que Karl Marx nous racontait des forêts",
-      "summary": "_Le Grand Chêne de la forêt grand-ducale d’Oldenbourg à Hasbrook_ (à gauche,) lithographie d’Eduard Mielck (1863) ; au centre, portrait de Karl Marx à Londres en 1861, photographie de Richard Beard ; à droite, gravure sur cuivre d’Adolf Neumann illustrant l’ouvrage d’Emil Adolf Roßmäßler, _la Forêt_ (1863). Wikimédia, ",
-      "link": "https://theconversation.com/ce-que-karl-marx-nous-racontait-des-forets-297409",
-      "image": "https://images.theconversation.com/files/774484/original/file-20261126-62-7f9kif.jpg?ixlib=rb-4.1.1&amp;rect=255%2C0%2C1338%2C892&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-02T11:13:56.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 35,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -691,7 +691,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 26,
+      "urgency": 23,
       "urgencyLevel": "basse"
     },
     {
@@ -707,7 +707,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 26,
+      "urgency": 23,
       "urgencyLevel": "basse"
     }
   ]
