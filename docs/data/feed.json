@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:53:38.677Z",
+  "generatedAt": "2026-12-06T05:55:06.017Z",
   "themes": [
     {
       "id": "education-medias",
@@ -135,8 +135,8 @@
       ],
       "relevance": 87,
       "relevanceLevel": "haute",
-      "urgency": 78,
-      "urgencyLevel": "haute"
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aupehp",
@@ -153,8 +153,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 78,
-      "urgencyLevel": "haute"
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aod1sqo",
@@ -171,8 +171,8 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 62,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "am3pqwx",
@@ -187,7 +187,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 68,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -203,7 +203,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 68,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -219,7 +219,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 68,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -235,7 +235,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 68,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -251,7 +251,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 68,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -267,7 +267,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 68,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -283,7 +283,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 68,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -301,7 +301,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 67,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -317,7 +317,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 49,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -333,7 +333,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 48,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -352,7 +352,7 @@
       ],
       "relevance": 85,
       "relevanceLevel": "haute",
-      "urgency": 46,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -371,7 +371,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 46,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -389,7 +389,61 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 46,
+      "urgency": 40,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aww3c4o",
+      "title": "Présidentielle 2027 : un pacte pour en finir avec les renoncements éducatifs",
+      "summary": "À quelques mois de l’élection présidentielle, la Ligue de l’enseignement et huit organisations (CEMEA, Francas, PEP, Aroeven, RFVE, ANDEV, Fabrique des communs pédagogiques et la FCPE) lancent un pacte pour L’article Présidentielle 2027 : un pacte pour en finir avec les renoncements éducatifs est apparu en premier sur ",
+      "link": "https://www.cafepedagogique.net/2026/12/04/presidentielle-2027-un-pacte-pour-en-finir-avec-les-renoncements-educatifs/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Photo-portrait-Helene-1-1-1-300x200.jpeg",
+      "publishedAt": "2026-12-04T05:00:08.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "enseignement"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 40,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a9j0cm6",
+      "title": "Mobilisation lycéenne : voyage au sein des lycées marseillais #3 Le cas du lycée Saint-Charles",
+      "summary": "Chronique de la mobilisation lycéenne à Marseille. Entretien avec Jérémy* et Frédéric* professeurs au lycée Saint-Charles par Alain Barlatier. Cet article écrit il y a quelques jours ne relate pas L’article Mobilisation lycéenne : voyage au sein des lycées marseillais #3 Le cas du lycée Saint-Charles est apparu en prem",
+      "link": "https://www.cafepedagogique.net/2026/12/04/mobilisation-lyceenne-voyage-au-sein-des-lycees-marseillais-3-le-cas-du-lycee-saint-charles/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/lyceens-1-300x225.jpeg",
+      "publishedAt": "2026-12-04T04:55:07.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "professeur"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 40,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "abvcbtr",
+      "title": "EPSillades 2.0 : une culture en mouvement en EPS",
+      "summary": "L’EPS, une culture en mouvement, c’est ce que défend Bruno Cremonesi, membre de la direction nationale du SNEP-FSU, professeur d’EPS au lycée Saint-Exupéry à Marseille qui inscrit l’EPS dans « L’article EPSillades 2.0 : une culture en mouvement en EPS est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/04/eps-bouger-pour-transformer-le-monde/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2025/11/Capture-decran-.-2025-11-25-a-19.19.22-1-e1764100031789-300x281.png",
+      "publishedAt": "2026-12-04T04:50:09.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "professeur"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -408,62 +462,8 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aww3c4o",
-      "title": "Présidentielle 2027 : un pacte pour en finir avec les renoncements éducatifs",
-      "summary": "À quelques mois de l’élection présidentielle, la Ligue de l’enseignement et huit organisations (CEMEA, Francas, PEP, Aroeven, RFVE, ANDEV, Fabrique des communs pédagogiques et la FCPE) lancent un pacte pour L’article Présidentielle 2027 : un pacte pour en finir avec les renoncements éducatifs est apparu en premier sur ",
-      "link": "https://www.cafepedagogique.net/2026/12/04/presidentielle-2027-un-pacte-pour-en-finir-avec-les-renoncements-educatifs/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Photo-portrait-Helene-1-1-1-300x200.jpeg",
-      "publishedAt": "2026-12-04T05:00:08.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "enseignement"
-      ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a9j0cm6",
-      "title": "Mobilisation lycéenne : voyage au sein des lycées marseillais #3 Le cas du lycée Saint-Charles",
-      "summary": "Chronique de la mobilisation lycéenne à Marseille. Entretien avec Jérémy* et Frédéric* professeurs au lycée Saint-Charles par Alain Barlatier. Cet article écrit il y a quelques jours ne relate pas L’article Mobilisation lycéenne : voyage au sein des lycées marseillais #3 Le cas du lycée Saint-Charles est apparu en prem",
-      "link": "https://www.cafepedagogique.net/2026/12/04/mobilisation-lyceenne-voyage-au-sein-des-lycees-marseillais-3-le-cas-du-lycee-saint-charles/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/lyceens-1-300x225.jpeg",
-      "publishedAt": "2026-12-04T04:55:07.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "professeur"
-      ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "abvcbtr",
-      "title": "EPSillades 2.0 : une culture en mouvement en EPS",
-      "summary": "L’EPS, une culture en mouvement, c’est ce que défend Bruno Cremonesi, membre de la direction nationale du SNEP-FSU, professeur d’EPS au lycée Saint-Exupéry à Marseille qui inscrit l’EPS dans « L’article EPSillades 2.0 : une culture en mouvement en EPS est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/04/eps-bouger-pour-transformer-le-monde/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2025/11/Capture-decran-.-2025-11-25-a-19.19.22-1-e1764100031789-300x281.png",
-      "publishedAt": "2026-12-04T04:50:09.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "professeur"
-      ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
+      "urgency": 39,
+      "urgencyLevel": "basse"
     },
     {
       "id": "axvnslp",
@@ -478,8 +478,8 @@
       "keywords": [],
       "relevance": 47,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
+      "urgency": 39,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a3g5x9f",
@@ -496,7 +496,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 38,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -514,7 +514,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -532,7 +532,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -550,7 +550,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -566,7 +566,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -582,7 +582,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -598,7 +598,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -614,7 +614,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 35,
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -630,7 +630,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 27,
+      "urgency": 23,
       "urgencyLevel": "basse"
     },
     {
@@ -646,7 +646,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 27,
+      "urgency": 23,
       "urgencyLevel": "basse"
     },
     {
@@ -662,7 +662,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 27,
+      "urgency": 23,
       "urgencyLevel": "basse"
     },
     {
@@ -678,7 +678,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 27,
+      "urgency": 23,
       "urgencyLevel": "basse"
     },
     {
@@ -694,7 +694,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 27,
+      "urgency": 23,
       "urgencyLevel": "basse"
     },
     {
@@ -710,7 +710,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 27,
+      "urgency": 23,
       "urgencyLevel": "basse"
     }
   ]
