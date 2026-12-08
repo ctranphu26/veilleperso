@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:46:43.724Z",
+  "generatedAt": "2026-12-08T01:18:41.433Z",
   "themes": [
     {
       "id": "education-medias",
@@ -133,7 +133,73 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 97,
+      "urgency": 79,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "ahbujl7",
+      "title": "David Lisnard : les habits neufs du conservatisme libéral",
+      "summary": "L’ESSENTIEL Les sondages placent désormais David Lisnard en troisième position dans la course à la présidentielle, loin devant ses concurrents de droite et du centre. Son discours propose une rupture franche avec le macronisme, une dénonciation de l’« État bureaucratique », ce qui contribue à lui donner une image de no",
+      "link": "https://theconversation.com/david-lisnard-les-habits-neufs-du-conservatisme-liberal-298379",
+      "image": "https://counter.theconversation.com/content/298379/count.gif",
+      "publishedAt": "2026-12-07T15:24:31.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "image"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 79,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a83fkqq",
+      "title": "Lait entier ou écrémé : faut-il vraiment éliminer la matière grasse du lait parce qu’elle serait mauvaise pour la santé ?",
+      "summary": "L’ESSENTIEL – Lait entier et écrémé apportent des quantités équivalentes de protéines, de calcium et de lactose. – Le lait entier contient davantage de graisses saturées, des lipides dont il est démontré qu’ils augmentent le risque cardiovasculaire. – Aujourd’hui, des recherches en nutrition suggèrent que se focaliser ",
+      "link": "https://theconversation.com/lait-entier-ou-ecreme-faut-il-vraiment-eliminer-la-matiere-grasse-du-lait-parce-quelle-serait-mauvaise-pour-la-sante-298387",
+      "image": "https://counter.theconversation.com/content/298387/count.gif",
+      "publishedAt": "2026-12-07T15:26:41.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 79,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "ait3mbf",
+      "title": "« Vivre le moment présent » permet-il de réduire les injustices sociales en entreprise ?",
+      "summary": "L’ESSENTIEL Nouvelle tendance en entreprise, la pleine conscience est une attitude de présence et de non-jugement vis-à-vis du moment présent. Selon une étude, elle s’avère utile pour rendre les managers plus soucieux des injustices sociales, s’ils sont accompagnés. Reste à éviter l’essentiel : des environnements de tr",
+      "link": "https://theconversation.com/vivre-le-moment-present-permet-il-de-reduire-les-injustices-sociales-en-entreprise-293606",
+      "image": "https://counter.theconversation.com/content/293606/count.gif",
+      "publishedAt": "2026-12-07T10:31:39.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 75,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a2e9fji",
+      "title": "Primaire de la droite et du centre : pourquoi est-ce si difficile ?",
+      "summary": "Les candidats de la droite et du centre à la présidentielle 2027 (de gauche à droite sur la photo) : Bruno Retailleau (Les Républicains), David Lisnard (Nouvelle Énergie), Édouard Philippe (Horizons) et Gabriel Attal (Renaissance). Ismail Aissoub, Grégor Sauvagère, Anthony Montardy, Wasasaq8/Wikimedias, CC BY L’ESSENTI",
+      "link": "https://theconversation.com/primaire-de-la-droite-et-du-centre-pourquoi-est-ce-si-difficile-298411",
+      "image": "https://images.theconversation.com/files/776599/original/file-20261207-62-4ogfe9.png?ixlib=rb-4.1.1&amp;rect=428%2C0%2C2830%2C1886&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-07T16:38:36.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 71,
       "urgencyLevel": "haute"
     },
     {
@@ -152,8 +218,174 @@
       ],
       "relevance": 85,
       "relevanceLevel": "haute",
-      "urgency": 88,
+      "urgency": 70,
       "urgencyLevel": "haute"
+    },
+    {
+      "id": "ahdnxj5",
+      "title": "Les trois défis de la robotique pour créer des mains artificielles",
+      "summary": "Délicatesse, sensibilité, contrôle… autant de qualités que nous possédons généralement spontanément, mais qui font encore défaut aux mains robotiques. Richard Greenhill et Hugo Elias de la Shadow Robot Company, 2007, CC BY L’ESSENTIEL Les robots humanoïdes exhibent des compétences sportives incroyables et très visuelle",
+      "link": "https://theconversation.com/les-trois-defis-de-la-robotique-pour-creer-des-mains-artificielles-297583",
+      "image": "https://images.theconversation.com/files/774552/original/file-20261126-62-7o37ci.png?ixlib=rb-4.1.1&amp;rect=0%2C0%2C1373%2C915&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-07T15:27:46.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [
+        "compétence"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 70,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "adu3gcz",
+      "title": "Why Europe’s progressive parties should use strategic foresight to reclaim the future",
+      "summary": "“Take back control”, “Make America great again” are some of the most effective political slogans of the past decade, and they share a curious feature: they promise a future by pointing to the past. Across Europe, radical right parties seem to have adopted this winning formula: telling a story of where the country is he",
+      "link": "https://theconversation.com/why-europes-progressive-parties-should-use-strategic-foresight-to-reclaim-the-future-297560",
+      "image": "https://images.theconversation.com/files/653322/original/file-20250305-56-uw659u.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
+      "publishedAt": "2026-12-07T15:28:31.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 70,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "atb2xyh",
+      "title": "« Songs in the Key of Life » : l’album mythique de Stevie Wonder fête ses 50 ans",
+      "summary": "Stevie Wonder (76 ans), ici lors de la cérémonie d’ouverture du Rock & Roll Hall of Fame, à Los Angeles, en 2025. Theo Wargo/Getty Images for RRHOF L’ESSENTIEL Sorti le 28 septembre 1976, ce double album alors très attendu de Stevie Wonder, composé de 21 titres, a ébloui le public et influencé plusieurs générations d’a",
+      "link": "https://theconversation.com/songs-in-the-key-of-life-lalbum-mythique-de-stevie-wonder-fete-ses-50-ans-298171",
+      "image": "https://images.theconversation.com/files/775646/original/file-20261114-64-a2v06r.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C3743%2C2496&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-07T15:17:15.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "image"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "amb37zi",
+      "title": "Quel avenir pour la francophonie, au-delà des polémiques sur l’OIF ?",
+      "summary": "Photo de famille prise durant la cérémonie d’ouverture du dernier sommet en date de l’OIF, dans la capitale cambodgienne, le 15 novembre 2026. Site officiel du 20e sommet de la Francophonie L’ESSENTIEL Lors de son récent sommet, l’Organisation internationale de la Francophonie (OIF) a échoué à désigner son nouveau ou s",
+      "link": "https://theconversation.com/quel-avenir-pour-la-francophonie-au-dela-des-polemiques-sur-loif-298082",
+      "image": "https://images.theconversation.com/files/776247/original/file-20261204-62-37fsuj.jpg?ixlib=rb-4.1.1&amp;rect=40%2C0%2C1350%2C900&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-07T15:23:03.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ahnf0yp",
+      "title": "Le piratage de Binance, illustration de la stratégie de la Corée du Nord et des vulnérabilités du secteur des cryptomonnaies",
+      "summary": "L’ESSENTIEL Le récent piratage de la plateforme Binance révèle l’ampleur des opérations nord-coréennes de vol de cryptomonnaies. Au total, Pyongyang aurait dérobé par ce moyen l’équivalent de 11,8 milliards d’euros depuis 2017 pour financer ses programmes militaires. Les plateformes d’échange, devenues des nœuds centra",
+      "link": "https://theconversation.com/le-piratage-de-binance-illustration-de-la-strategie-de-la-coree-du-nord-et-des-vulnerabilites-du-secteur-des-cryptomonnaies-296689",
+      "image": "https://counter.theconversation.com/content/296689/count.gif",
+      "publishedAt": "2026-12-07T15:22:38.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aerv1qe",
+      "title": "Les records de froid sont plus rares que les records de chaleur dans l’hémisphère Nord, et ce n’est pas (seulement) à cause du changement climatique",
+      "summary": "Place de l’Étoile, à Paris (France), le 18 janvier 2021. Jean-Baptiste D./Unsplash, CC BY L’ESSENTIEL Le réchauffement climatique rend les épisodes de chaleur extrême plus fréquents et plus intenses. Mais il n’empêche pas des vagues de froid de continuer à se produire. Les observations accumulées depuis plusieurs décen",
+      "link": "https://theconversation.com/les-records-de-froid-sont-plus-rares-que-les-records-de-chaleur-dans-lhemisphere-nord-et-ce-nest-pas-seulement-a-cause-du-changement-climatique-298147",
+      "image": "https://images.theconversation.com/files/775571/original/file-20261202-62-furg9j.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C6000%2C3999&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-07T15:20:59.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a3zzb8q",
+      "title": "Bitcoin et Ethereum : pourquoi ce ne sont pas les mêmes conséquences géopolitiques et climatiques si on les mine au Kazakhstan plutôt qu’en Norvège",
+      "summary": "L’ESSENTIEL L’empreinte carbone des cryptomonnaies atteint en moyenne 45,7 millions de tonnes de CO₂ sur une année, ce qui correspond aux émissions d’un pays comme la Suède. Une étude met en lumière que les tensions géopolitiques, en perturbant les marchés énergétiques, modifient les coûts des cryptomonnaies et influen",
+      "link": "https://theconversation.com/bitcoin-et-ethereum-pourquoi-ce-ne-sont-pas-les-memes-consequences-geopolitiques-et-climatiques-si-on-les-mine-au-kazakhstan-plutot-quen-norvege-271221",
+      "image": "https://counter.theconversation.com/content/271221/count.gif",
+      "publishedAt": "2026-12-07T15:19:32.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a8mn4to",
+      "title": "Pourquoi les salaires mettent-ils si longtemps à rattraper les prix ?",
+      "summary": "L’ESSENTIEL Quand les prix augmentent, les salaires ne suivent pas toujours instantanément. De multiples raisons expliquent ce décalage temporel. Les salariés au smic bénéficient de revalorisations régulières, quand d’autres doivent attendre les négociations au sein de leur entreprise ou de leur branche. Selon le secte",
+      "link": "https://theconversation.com/pourquoi-les-salaires-mettent-ils-si-longtemps-a-rattraper-les-prix-296772",
+      "image": "https://counter.theconversation.com/content/296772/count.gif",
+      "publishedAt": "2026-12-07T15:19:11.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a1axbre",
+      "title": "Quand la rupture d’une alliance stratégique crée de la valeur",
+      "summary": "L’ESSENTIEL Plus de la moitié des collaborations entre entreprises échouent en l’espace de quelques années. Les alliances stratégiques entre entreprises, qui partagent des ressources tout en restant indépendantes, sont également concernées. Lorsqu’une entreprise sort d’une alliance, l’impact sur sa performance est dépe",
+      "link": "https://theconversation.com/quand-la-rupture-dune-alliance-strategique-cree-de-la-valeur-297001",
+      "image": "https://counter.theconversation.com/content/297001/count.gif",
+      "publishedAt": "2026-12-07T10:31:56.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "source"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ankxq4j",
+      "title": "« Meat proxy » : quand transmettre une réponse d’IA sans l’avoir lue devient du « bullshit »",
+      "summary": "L’ESSENTIEL Quand un collègue envoie une réponse générée par un outil d’IA sans même la lire, on parle de meat proxy. Avec les outils d’intelligence artficielle générative, certains textes sont plus longs à lire qu’à écrire. D’où l’exaspération de certaines personnes, qui assimilent ces pratiques à une production infin",
+      "link": "https://theconversation.com/meat-proxy-quand-transmettre-une-reponse-dia-sans-lavoir-lue-devient-du-bullshit-294835",
+      "image": "https://counter.theconversation.com/content/294835/count.gif",
+      "publishedAt": "2026-12-07T10:31:04.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a5xqcj3",
@@ -171,8 +403,8 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 78,
-      "urgencyLevel": "haute"
+      "urgency": 60,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ai1voe1",
@@ -190,8 +422,8 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 78,
-      "urgencyLevel": "haute"
+      "urgency": 60,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a3yr3h",
@@ -210,8 +442,8 @@
       ],
       "relevance": 71,
       "relevanceLevel": "haute",
-      "urgency": 78,
-      "urgencyLevel": "haute"
+      "urgency": 60,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ad1u6ju",
@@ -226,8 +458,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 78,
-      "urgencyLevel": "haute"
+      "urgency": 60,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "alt8nx",
@@ -242,8 +474,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 78,
-      "urgencyLevel": "haute"
+      "urgency": 60,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ar52oz7",
@@ -260,24 +492,8 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 77,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "au99d4d",
-      "title": "Embarquement immédiat pour l’épopée de l’Aéropostale",
-      "summary": "Le musée invite petits et grands, à partir de 8 ans, à suivre l’épopée des pionniers de la mythique Aéropostale. Créée en 1918, cette première ligne aérienne transatlantique de 12 000 L’article Embarquement immédiat pour l’épopée de l’Aéropostale est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/07/embarquement-immediat-pour-lepopee-de-laeropostale/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/bourget-200x300.png",
-      "publishedAt": "2026-12-07T04:28:43.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 77,
-      "urgencyLevel": "haute"
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aj3hhw",
@@ -292,8 +508,24 @@
       "keywords": [],
       "relevance": 47,
       "relevanceLevel": "moyenne",
-      "urgency": 77,
-      "urgencyLevel": "haute"
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "au99d4d",
+      "title": "Embarquement immédiat pour l’épopée de l’Aéropostale",
+      "summary": "Le musée de l’Air et de l’espace du Bourget invite petits et grands, à partir de 8 ans, à suivre l’épopée des pionniers de la mythique Aéropostale. Créée en 1918, L’article Embarquement immédiat pour l’épopée de l’Aéropostale est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/07/embarquement-immediat-pour-lepopee-de-laeropostale/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/bourget-200x300.png",
+      "publishedAt": "2026-12-07T04:28:43.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 47,
+      "relevanceLevel": "moyenne",
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a33gfqp",
@@ -308,7 +540,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 60,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -324,7 +556,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 60,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -340,7 +572,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 60,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -360,7 +592,7 @@
       ],
       "relevance": 87,
       "relevanceLevel": "haute",
-      "urgency": 51,
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
@@ -378,7 +610,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
@@ -394,8 +626,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 32,
+      "urgencyLevel": "basse"
     },
     {
       "id": "akduy5w",
@@ -410,8 +642,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 32,
+      "urgencyLevel": "basse"
     },
     {
       "id": "abgat9j",
@@ -426,8 +658,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 32,
+      "urgencyLevel": "basse"
     },
     {
       "id": "ayts379",
@@ -442,8 +674,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 32,
+      "urgencyLevel": "basse"
     },
     {
       "id": "aa4b49t",
@@ -458,8 +690,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 32,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a738fkd",
@@ -474,239 +706,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "arp7v9g",
-      "title": "Avant Internet, les lecteurs faisaient déjà pression sur les auteurs pour sauver leurs héros préférés",
-      "summary": "*Livres défendus* (*Forbidden Books*), d’Alexander Mark Rossi (1897). Bien avant les fanfictions en ligne, le roman suscitait déjà ferveur et partage entre lectrices. Domaine public L’ESSENTIEL En 1893, plus de 20 000 lecteurs ont résilié leur abonnement au magazine britannique Strand après la mort de Sherlock Holmes. ",
-      "link": "https://theconversation.com/avant-internet-les-lecteurs-faisaient-deja-pression-sur-les-auteurs-pour-sauver-leurs-heros-preferes-297598",
-      "image": "https://images.theconversation.com/files/774316/original/file-20261123-76-rn6k7x.jpg?ixlib=rb-4.1.1&amp;rect=22%2C0%2C975%2C650&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-05T08:39:36.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a9taay4",
-      "title": "Égypte ancienne : il y a plus de 3 000 ans, les ouvriers des tombes des pharaons se mettaient en grève",
-      "summary": "Des ouvriers halent la statue colossale de Djehoutyhotep, dans une gravure publiée par Gaston Maspero en 1897. Wikimedia Commons, CC BY L’ESSENTIEL À Deir el-Médineh, des artisans hautement qualifiés bâtissaient les tombes des pharaons, en échange de céréales fournies par l’État. En l’an 29 du règne de Ramsès III, priv",
-      "link": "https://theconversation.com/egypte-ancienne-il-y-a-plus-de-3-000-ans-les-ouvriers-des-tombes-des-pharaons-se-mettaient-en-greve-297252",
-      "image": "https://images.theconversation.com/files/773409/original/file-20261110-64-agl5j7.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C1524%2C1016&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-03T17:41:30.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 34,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a3ebg7s",
-      "title": "Les 50 ans de la fondation du RPR : Une machine électorale créée par Chirac, une marque aujourd’hui convoitée par le Rassemblement national",
-      "summary": "Vue du meeting de Jacques Chirac, lors des assises du RPR à Toulouse, en Haute-Garonne, en 1982. André Cros, via Wikimedia Commons, CC BY-NC-SA L’ESSENTIEL Il y a cinquante ans, le 5 décembre 1976, Jacques Chirac créait le Rassemblement pour la République, ou RPR. Le parti gaulliste avait construit sa position vis-à-vi",
-      "link": "https://theconversation.com/les-50-ans-de-la-fondation-du-rpr-une-machine-electorale-creee-par-chirac-une-marque-aujourdhui-convoitee-par-le-rassemblement-national-297884",
-      "image": "https://images.theconversation.com/files/775098/original/file-20261130-90-q3or04.jpg?ixlib=rb-4.1.1&amp;rect=33%2C32%2C1646%2C1097&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-03T15:56:32.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 33,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "aa8y3nr",
-      "title": "Moldavie : Après les drones russes, la guerre ?",
-      "summary": "L’ESSENTIEL Les incursions de drones russes dans l’espace aérien moldave ont augmenté en 2026. La présence militaire russe en Transnistrie et la proximité d’Odessa rendent possibles plusieurs scénarios d’escalade. Même si une offensive armée directe est peu probable à ce stade, Moscou pourrait exploiter le sentiment d’",
-      "link": "https://theconversation.com/moldavie-apres-les-drones-russes-la-guerre-297806",
-      "image": "https://images.theconversation.com/files/774835/original/file-20261128-62-eamt6g.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-02T15:03:34.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 26,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a3g5x9f",
-      "title": "En Normandie, gérer la ressource en eau et prévenir les risques d’inondations",
-      "summary": "L’ESSENTIEL Les littoraux et les bassins versants, comme celui de la Seine, subissent particulièrement les effets du changement climatique. Les décideurs publics ont besoin d’outils capables d’anticiper les risques d’inondations. Notre projet de recherche développe des outils de prédiction pour le littoral normand, en ",
-      "link": "https://theconversation.com/en-normandie-gerer-la-ressource-en-eau-et-prevenir-les-risques-dinondations-293483",
-      "image": "https://counter.theconversation.com/content/293483/count.gif",
-      "publishedAt": "2026-12-03T15:56:49.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "source"
-      ],
-      "relevance": 73,
-      "relevanceLevel": "haute",
-      "urgency": 23,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a1muh2k",
-      "title": "Bennu asteroid samples reveal some of life’s essential chemistry, without life",
-      "summary": "The near-Earth asteroid Bennu approaching Earth at about 80 km away on December 3, 2018, as seen by NASA's OSIRIS-REx spacecraft. Geochemists analysing return-samples from NASA's mission confirm the presence of phosphoesters -- important compounds for the formation of life that until now had not been detected on Earth ",
-      "link": "https://theconversation.com/bennu-asteroid-samples-reveal-some-of-lifes-essential-chemistry-without-life-298088",
-      "image": "https://images.theconversation.com/files/775432/original/file-20261201-62-7d9pea.gif?ixlib=rb-4.1.1&amp;rect=0%2C0%2C960%2C640&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-03T15:57:08.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [
-        "formation"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 23,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "aiixyj7",
-      "title": "Maquiller un crime en délit : quand la justice bricole, faute de place dans les tribunaux",
-      "summary": "L’ESSENTIEL « Requalifications » de viols en agressions sexuelles, de tentatives de meurtre en violences aggravées : pour désengorger les tribunaux, certains crimes sont jugés comme des délits. Une enquête menée entre 2017 et 2025 montre que cette « correctionnalisation » des crimes, illégale, est un phénomène importan",
-      "link": "https://theconversation.com/maquiller-un-crime-en-delit-quand-la-justice-bricole-faute-de-place-dans-les-tribunaux-293560",
-      "image": "https://images.theconversation.com/files/767057/original/file-20261019-60-8yu8vd.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-03T15:56:21.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "inclusion",
-      "keywords": [
-        "violences"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 23,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "ajroxph",
-      "title": "Accompagner les usages des IA génératives, est-ce vraiment formateur ?",
-      "summary": "L’ESSENTIEL Présenté comme inéluctable, l’essor des intelligences artificielles génératives (IAG) s’accompagne d’attentes croissantes en matière de formation et notamment d’esprit critique et de discernement. Les IAG sont des systèmes sociotechniques qui se caractérisent par leur indifférence à la vérité. Leurs applica",
-      "link": "https://theconversation.com/accompagner-les-usages-des-ia-generatives-est-ce-vraiment-formateur-283160",
-      "image": "https://images.theconversation.com/files/738026/original/file-20260526-71-c79v6t.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-03T15:55:27.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "esprit critique"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 23,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "ayfnirw",
-      "title": "AUKUS : pourquoi l’Australie doute d’un accord qu’elle a elle-même voulu",
-      "summary": "La militante antinucléaire Karina Lester, ambassadrice de l’ONG ICAN (prix Nobel de la paix 2017), l’amiral Chris Barrie et l’ancien ministre (et accessoirement chanteur de Midnight Oil) Peter Garrett pendant une réunion de l’AUKUS Public Inquiry, commission indépendante qui a récemment rendu un rapport très sévère sur",
-      "link": "https://theconversation.com/aukus-pourquoi-laustralie-doute-dun-accord-quelle-a-elle-meme-voulu-296231",
-      "image": "https://images.theconversation.com/files/774790/original/file-20261127-62-x2znkg.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C3840%2C2560&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-03T15:56:09.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 23,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "ascfveo",
-      "title": "Quand Noël voyage : la vie d’une fête chrétienne en terres non chrétiennes",
-      "summary": "L’ESSENTIEL Nous associons volontiers Noël à des paysages enneigés et à des traditions ancrées dans la culture occidentale. Depuis quelques années pourtant, cette fête chrétienne s’exporte en terres musulmanes, avec l’adoption de certaines pratiques de consommation notamment. Les symboles de Noël sont alors détachés de",
-      "link": "https://theconversation.com/quand-noel-voyage-la-vie-dune-fete-chretienne-en-terres-non-chretiennes-296890",
-      "image": "https://counter.theconversation.com/content/296890/count.gif",
-      "publishedAt": "2026-12-03T15:55:50.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 23,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "axu8hxz",
-      "title": "Réduire la place de la voiture en ville : vingt-cinq ans de perdus sur la base d’un malentendu ?",
-      "summary": "L’ESSENTIEL Les mesures visant à réduire la place de la voiture en ville au profit d’autres modes de transport sont souvent taxées d’impopulaires, alors que les sondages disent le contraire, depuis déjà un quart de siècle. Ces idées reçues omettent de mentionner les coûts colossaux associés à l’omniprésence de la voitu",
-      "link": "https://theconversation.com/reduire-la-place-de-la-voiture-en-ville-vingt-cinq-ans-de-perdus-sur-la-base-dun-malentendu-295596",
-      "image": "https://images.theconversation.com/files/773243/original/file-20261120-62-vkscvu.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-03T10:57:14.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 22,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a3ufkj6",
-      "title": "Sur l’astéroïde Bennu, une chimie du vivant… sans le vivant",
-      "summary": "L’astéroïde Bennu vu par la sonde OSIRIS-REx de la NASA, en approche à environ 80 kilomètres de distance, le 3 décembre 2018. NASA/Goddard/University of Arizona Toutes les cellules vivantes reposent sur une liaison chimique particulière, qui relie un atome de carbone à un atome de phosphore par l’intermédiaire d’un ato",
-      "link": "https://theconversation.com/sur-lastero-de-bennu-une-chimie-du-vivant-sans-le-vivant-297940",
-      "image": "https://images.theconversation.com/files/775380/original/file-20261201-62-7d9pea.gif?ixlib=rb-4.1.1&amp;rect=0%2C0%2C960%2C640&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-02T16:03:45.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 16,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "abltqza",
-      "title": "Services publics : Le coût invisible mais préoccupant des incivilités",
-      "summary": "L’ESSENTIEL Insultes, mépris, comportements hostiles : les incivilités envers les agents des services publics gagnent du terrain. Si ces incivilités peuvent nuire à leur engagement professionnel, elles se retournent aussi contre les usagers. Au-delà de la protection des agents, la recherche invite à interroger notre ra",
-      "link": "https://theconversation.com/services-publics-le-cout-invisible-mais-preoccupant-des-incivilites-297310",
-      "image": "https://counter.theconversation.com/content/297310/count.gif",
-      "publishedAt": "2026-12-02T15:04:05.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 16,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a5l2ags",
-      "title": "Quand Jean-Luc Mélenchon accuse le journal « le Monde » d’être « l’organe de la CIA en France », dans quelle histoire s’inscrit-il ?",
-      "summary": "L’ESSENTIEL Le 20 novembre 2026, lors d’une conférence à Sciences Po, Jean-Luc Mélenchon déclare que « le journal le Monde est l’organe central de la CIA en France ». Aucune enquête connue ne permet d’étayer cette affirmation, qui s’inscrit pourtant dans une suspicion ancienne, alimentée par l’extrême gauche et l’extrê",
-      "link": "https://theconversation.com/quand-jean-luc-melenchon-accuse-le-journal-le-monde-detre-lorgane-de-la-cia-en-france-dans-quelle-histoire-sinscrit-il-297808",
-      "image": "https://counter.theconversation.com/content/297808/count.gif",
-      "publishedAt": "2026-12-02T15:03:54.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 16,
+      "urgency": 32,
       "urgencyLevel": "basse"
     }
   ]
