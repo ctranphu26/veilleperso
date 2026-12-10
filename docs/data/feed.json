@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:59:16.751Z",
+  "generatedAt": "2026-12-10T13:06:20.475Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,40 @@
   "count": 35,
   "items": [
     {
+      "id": "avih6z7",
+      "title": "Quiz - Salaire d’appoint, le « quart en moins » : un siècle d’inégalités salariales",
+      "summary": "Les « munitionnettes », pendant la Première Guerre mondiale, se sont battues pour l’égalité salariale (ici, les ouvrières de l’usine Decauville à Corbeil dans l’Essonne, en 1915). Wikimediacommons D’un salaire réduit au « complément de revenu » aux inégalités qui persistent aujourd’hui, l’égalité salariale s’est constr",
+      "link": "https://theconversation.com/quiz-salaire-dappoint-le-quart-en-moins-un-siecle-dinegalites-salariales-298761",
+      "image": "https://images.theconversation.com/files/777303/original/file-20261209-62-7a5sgl.png?ixlib=rb-4.1.1&amp;rect=0%2C59%2C1920%2C1280&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-10T09:21:19.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "inclusion",
+      "keywords": [
+        "égalité"
+      ],
+      "relevance": 87,
+      "relevanceLevel": "haute",
+      "urgency": 86,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "af15lvr",
+      "title": "Lycée Montgrand à Marseille : quatre conseils de discipline pour l’exemple",
+      "summary": "« Cette décision est irresponsable, elle va à l’encontre de l’apaisement. » Le lycée Montgrand, comme de nombreux lycées marseillais, est soit bloqué soit fermé par l’administration quasiment sans discontinuer depuis la L’article Lycée Montgrand à Marseille : quatre conseils de discipline pour l’exemple est apparu en p",
+      "link": "https://www.cafepedagogique.net/2026/12/10/lycee-montgrand-a-marseille-quatre-conseils-de-discipline-pour-lexemple/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/montgrand-1-3-300x235.jpeg",
+      "publishedAt": "2026-12-10T04:50:03.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 81,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "a6j30xb",
       "title": "Allocations familiales : le report de la majoration pour âge pénalise d’abord les plus modestes",
       "summary": "L’ESSENTIEL Un décret gouvernemental, dont les dispositions sont entrées en vigueur le 1er mars 2026, repousse de 14 ans à 18 ans l’âge ouvrant droit à la majoration des allocations familiales afin d’économiser 1,28 milliard d’euros par an à terme. Cette réforme pèsera davantage sur les ménages les plus modestes, notam",
@@ -133,7 +167,23 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 95,
+      "urgency": 79,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "afeh613",
+      "title": "Ce que lire 3 664 articles de presse sur l’éco-anxiété m’a appris",
+      "summary": "Florilège des titres d’articles consacrés à l’éco-anxiété parus dans la presse française de 2008 à fin 2025. CC BY L’ESSENTIEL Dans le cadre de ses travaux de thèse, la doctorante Diane Garinat a recensé et analysé presque tous les articles de presse française évoquant l’éco-anxiété entre 2008 et fin 2025. Dans ce corp",
+      "link": "https://theconversation.com/ce-que-lire-3-664-articles-de-presse-sur-leco-anxiete-ma-appris-298264",
+      "image": "https://images.theconversation.com/files/775857/original/file-20261203-62-d0sk3b.jpg?ixlib=rb-4.1.1&amp;rect=185%2C49%2C1488%2C992&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-10T10:04:56.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 77,
       "urgencyLevel": "haute"
     },
     {
@@ -149,7 +199,163 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 88,
+      "urgency": 73,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aed9q8h",
+      "title": "Droits de l’enfant : le grand impensé de la formation enseignante ?",
+      "summary": "Comment placer au centre des préoccupations sociétales la Convention Internationale des Droits de l’Enfant ? Quels liens avec l’exercice de l’autorité enseignante, la formation initiale et continue des enseignants, l’amélioration L’article Droits de l’enfant : le grand impensé de la formation enseignante ? est apparu e",
+      "link": "https://www.cafepedagogique.net/2026/12/10/droits-de-lenfant-le-grand-impense-de-la-formation-enseignante/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2024/09/Bruno-Robbes-Cafe-pedagogique-207x300.jpg",
+      "publishedAt": "2026-12-10T04:39:23.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "enseignant",
+        "formation"
+      ],
+      "relevance": 98,
+      "relevanceLevel": "haute",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aiaqitv",
+      "title": "Les AESH : invisibles malgré leur rôle central dans l’école inclusive",
+      "summary": "Tout le monde estime que les AESH sont essentielles à l’épanouissement des élèves dans leur scolarité. Il est même admis qu’elles ne sont, au regard de leur utilité, pas assez L’article Les AESH : invisibles malgré leur rôle central dans l’école inclusive est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/10/les-aesh-invisibles-malgre-leur-role-central-dans-lecole-inclusive/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Felix-Rouleaud-cafe-pedagogique-300x300.jpeg",
+      "publishedAt": "2026-12-10T04:45:35.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "école",
+        "élève"
+      ],
+      "relevance": 81,
+      "relevanceLevel": "haute",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "ade2ad0",
+      "title": "École inclusive : « Le PAS crée un environnement qui, de fait, entraine une collaboration »",
+      "summary": "Rachel Jay-Manson et Serge Thomaset observent plusieurs évolutions positives à la suite de la mise en place des pôles d’appui à la scolarité (PAS). Les deux chercheurs, qui travaillent sur L’article École inclusive : « Le PAS crée un environnement qui, de fait, entraine une collaboration » est apparu en premier sur Le ",
+      "link": "https://www.cafepedagogique.net/2026/12/10/ecole-inclusive-le-pas-cree-un-environnement-qui-de-fait-entraine-une-collaboration/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Rachel-Jay-Manson-et-Serge-Thomaset-300x150.jpg",
+      "publishedAt": "2026-12-10T04:55:34.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "école"
+      ],
+      "relevance": 77,
+      "relevanceLevel": "haute",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a4u2ao0",
+      "title": "Mobilisation lycéenne : le GFEN salue une jeunesse qui veut changer l’École et la société",
+      "summary": "Le Groupe français d’éducation nouvelle (GFEN) apporte son soutien aux lycéennes et lycéens mobilisés depuis plusieurs semaines. Le mouvement pédagogique salue leur détermination et leur persévérance. Il partage leurs revendications L’article Mobilisation lycéenne : le GFEN salue une jeunesse qui veut changer l’École e",
+      "link": "https://www.cafepedagogique.net/2026/12/10/mobilisation-lyceenne-le-gfen-salue-une-jeunesse-qui-veut-changer-lecole-et-la-societe/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/07/Logo_Gfen-1536x1131-1-300x221.jpg",
+      "publishedAt": "2026-12-10T04:26:37.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "école"
+      ],
+      "relevance": 77,
+      "relevanceLevel": "haute",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "ax3laj3",
+      "title": "Travailler plus pour gagner plus : le cumul des missions est devenu la norme",
+      "summary": "L’obligation réglementaire de service n’est plus, pour l’immense majorité des enseignants, leur temps de travail réel, et le cumul se concentre là où les besoins sont les plus lourds. Selon la L’article Travailler plus pour gagner plus : le cumul des missions est devenu la norme est apparu en premier sur Le Café pédago",
+      "link": "https://www.cafepedagogique.net/2026/12/10/travailler-plus-pour-gagner-plus-le-cumul-des-missions-est-devenu-la-norme/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2024/12/Salaire-des-profs-cafe-pedagogique-300x203.jpg",
+      "publishedAt": "2026-12-10T05:00:47.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "enseignant"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a8e1dvz",
+      "title": "Appel aux dons pour un média indépendant",
+      "summary": "Vous cherchez un cadeau pour tous les jours ? Un cadeau qui dure toute l’année 2027 ? Enquêtes, reportages, témoignages, décryptage, analyses : le Café pédagogique informe. Le Café pédagogique L’article Appel aux dons pour un média indépendant est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/10/vous-etes-nombreux-a-nous-lire-aidez-nous-a-continuer/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/05/appel-aux-dons-300x200.jpg",
+      "publishedAt": "2026-12-10T04:50:51.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aoexpf7",
+      "title": "Claire Lommé : former, accompagner, sans jamais quitter le terrain",
+      "summary": "« Suis-je amie critique, accompagnatrice, tutrice … ? Et pourtant, la question est légitime et nécessaire : où et comment se placer pour être le plus utile à nos collègues, L’article Claire Lommé : former, accompagner, sans jamais quitter le terrain est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/10/claire-lomme-former-accompagner-sans-jamais-quitter-le-terrain/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/09/IMG_8953-1-e1788969892289-255x300.jpeg",
+      "publishedAt": "2026-12-10T04:30:11.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a9agn7m",
+      "title": "Un grand week-end Espagne au musée du Louvre",
+      "summary": "Le Louvre inaugure un nouveau rendez-vous festif et pluridisciplinaire, conçu pour célébrer l’univers de ses grandes expositions en compagnie d’artistes, de créateurs et de personnalités venus de tous horizons. Pour L’article Un grand week-end Espagne au musée du Louvre est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/10/un-grand-week-end-espagne-au-musee-du-louvre/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/louvre-217x300.png",
+      "publishedAt": "2026-12-10T04:28:27.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "atqv6cg",
+      "title": "Ginette Kolinka, une grande voix de la mémoire de la Shoah s’éteint",
+      "summary": "Ginette Kolinka est décédée à l’âge de 101 ans. Rescapée du camp d’extermination d’Auschwitz-Birkenau, elle avait été déportée en avril 1944, à l’âge de 19 ans, dans le même convoi L’article Ginette Kolinka, une grande voix de la mémoire de la Shoah s’éteint est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/10/ginette-kolinka-une-grande-voix-de-la-memoire-de-la-shoah-seteint/",
+      "image": null,
+      "publishedAt": "2026-12-10T04:27:54.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 40,
+      "relevanceLevel": "moyenne",
+      "urgency": 71,
       "urgencyLevel": "haute"
     },
     {
@@ -165,24 +371,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 85,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "ar6sex",
-      "title": "Annonces pour la jeunesse : les syndicats attendent des actes",
-      "summary": "La mobilisation lycéenne a fait bouger les lignes. Les syndicats de l’éducation saluent de premières avancées, mais restent sur leurs gardes. Les annonces gouvernementales sont suspendues au vote du budget L’article Annonces pour la jeunesse : les syndicats attendent des actes est apparu en premier sur Le Café pédagogi",
-      "link": "https://www.cafepedagogique.net/2026/12/09/annonces-pour-la-jeunesse-les-syndicats-attendent-des-actes/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/10/Manifestation-13-octobre-Rennes-Cafe-pedagogique-1-300x225.jpg",
-      "publishedAt": "2026-12-09T04:55:09.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 85,
-      "urgencyLevel": "haute"
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "akmda1z",
@@ -197,8 +387,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 80,
-      "urgencyLevel": "haute"
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "akrdtzg",
@@ -215,8 +405,8 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a8u6c15",
@@ -231,8 +421,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "af44s9l",
@@ -247,8 +437,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "agft64l",
@@ -263,8 +453,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "apgr9nm",
@@ -279,42 +469,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "awd6ttm",
-      "title": "Culture commune : en finir avec la hiérarchie des savoirs",
-      "summary": "Quelle culture commune l’École doit-elle transmettre ? Quels savoirs privilégier face aux défis contemporains ? Pour Denis Paget, membre du CICUR, il est urgent de repenser les contenus scolaires, de L’article Culture commune : en finir avec la hiérarchie des savoirs est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/09/culture-commune-sortir-lecole-du-carcan-des-savoirs-scolaires/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2025/09/Denis-Paget-207x300.jpg",
-      "publishedAt": "2026-12-09T04:50:59.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "école"
-      ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 74,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "a2pj36s",
-      "title": "Sélection à l’université : quand l’histoire gaullienne éclaire les débats d’aujourd’hui",
-      "summary": "Faut-il sélectionner à l’entrée de l’université ? Qui doit décider de l’orientation des jeunes ? Ces questions agitaient déjà le sommet de l’État dans les années 1960. Elles opposaient Charles L’article Sélection à l’université : quand l’histoire gaullienne éclaire les débats d’aujourd’hui est apparu en premier sur Le ",
-      "link": "https://www.cafepedagogique.net/2026/12/09/selection-a-luniversite-quand-lhistoire-gaullienne-eclaire-les-debats-daujourdhui/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/08/claude-lelievre_historien-300x200.jpg",
-      "publishedAt": "2026-12-09T04:45:12.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 74,
-      "urgencyLevel": "haute"
+      "urgency": 58,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "abhrpwi",
@@ -331,8 +487,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 56,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ambvdsf",
@@ -347,8 +503,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 55,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a9o0u6q",
@@ -363,8 +519,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 55,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aetps5f",
@@ -379,131 +535,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "a1xxyvt",
-      "title": "Observatoire des inégalités : la pauvreté au plus haut depuis vingt ans",
-      "summary": "5,6 millions de personnes vivent sous le seuil de pauvreté, soit 8,9 % de la population. Dans son nouveau rapport publié le 1er décembre 2026, l’Observatoire des inégalités s’appuie sur L’article Observatoire des inégalités : la pauvreté au plus haut depuis vingt ans est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/09/observatoire-des-inegalites-la-pauvrete-au-plus-haut-depuis-vingt-ans/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/rapport-pauvrete-cafe-pedagogique-211x300.png",
-      "publishedAt": "2026-12-09T05:00:16.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "inclusion",
-      "keywords": [
-        "égalité"
-      ],
-      "relevance": 81,
-      "relevanceLevel": "haute",
-      "urgency": 65,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ah19ul6",
-      "title": "« L’éducation réduit les risques de sombrer dans la pauvreté » – Entretien avec Jean-Pierre Véran et Jean-Paul Delahaye",
-      "summary": "« L’école n’est pas responsable de la pauvreté, mais elle est comptable de la réussite des enfants pauvres » déclarent Jean-Pierre Véran et Jean-Paul Delahaye, coordinateurs du dossier « École L’article « L’éducation réduit les risques de sombrer dans la pauvreté » – Entretien avec Jean-Pierre Véran et Jean-Paul Delaha",
-      "link": "https://www.cafepedagogique.net/2026/12/09/leducation-reduit-les-risques-de-sombrer-dans-la-pauvrete-entretien-avec-jean-pierre-veran-et-jean-paul-delahaye/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Jean-Pierre-Veran-et-Jean-Paul-Delahaye-300x201.jpg",
-      "publishedAt": "2026-12-09T04:59:15.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "école"
-      ],
-      "relevance": 64,
-      "relevanceLevel": "moyenne",
-      "urgency": 65,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "afjgia2",
-      "title": "Ce professeur de maths pourrait toucher 1 million de dollars",
-      "summary": "Quoi de mieux qu’une loterie pour faire rêver ? Jérôme Hubert figure parmi les 50 enseignants présélectionnés pour le Global Teacher Prize 2027. Professeur de mathématiques au collège Victor-Hugo de L’article Ce professeur de maths pourrait toucher 1 million de dollars est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/09/ce-professeur-de-maths-pourrait-toucher-1-million-de-dollars/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/million-300x135.png",
-      "publishedAt": "2026-12-09T04:27:57.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "enseignant",
-        "professeur"
-      ],
-      "relevance": 85,
-      "relevanceLevel": "haute",
-      "urgency": 64,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "atu0z97",
-      "title": "Faut-il découper les exercices pour ne pas décourager les élèves ?",
-      "summary": "Sophie et Fabienne enseignent toutes les deux en CM2. Lors d’un entretien croisé, elles regardent une vidéo tournée dans la classe de Sophie qui distribue une feuille de mathématiques comportant L’article Faut-il découper les exercices pour ne pas décourager les élèves ? est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/09/faut-il-decouper-les-exercices-pour-ne-pas-decourager-les-eleves/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/feuille-exo-230x300.png",
-      "publishedAt": "2026-12-09T04:30:16.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "élève",
-        "classe"
-      ],
-      "relevance": 81,
-      "relevanceLevel": "haute",
-      "urgency": 64,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "atz6ohr",
-      "title": "Cinéma sous l’Occupation : quand les images divertissent et manipulent",
-      "summary": "Entre 1940 et 1944, le cinéma français connaît une période paradoxale. Alors que les salles très fréquentées attirent le public en quête de distraction et d’évasion, l’industrie cinématographique est soumise L’article Cinéma sous l’Occupation : quand les images divertissent et manipulent est apparu en premier sur Le Ca",
-      "link": "https://www.cafepedagogique.net/2026/12/09/cinema-sous-loccupation-quand-les-images-divertissent-et-manipulent/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/ecrans-sous-contraintes-200x300.jpg",
-      "publishedAt": "2026-12-09T04:28:34.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "education-medias",
-      "keywords": [
-        "image"
-      ],
-      "relevance": 77,
-      "relevanceLevel": "haute",
-      "urgency": 64,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aqs0mkl",
-      "title": "Cinéma documentaire : « Viendra la révolution »  de Pegah Ahangarani",
-      "summary": "Proclamons-le haut et fort : « Viendra la révolution », 1er long métrage documentaire de l’actrice et cinéaste iranienne, Pegah Ahangarani, est un film essentiel, absolument magnifique, totalement bouleversant. Née L’article Cinéma documentaire : « Viendra la révolution » de Pegah Ahangarani est apparu en premier sur L",
-      "link": "https://www.cafepedagogique.net/2026/12/09/cinema-documentaire-viendra-la-revolution-de-pegah-ahangarani/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Affiche-VIENDRA-LA-RE╠uVOLUTION-221x300.jpg",
-      "publishedAt": "2026-12-09T04:28:19.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 64,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "am5m4g0",
-      "title": "Littérature jeunesse : Noël et Jour de l’an",
-      "summary": "Deux albums très drôles sur les deux grandes fêtes de fin d’année ! Le premier est l’histoire d’un loup qui gonfle très fort… mais non, qui ronfle très fort : et oui, L’article Littérature jeunesse : Noël et Jour de l’an est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/09/litterature-jeunesse-noel-et-jour-de-lan/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/litterature-jeunesse-247x300.png",
-      "publishedAt": "2026-12-09T04:29:47.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 47,
-      "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -519,7 +551,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 63,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -535,7 +567,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 63,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -554,7 +586,7 @@
       ],
       "relevance": 100,
       "relevanceLevel": "haute",
-      "urgency": 53,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -570,7 +602,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 53,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -586,7 +618,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 53,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -602,7 +634,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 53,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -620,7 +652,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -636,7 +668,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -652,7 +684,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -668,40 +700,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a2e9fji",
-      "title": "Primaire de la droite et du centre : pourquoi est-ce si difficile ?",
-      "summary": "Les candidats de la droite et du centre à la présidentielle 2027 (de gauche à droite sur la photo) : Bruno Retailleau (Les Républicains), David Lisnard (Nouvelle Énergie), Édouard Philippe (Horizons) et Gabriel Attal (Renaissance). Ismail Aissoub, Grégor Sauvagère, Anthony Montardy, Wasasaq8/Wikimedias, CC BY L’ESSENTI",
-      "link": "https://theconversation.com/primaire-de-la-droite-et-du-centre-pourquoi-est-ce-si-difficile-298411",
-      "image": "https://images.theconversation.com/files/776599/original/file-20261207-62-4ogfe9.png?ixlib=rb-4.1.1&amp;rect=428%2C0%2C2830%2C1886&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-07T16:38:36.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 38,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "adu3gcz",
-      "title": "Why Europe’s progressive parties should use strategic foresight to reclaim the future",
-      "summary": "“Take back control”, “Make America great again” are some of the most effective political slogans of the past decade, and they share a curious feature: they promise a future by pointing to the past. Across Europe, radical right parties seem to have adopted this winning formula: telling a story of where the country is he",
-      "link": "https://theconversation.com/why-europes-progressive-parties-should-use-strategic-foresight-to-reclaim-the-future-297560",
-      "image": "https://images.theconversation.com/files/653322/original/file-20250305-56-uw659u.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
-      "publishedAt": "2026-12-07T15:28:31.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 38,
-      "urgencyLevel": "basse"
     }
   ]
 }
