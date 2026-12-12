@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:54:16.143Z",
+  "generatedAt": "2026-12-12T05:08:55.723Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,73 @@
   "count": 35,
   "items": [
     {
+      "id": "amhilv4",
+      "title": "Présidentielle 2027 : les influenceurs peuvent-ils faire l’élection ?",
+      "summary": "L’ESSENTIEL Le 19 novembre, l’Arcom a annoncé que certains créateurs de contenus en ligne devront dorénavant respecter les règles du pluralisme dans le traitement de la campagne présidentielle de 2027. Cette décision est motivée par l’idée que certains influenceurs, comme HugoDécrypte, Gaspard G ou le média Legend, ont",
+      "link": "https://theconversation.com/presidentielle-2027-les-influenceurs-peuvent-ils-faire-lelection-297913",
+      "image": "https://images.theconversation.com/files/775650/original/file-20261202-62-i5eokg.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-11T13:03:46.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 84,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a6mcazw",
+      "title": "Espagne : les infox changent rarement le vote, mais elles minent la confiance",
+      "summary": "En période de campagne électorale, les fake news se multiplient. Mais quel rôle jouent-elles précisément ? Senado Federal, Flickr, CC BY, CC BY L’ESSENTIEL En Espagne, trois personnes sur quatre s’inquiètent de ne plus distinguer le vrai du faux en ligne ; un record. Les fausses vidéos changent rarement le vote, mais e",
+      "link": "https://theconversation.com/espagne-les-infox-changent-rarement-le-vote-mais-elles-minent-la-confiance-298986",
+      "image": "https://images.theconversation.com/files/777916/original/file-20261211-62-rj4jx9.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C1024%2C682&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-11T13:04:12.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "fake news",
+        "infox"
+      ],
+      "relevance": 79,
+      "relevanceLevel": "haute",
+      "urgency": 74,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "adb9ilq",
+      "title": "La résistance numérique seule ne peut pas faire basculer le vote : les leçons de la Serbie et du Brésil",
+      "summary": "Les plateformes numériques sont de plus en plus utilisées dans le monde pour mobiliser les électeurs et promouvoir l’engagement civique. Du Brésil à la Serbie, à l’approche de leurs élections respectives, les communautés surmontent la fracture numérique en combinant les nouvelles technologies et des efforts de terrain ",
+      "link": "https://theconversation.com/la-resistance-numerique-seule-ne-peut-pas-faire-basculer-le-vote-les-lecons-de-la-serbie-et-du-bresil-299013",
+      "image": "https://images.theconversation.com/files/777972/original/file-20261208-62-9asrn7.jpg?ixlib=rb-4.1.1&amp;rect=1107%2C0%2C4284%2C2854&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-11T13:06:04.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 74,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "ausd14v",
+      "title": "Pourquoi Hanoukka célèbre la reconquête du Temple de Jérusalem",
+      "summary": "La maquette Holyland de Jérusalem, aujourd’hui conservée au musée d’Israël, montre le Second Temple tel qu’il pouvait se présenter sous le règne du roi Hérode. Juan R. Cuadra/Wikimedia Commons, domaine public., CC BY L’ESSENTIEL En 167 avant notre ère, Antiochos IV profane le Temple de Jérusalem, reconquis par les juif",
+      "link": "https://theconversation.com/pourquoi-hanoukka-celebre-la-reconquete-du-temple-de-jerusalem-299028",
+      "image": "https://images.theconversation.com/files/778000/original/file-20261211-62-g7hvfc.jpg?ixlib=rb-4.1.1&amp;rect=7%2C0%2C1265%2C843&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-11T13:01:49.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 74,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "a3tjvft",
       "title": "École et éducation populaire : faire tomber les murs",
       "summary": "Comment redonner aux jeunes toute leur place dans les politiques éducatives ? Comment dépasser les cloisonnements entre l’École et l’éducation populaire ? À Romans, des enseignants, des éducateurs et des L’article École et éducation populaire : faire tomber les murs est apparu en premier sur Le Café pédagogique.",
@@ -134,8 +201,72 @@
       ],
       "relevance": 85,
       "relevanceLevel": "haute",
-      "urgency": 85,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "abxx2zr",
+      "title": "Sauver la presse indépendante ? Oui, grâce à la mutualisation !",
+      "summary": "L’ESSENTIEL Pendant longtemps, la mutualisation a été perçue comme une menace pour l’autonomie éditoriale des médias indépendants. Face à la concentration des médias, une étude met en lumière six cas de mutualisation de presse indépendante aux États-Unis et en Europe. Mais que mutualiser ? Les médias indépendants se dé",
+      "link": "https://theconversation.com/sauver-la-presse-independante-oui-grace-a-la-mutualisation-281808",
+      "image": "https://counter.theconversation.com/content/281808/count.gif",
+      "publishedAt": "2026-12-11T13:06:27.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aepodbn",
+      "title": "La manosphère, angle mort d’une pop culture qui rassemble au-delà des partis",
+      "summary": "La consommation de podcasts ou de mèmes est mal prise en compte dans de nombreuses études. Japanexperterna.se/Wikimedia Commons, CC BY-SA, CC BY L’ESSENTIEL Aux États-Unis, 741 hommes de 18 à 49 ans interrogés en septembre 2025 placent les mêmes créateurs de contenu en tête de leurs listes, quel que soit leur camp poli",
+      "link": "https://theconversation.com/la-manosphere-angle-mort-dune-pop-culture-qui-rassemble-au-dela-des-partis-298988",
+      "image": "https://images.theconversation.com/files/777923/original/file-20261211-62-mrida1.jpg?ixlib=rb-4.1.1&amp;rect=80%2C0%2C864%2C576&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-11T13:05:03.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "anmu2zv",
+      "title": "« Minecraft », les raves techno, « brainrot »… Ces nouvelles tactiques électorales rapportent-elles des voix ?",
+      "summary": "Pour se faire remarquer des plus jeunes, de nombreux partis politiques tentent de s’approprier leurs références culturelles. Mais pour quels résultats ? Wikimedia, Con Chronis/AAP, @ t_a_u_b_e_/TikTok/The Conversation, CC BY L’ESSENTIEL En Australie, une fête autour du thème de Minecraft, organisée par le Parti travail",
+      "link": "https://theconversation.com/minecraft-les-raves-techno-brainrot-ces-nouvelles-tactiques-electorales-rapportent-elles-des-voix-298987",
+      "image": "https://images.theconversation.com/files/777917/original/file-20261116-64-rkgrv7.png?ixlib=rb-4.1.1&amp;rect=124%2C0%2C1350%2C900&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-11T13:04:32.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "awyuwh7",
+      "title": "Mieux protéger les astronautes des thromboses qui peuvent survenir lors des missions spatiales",
+      "summary": "L'astronaute Peggy Whitson, dans la Station spatiale internationale en 2016. NASA, CC BY-SA Durant le confinement mis en place pour lutter contre la pandémie de Covid-19, il était conseillé de pratiquer chaque jour au moins une heure d’activité physique par jour. Séparés de nos proches, avec lesquels nous ne pouvions c",
+      "link": "https://theconversation.com/mieux-proteger-les-astronautes-des-thromboses-qui-peuvent-survenir-lors-des-missions-spatiales-298790",
+      "image": "https://images.theconversation.com/files/777368/original/file-20200507-49546-112lyya.png?ixlib=rb-4.1.1&amp;rect=1%2C0%2C977%2C651&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-11T09:08:54.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 60,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aur4vq5",
@@ -152,8 +283,24 @@
       ],
       "relevance": 91,
       "relevanceLevel": "haute",
-      "urgency": 76,
-      "urgencyLevel": "haute"
+      "urgency": 57,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ap0jy5v",
+      "title": "Le poids de Cnews dans le débat pourrait-il affecter la validité de l’élection présidentielle ?",
+      "summary": "L’ESSENTIEL L’influence de médias comme Cnews et Europe 1 serait-elle de nature à mettre en cause la sincérité du scrutin lors de l’élection présidentielle de 2027 ? Selon la loi, un scrutin, pour être valide, doit être précédé d’un débat qui ne favorise pas un courant de pensée au détriment des autres. Face aux manque",
+      "link": "https://theconversation.com/le-poids-de-cnews-dans-le-debat-pourrait-il-affecter-la-validite-de-lelection-presidentielle-298267",
+      "image": "https://counter.theconversation.com/content/298267/count.gif",
+      "publishedAt": "2026-12-10T15:28:30.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 57,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "apy01oh",
@@ -168,8 +315,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 76,
-      "urgencyLevel": "haute"
+      "urgency": 57,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a4ketcf",
@@ -184,8 +331,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 76,
-      "urgencyLevel": "haute"
+      "urgency": 57,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ai5azku",
@@ -203,8 +350,8 @@
       ],
       "relevance": 88,
       "relevanceLevel": "haute",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 56,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "at15i1u",
@@ -222,8 +369,8 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 56,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "akmbtsy",
@@ -241,8 +388,8 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 56,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ah1eo0e",
@@ -260,8 +407,8 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 56,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ae713vi",
@@ -276,8 +423,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 56,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a75c0xs",
@@ -292,24 +439,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "ap0jy5v",
-      "title": "Le poids de Cnews dans le débat pourrait-il affecter la validité de l’élection présidentielle ?",
-      "summary": "L’ESSENTIEL L’influence de médias comme Cnews et Europe 1 serait-elle de nature à mettre en cause la sincérité du scrutin lors de l’élection présidentielle de 2027 ? Selon la loi, un scrutin, pour être valide, doit être précédé d’un débat qui ne favorise pas un courant de pensée au détriment des autres. Face aux manque",
-      "link": "https://theconversation.com/le-poids-de-cnews-dans-le-debat-pourrait-il-affecter-la-validite-de-lelection-presidentielle-298267",
-      "image": "https://counter.theconversation.com/content/298267/count.gif",
-      "publishedAt": "2026-12-10T15:28:30.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 72,
-      "urgencyLevel": "haute"
+      "urgency": 56,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "avih6z7",
@@ -326,41 +457,7 @@
       ],
       "relevance": 87,
       "relevanceLevel": "haute",
-      "urgency": 67,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a6j30xb",
-      "title": "Allocations familiales : le report de la majoration pour âge pénalise d’abord les plus modestes",
-      "summary": "L’ESSENTIEL Un décret gouvernemental, dont les dispositions sont entrées en vigueur le 1er mars 2026, repousse de 14 ans à 18 ans l’âge ouvrant droit à la majoration des allocations familiales afin d’économiser 1,28 milliard d’euros par an à terme. Cette réforme pèsera davantage sur les ménages les plus modestes, notam",
-      "link": "https://theconversation.com/allocations-familiales-le-report-de-la-majoration-pour-age-penalise-dabord-les-plus-modestes-294901",
-      "image": "https://images.theconversation.com/files/768471/original/file-20261027-62-8u62et.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-09T15:12:07.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [
-        "décret"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 64,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "avr9sys",
-      "title": "Retour sur la « Panique de 1825 » en Angleterre ou l'une des premières crises financières modernes",
-      "summary": "L’ESSENTIEL En 1825, une crise financière majeure éclate en Angleterre, entraînant la faillite d’une centaine de banques et le défaut de paiement d’États comme la Colombie. L’une des premières crises financières modernes est marquée par un krach boursier et bancaire, déclenché par un excès de crédit et une spéculation ",
-      "link": "https://theconversation.com/retour-sur-la-panique-de-1825-en-angleterre-ou-lune-des-premieres-crises-financieres-modernes-272374",
-      "image": "https://counter.theconversation.com/content/272374/count.gif",
-      "publishedAt": "2026-12-10T15:46:25.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 63,
+      "urgency": 53,
       "urgencyLevel": "moyenne"
     },
     {
@@ -378,7 +475,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -396,7 +493,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -414,7 +511,23 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 47,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "avr9sys",
+      "title": "Retour sur la « Panique de 1825 » en Angleterre ou l'une des premières crises financières modernes",
+      "summary": "L’ESSENTIEL En 1825, une crise financière majeure éclate en Angleterre, entraînant la faillite d’une centaine de banques et le défaut de paiement d’États comme la Colombie. L’une des premières crises financières modernes est marquée par un krach boursier et bancaire, déclenché par un excès de crédit et une spéculation ",
+      "link": "https://theconversation.com/retour-sur-la-panique-de-1825-en-angleterre-ou-lune-des-premieres-crises-financieres-modernes-272374",
+      "image": "https://counter.theconversation.com/content/272374/count.gif",
+      "publishedAt": "2026-12-10T15:46:25.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -430,7 +543,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -446,7 +559,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -462,7 +575,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -478,7 +591,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -494,7 +607,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -510,7 +623,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -526,7 +639,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -542,23 +655,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 54,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "akmda1z",
-      "title": "Des tempêtes de Jupiter à l’écoulement des galaxies : petit voyage dans l’Univers-fluide",
-      "summary": "D’un ruisseau aux trous noirs, en passant par notre Soleil et les tempêtes de Jupiter, l’Univers est régi par les lois de la mécanique des fluides. Ici, les galaxies des Antennes en train de fusionner, capturées par le télescope spatial Hubble. Collaboration Hubble/Wikimedia Commons L’ESSENTIEL À de nombreuses échelles",
-      "link": "https://theconversation.com/des-tempetes-de-jupiter-a-lecoulement-des-galaxies-petit-voyage-dans-lunivers-fluide-298276",
-      "image": "https://images.theconversation.com/files/775983/original/file-20261203-76-d597oi.jpg?ixlib=rb-4.1.1&amp;rect=0%2C213%2C3915%2C2610&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-09T10:43:24.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -576,8 +673,8 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 44,
-      "urgencyLevel": "moyenne"
+      "urgency": 33,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a8u6c15",
@@ -592,8 +689,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 44,
-      "urgencyLevel": "moyenne"
+      "urgency": 33,
+      "urgencyLevel": "basse"
     },
     {
       "id": "af44s9l",
@@ -608,106 +705,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 44,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "agft64l",
-      "title": "Le financement de la base industrielle de défense européenne exige de nouveaux outils",
-      "summary": "L’ESSENTIEL Comment financer la base industrielle et technologique de défense européenne (BITDE) ? La question se pose d’autant plus que les efforts financiers à accomplir sont importants, et les moyens limités. Parmi les pistes à étudier figure l’idée d’une banque européenne spécialisée dans ces projets militaires. El",
-      "link": "https://theconversation.com/le-financement-de-la-base-industrielle-de-defense-europeenne-exige-de-nouveaux-outils-294201",
-      "image": "https://counter.theconversation.com/content/294201/count.gif",
-      "publishedAt": "2026-12-09T15:11:46.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 44,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "apgr9nm",
-      "title": "Pourquoi des habitants de Chicago ont-ils voulu pousser « Cloud Gate », la célèbre sculpture d’Anish Kapoor ?",
-      "summary": "Au Millennium Park de Chicago (Illinois), la sculpture *Cloud Gate*, d’Anish Kapoor, surnommée « The Bean », a fait l’objet d’une proposition aussi absurde que poétique : la déplacer de 18 centimètres. Chicago Public Library L’ESSENTIEL À Chicago, la sculpture monumentale Cloud Gate, surnommée « The Bean » (« le Harico",
-      "link": "https://theconversation.com/pourquoi-des-habitants-de-chicago-ont-ils-voulu-pousser-cloud-gate-la-celebre-sculpture-danish-kapoor-297336",
-      "image": "https://images.theconversation.com/files/776976/original/file-20261208-62-9xy7js.jpg?ixlib=rb-4.1.1&amp;rect=1%2C0%2C3996%2C2664&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-09T15:10:33.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 44,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "abhrpwi",
-      "title": "Digital resistance alone can’t swing voting – lessons from Serbia and Brazil",
-      "summary": "KEY TAKEAWAYS Social media has proven it can mobilise citizens and strengthen democracy, but it’s not enough on its own. Real-time digital activism must be combined with real-world grassroots action among communities to enable free and fair elections. Faced with the rise of far-right movements, online disinformation an",
-      "link": "https://theconversation.com/digital-resistance-alone-cant-swing-voting-lessons-from-serbia-and-brazil-298156",
-      "image": "https://images.theconversation.com/files/653322/original/file-20250305-56-uw659u.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
-      "publishedAt": "2026-12-09T11:41:43.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [
-        "formation"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ambvdsf",
-      "title": "Existe-t-il d’autres mondes habitables ? La mission PLATO scrute les exoplanètes",
-      "summary": "Les milliers de planètes répertoriées dans la galaxie sont très différentes les unes des autres, et de ce que l’on connaît dans le système solaire. ESA, CC BY-SA L’ESSENTIEL Le télescope spatial PLATO a terminé sa phase d’essais et devrait partir prochainement à Kourou, où il sera lancé par une fusée Ariane 6.2, entre ",
-      "link": "https://theconversation.com/existe-t-il-dautres-mondes-habitables-la-mission-plato-scrute-les-exoplanetes-295270",
-      "image": "https://images.theconversation.com/files/768821/original/file-20261028-52-pdne1q.png?ixlib=rb-4.1.1&amp;rect=312%2C0%2C3375%2C2250&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-09T10:43:47.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a9o0u6q",
-      "title": "Les iguanes peuvent perdre jusqu’à un quart de leur taille d’une année sur l’autre pour s’adapter aux variations climatiques",
-      "summary": "Mâle adulte d’iguane des Petites Antilles (*Iguana delicatissima*) en comportement de vigilance, sur le site des ruines de l’ancienne habitation de l’îlet Chancel, en Martinique. Florian Desigaux, Fourni par l'auteur Imaginez que vous mesuriez 1,75 m, puis 1,30 m un an plus tard. C’est, à l’échelle humaine, la réductio",
-      "link": "https://theconversation.com/les-iguanes-peuvent-perdre-jusqua-un-quart-de-leur-taille-dune-annee-sur-lautre-pour-sadapter-aux-variations-climatiques-293885",
-      "image": "https://images.theconversation.com/files/769777/original/file-20261103-78-i55ucg.jpg?ixlib=rb-4.1.1&amp;rect=0%2C166%2C4000%2C2666&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-09T10:43:40.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aetps5f",
-      "title": "Glissements de terrain, éboulements, glaciers qui s’effondrent : pour mieux les prédire, écoutons la montagne grogner",
-      "summary": "L’ESSENTIEL En montagne, les glissements de terrain sont aussi destructeurs que difficiles à prévoir. Grâce à des capteurs qui écoutent les vibrations du sol, nous pourrions mieux anticiper les pentes prêtes à céder. Cette technologie plus agile et moins coûteuse présente déjà de bons résultats, mais les scientifiques ",
-      "link": "https://theconversation.com/glissements-de-terrain-eboulements-glaciers-qui-seffondrent-pour-mieux-les-predire-ecoutons-la-montagne-grogner-298393",
-      "image": "https://counter.theconversation.com/content/298393/count.gif",
-      "publishedAt": "2026-12-09T10:43:12.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 33,
+      "urgencyLevel": "basse"
     }
   ]
 }
