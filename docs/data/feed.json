@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:08:55.723Z",
+  "generatedAt": "2026-12-12T21:35:52.635Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,24 @@
   "count": 35,
   "items": [
     {
+      "id": "anwp4h0",
+      "title": "Actualité de l’éducation du 7 au 11 décembre 2026",
+      "summary": "Entre annonces gouvernementales, sanctions disciplinaires et violences policières, la colère persiste. Le Café pédagogique donne la parole aux élèves et aux personnels. Cette semaine, les chiffres de la pauvreté interrogeant L’article Actualité de l’éducation du 7 au 11 décembre 2026 est apparu en premier sur Le Café p",
+      "link": "https://www.cafepedagogique.net/2026/12/12/actualite-de-leducation-du-7-au-11-decembre-2026/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2024/12/Salaire-des-profs-cafe-pedagogique-300x203.jpg",
+      "publishedAt": "2026-12-12T09:33:01.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "élève"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 77,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "amhilv4",
       "title": "Présidentielle 2027 : les influenceurs peuvent-ils faire l’élection ?",
       "summary": "L’ESSENTIEL Le 19 novembre, l’Arcom a annoncé que certains créateurs de contenus en ligne devront dorénavant respecter les règles du pluralisme dans le traitement de la campagne présidentielle de 2027. Cette décision est motivée par l’idée que certains influenceurs, comme HugoDécrypte, Gaspard G ou le média Legend, ont",
@@ -131,8 +149,125 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 84,
+      "urgency": 70,
       "urgencyLevel": "haute"
+    },
+    {
+      "id": "a9hwn8a",
+      "title": "Retrouvez les 14 ressources pédagogiques de la semaine",
+      "summary": "Comment transmettre la mémoire lorsque les derniers témoins disparaissent ? Cette semaine, le Café pédagogique rend hommage à Ginette Kolinka à travers des témoignages d’enseignantes et d’élèves. Il est aussi L’article Retrouvez les 14 ressources pédagogiques de la semaine est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/12/retrouvez-les-14-ressources-pedagogiques-de-la-semaine/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Ginette-Kolinka-cafe-pedagogique-225x300.jpeg",
+      "publishedAt": "2026-12-12T10:57:57.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "education-medias",
+      "keywords": [
+        "source"
+      ],
+      "relevance": 77,
+      "relevanceLevel": "haute",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a7ptl1t",
+      "title": "Appel aux dons pour un média indépendant",
+      "summary": "Vous cherchez un cadeau pour tous les jours ? Un cadeau qui dure toute l’année 2027 ? Enquêtes, reportages, témoignages, décryptage, analyses : le Café pédagogique informe. Le Café pédagogique L’article Appel aux dons pour un média indépendant est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/12/vous-etes-nombreux-a-nous-lire-aidez-nous-a-continuer/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/05/appel-aux-dons-300x200.jpg",
+      "publishedAt": "2026-12-12T11:00:51.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "acklcsh",
+      "title": "Pénuries d’enseignants : l’histoire peut-elle nous aider à anticiper les crises ?",
+      "summary": "L’ESSENTIEL La crise des lycées a relancé le débat sur le recrutement et le remplacement des professeurs. Mais pourquoi les pénuries d’enseignants semblent-elles si difficiles à résorber ? L’histoire de l’éducation révèle une alternance entre manque et excédent de candidats qui invite à repenser les politiques éducativ",
+      "link": "https://theconversation.com/penuries-denseignants-lhistoire-peut-elle-nous-aider-a-anticiper-les-crises-298455",
+      "image": "https://counter.theconversation.com/content/298455/count.gif",
+      "publishedAt": "2026-12-12T08:45:54.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [
+        "enseignant",
+        "professeur"
+      ],
+      "relevance": 83,
+      "relevanceLevel": "haute",
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "avfnxkz",
+      "title": "Comment identifier les refuges climatiques marins, essentiels à la préservation des océans du monde entier ?",
+      "summary": "L’ESSENTIEL Les refuges climatiques marins sont des zones où des conditions environnementales relativement stables aident les espèces et les écosystèmes à résister au changement climatique. Ils sont identifiés selon trois critères : faible exposition aux aléas climatiques, résilience écologique et adéquation de l’habit",
+      "link": "https://theconversation.com/comment-identifier-les-refuges-climatiques-marins-essentiels-a-la-preservation-des-oceans-du-monde-entier-297857",
+      "image": "https://counter.theconversation.com/content/297857/count.gif",
+      "publishedAt": "2026-12-12T08:46:26.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ao7f71l",
+      "title": "Le bitcoin s’effondre à cause des défaillances de sécurité : peut-il tomber à zéro ?",
+      "summary": "L’ESSENTIEL Près de 6,5 millions de Français et de Françaises détiennent des cryptoactifs en 2026. Pour toute une génération, c’est la promesse d’un enrichissement sans un gros capital de départ. Les spéculateurs en herbe oublient souvent la règle d’or de la gestion de patrimoine : sécuriser ses actifs avant de les val",
+      "link": "https://theconversation.com/le-bitcoin-seffondre-a-cause-des-defaillances-de-securite-peut-il-tomber-a-zero-298531",
+      "image": "https://counter.theconversation.com/content/298531/count.gif",
+      "publishedAt": "2026-12-12T08:45:40.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a6jwpze",
+      "title": "Au fait, combien coûte vraiment un verre d’eau ?",
+      "summary": "L’ESSENTIEL Les consommateurs ignorent largement le prix de l’eau, au robinet ou en bouteille. C’est ce que montre une recherche récente. L’écart entre les deux formes de distribution de l’eau est particulièrement sous-estimé. Le choix entre le robinet ou la bouteille n’est pas qu’une question d’argent. D’autres facteu",
+      "link": "https://theconversation.com/au-fait-combien-coute-vraiment-un-verre-deau-297677",
+      "image": "https://counter.theconversation.com/content/297677/count.gif",
+      "publishedAt": "2026-12-12T08:45:06.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a114498",
+      "title": "Dans « Dune », l’Orient fantasmé de la science-fiction",
+      "summary": "L’imaginaire d’un Orient fantasmé est largement convoqué dans *Dune*, réalisé par Denis Villeneuve. Allociné L’ESSENTIEL L’obsession des écrivains et des peintres du XIXᵉ siècle pour un Orient fantasmé a donné un nouvel élan au courant orientaliste. Cet orientalisme a lui-même irrigué les débuts de la littérature de sc",
+      "link": "https://theconversation.com/dans-dune-lorient-fantasme-de-la-science-fiction-298527",
+      "image": "https://images.theconversation.com/files/777670/original/file-20261210-76-daobvj.jpg?ixlib=rb-4.1.1&amp;rect=297%2C0%2C1005%2C670&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-12T08:44:46.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a6mcazw",
@@ -150,8 +285,8 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 74,
-      "urgencyLevel": "haute"
+      "urgency": 60,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "adb9ilq",
@@ -166,8 +301,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 74,
-      "urgencyLevel": "haute"
+      "urgency": 60,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ausd14v",
@@ -182,8 +317,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 74,
-      "urgencyLevel": "haute"
+      "urgency": 60,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a3tjvft",
@@ -201,7 +336,7 @@
       ],
       "relevance": 85,
       "relevanceLevel": "haute",
-      "urgency": 66,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -217,7 +352,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -233,7 +368,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -249,7 +384,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -265,7 +400,23 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 60,
+      "urgency": 48,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ap0jy5v",
+      "title": "Le poids de Cnews dans le débat pourrait-il affecter la validité de l’élection présidentielle ?",
+      "summary": "L’ESSENTIEL L’influence de médias comme Cnews et Europe 1 serait-elle de nature à mettre en cause la sincérité du scrutin lors de l’élection présidentielle de 2027 ? Selon la loi, un scrutin, pour être valide, doit être précédé d’un débat qui ne favorise pas un courant de pensée au détriment des autres. Face aux manque",
+      "link": "https://theconversation.com/le-poids-de-cnews-dans-le-debat-pourrait-il-affecter-la-validite-de-lelection-presidentielle-298267",
+      "image": "https://counter.theconversation.com/content/298267/count.gif",
+      "publishedAt": "2026-12-10T15:28:30.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -283,93 +434,7 @@
       ],
       "relevance": 91,
       "relevanceLevel": "haute",
-      "urgency": 57,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ap0jy5v",
-      "title": "Le poids de Cnews dans le débat pourrait-il affecter la validité de l’élection présidentielle ?",
-      "summary": "L’ESSENTIEL L’influence de médias comme Cnews et Europe 1 serait-elle de nature à mettre en cause la sincérité du scrutin lors de l’élection présidentielle de 2027 ? Selon la loi, un scrutin, pour être valide, doit être précédé d’un débat qui ne favorise pas un courant de pensée au détriment des autres. Face aux manque",
-      "link": "https://theconversation.com/le-poids-de-cnews-dans-le-debat-pourrait-il-affecter-la-validite-de-lelection-presidentielle-298267",
-      "image": "https://counter.theconversation.com/content/298267/count.gif",
-      "publishedAt": "2026-12-10T15:28:30.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 57,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "apy01oh",
-      "title": "Parole de lycéenne : « Sanctionner quelqu’un qui se bat pour ses droits, c’est de l’oppression »",
-      "summary": "« On veut juste se faire écouter »– Des poubelles devant l’entrée, un accès laissé aux collégiens et aux BTS, c’est un décor que connaissent beaucoup de lycéen.nes désormais. A L’article Parole de lycéenne : « Sanctionner quelqu’un qui se bat pour ses droits, c’est de l’oppression » est apparu en premier sur Le Café pé",
-      "link": "https://www.cafepedagogique.net/2026/12/11/parole-de-lyceenne-sanctionner-quelquun-qui-se-bat-pour-ses-droits-cest-de-loppression/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/IMG_6770-300x225.jpeg",
-      "publishedAt": "2026-12-11T05:00:29.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 57,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a4ketcf",
-      "title": "À Marseille, l’arrestation d’un lycéen exclu du lycée Montgrand « met le feu aux poudres »",
-      "summary": "« Il semblerait que la direction de notre établissement ait porté plainte pour « acte d’intimidation auprès d’un personnel dépositaire de l’autorité » à la suite du conseil de discipline de cet L’article À Marseille, l’arrestation d’un lycéen exclu du lycée Montgrand « met le feu aux poudres » est apparu en premier sur",
-      "link": "https://www.cafepedagogique.net/2026/12/11/a-marseille-larrestation-dun-lyceen-exclu-du-lycee-montgrand-met-le-feu-aux-poudres/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/flics-1-300x225.jpeg",
-      "publishedAt": "2026-12-11T04:59:29.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 57,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ai5azku",
-      "title": "Tchat Parcoursup, comment rechercher des formations ?",
-      "summary": "La carte des formations Parcoursup 2027 sera accessible à partir du 17 décembre. Comment les élèves peuvent trouver les formations qui correspondent à leur projet, peuvent décrypter les fiches descriptives L’article Tchat Parcoursup, comment rechercher des formations ? est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/11/tchat-parcoursup-comment-rechercher-des-formations/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Image_TchatParcoursup-decembre2026-300x187.png",
-      "publishedAt": "2026-12-11T04:29:47.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "élève",
-        "formation"
-      ],
-      "relevance": 88,
-      "relevanceLevel": "haute",
-      "urgency": 56,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "at15i1u",
-      "title": "Ginette Kolinka : la force de la rencontre en classe comme pratique pédagogique",
-      "summary": "Les témoins et les survivants s’éteignent. Dans cet hommage à Ginette Kolinka qui est allée à la rencontre de nombreux élèves, Marion Fellrath évoque la force de la rencontre qui L’article Ginette Kolinka : la force de la rencontre en classe comme pratique pédagogique est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/11/ginette-kolinka-la-force-de-la-rencontre-en-classe-comme-pratique-pedagogique/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Ginette-Kolinka-cafe-pedagogique-225x300.jpeg",
-      "publishedAt": "2026-12-11T04:29:46.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "élève",
-        "classe"
-      ],
-      "relevance": 81,
-      "relevanceLevel": "haute",
-      "urgency": 56,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -388,7 +453,58 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 45,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "apy01oh",
+      "title": "Parole de lycéenne : « Sanctionner quelqu’un qui se bat pour ses droits, c’est de l’oppression »",
+      "summary": "« On veut juste se faire écouter »– Des poubelles devant l’entrée, un accès laissé aux collégiens et aux BTS, c’est un décor que connaissent beaucoup de lycéen.nes désormais. A L’article Parole de lycéenne : « Sanctionner quelqu’un qui se bat pour ses droits, c’est de l’oppression » est apparu en premier sur Le Café pé",
+      "link": "https://www.cafepedagogique.net/2026/12/11/parole-de-lyceenne-sanctionner-quelquun-qui-se-bat-pour-ses-droits-cest-de-loppression/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/IMG_6770-300x225.jpeg",
+      "publishedAt": "2026-12-11T05:00:29.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 45,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a4ketcf",
+      "title": "Marseille : un lycéen arrêté chez lui après l’exclusion définitive",
+      "summary": "« Il semblerait que la direction de notre établissement ait porté plainte pour « acte d’intimidation auprès d’un personnel dépositaire de l’autorité » à la suite du conseil de discipline de cet L’article Marseille : un lycéen arrêté chez lui après l’exclusion définitive est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/11/a-marseille-larrestation-dun-lyceen-exclu-du-lycee-montgrand-met-le-feu-aux-poudres/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/flics-1-300x225.jpeg",
+      "publishedAt": "2026-12-11T04:59:29.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 45,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ai5azku",
+      "title": "Tchat Parcoursup, comment rechercher des formations ?",
+      "summary": "La carte des formations Parcoursup 2027 sera accessible à partir du 17 décembre. Comment les élèves peuvent trouver les formations qui correspondent à leur projet, peuvent décrypter les fiches descriptives L’article Tchat Parcoursup, comment rechercher des formations ? est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/11/tchat-parcoursup-comment-rechercher-des-formations/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Image_TchatParcoursup-decembre2026-300x187.png",
+      "publishedAt": "2026-12-11T04:29:47.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "élève",
+        "formation"
+      ],
+      "relevance": 88,
+      "relevanceLevel": "haute",
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -407,57 +523,7 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ae713vi",
-      "title": "Un fascinant voyage au cœur du monde minéral au Muséum de Toulouse",
-      "summary": "Entre émerveillement, voyage dans le temps et questionnement sur notre avenir, l’exposition « Minéraux, bien plus que des cailloux » révèle, jusqu’au 4 juillet 2027, toute la richesse et complexité L’article Un fascinant voyage au cœur du monde minéral au Muséum de Toulouse est apparu en premier sur Le Café pédagogique",
-      "link": "https://www.cafepedagogique.net/2026/12/11/un-fascinant-voyage-au-coeur-du-monde-mineral-au-museum-de-toulouse/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/mineraux-241x300.png",
-      "publishedAt": "2026-12-11T04:28:50.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 56,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a75c0xs",
-      "title": "Lille : sur les traces de William Turner et des artistes du Grand Tour",
-      "summary": "Comment le voyage a-t-il révolutionné l’art du paysage ? Jusqu’au 22 mars 2027, le Palais des Beaux-Arts de Lille invite à découvrir l’exposition « Voyage à l’anglaise. William Turner et L’article Lille : sur les traces de William Turner et des artistes du Grand Tour est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/11/lille-sur-les-traces-de-william-turner-et-des-artistes-du-grand-tour/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/lille-239x300.jpg",
-      "publishedAt": "2026-12-11T04:28:21.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 56,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "avih6z7",
-      "title": "Quiz - Salaire d’appoint, le « quart en moins » : un siècle d’inégalités salariales",
-      "summary": "Les « munitionnettes », pendant la Première Guerre mondiale, se sont battues pour l’égalité salariale (ici, les ouvrières de l’usine Decauville à Corbeil dans l’Essonne, en 1915). Wikimediacommons D’un salaire réduit ou du « complément de revenu » aux inégalités qui persistent aujourd’hui, l’égalité salariale s’est con",
-      "link": "https://theconversation.com/quiz-salaire-dappoint-le-quart-en-moins-un-siecle-dinegalites-salariales-298761",
-      "image": "https://images.theconversation.com/files/777303/original/file-20261209-62-7a5sgl.png?ixlib=rb-4.1.1&amp;rect=0%2C59%2C1920%2C1280&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-10T09:21:19.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "inclusion",
-      "keywords": [
-        "égalité"
-      ],
-      "relevance": 87,
-      "relevanceLevel": "haute",
-      "urgency": 53,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -475,8 +541,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a7g3hmi",
@@ -493,8 +559,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "axbztyk",
@@ -511,8 +577,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "avr9sys",
@@ -527,8 +593,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a95qq0y",
@@ -543,8 +609,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "aa2s75d",
@@ -559,8 +625,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "amd4x0r",
@@ -575,8 +641,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "als07b5",
@@ -591,8 +657,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "akfpu7w",
@@ -607,8 +673,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "aqz7g3d",
@@ -623,8 +689,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "afeh613",
@@ -639,73 +705,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 43,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "azd7shf",
-      "title": "Le vice-président face au premier ministre : les leçons de quelques expériences post-soviétiques",
-      "summary": "31 août 2026 : le président du Kazakhstan Kassym-Jomart Tokayev (à droite) annonce la nomination d’Erlan Karin au poste de vice-président, cette fonction ayant été restaurée par la nouvelle Constitution du pays, adoptée par référendum en mars 2026. Service de presse de la présdence du Kazakhstan L’ESSENTIEL Dans plusie",
-      "link": "https://theconversation.com/le-vice-president-face-au-premier-ministre-les-lecons-de-quelques-experiences-post-sovietiques-292290",
-      "image": "https://images.theconversation.com/files/767285/original/file-20261020-50-n6jgms.png?ixlib=rb-4.1.1&amp;rect=96%2C0%2C1260%2C840&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-09T15:15:35.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 43,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "akrdtzg",
-      "title": "En Chine, jusqu’où le journalisme d’investigation peut-il aller ?",
-      "summary": "En Chine, les médias sont étroitement contrôlés par le pouvoir. Pourtant, le journalisme d’investigation n’est pas inexistant. Dans une certaine mesure, il est admis de dénoncer des abus du système, mais il convient de procéder avec finesse et de soupeser longuement chaque tournure. Alain Peter, lui-même ancien journal",
-      "link": "https://theconversation.com/en-chine-jusquou-le-journalisme-dinvestigation-peut-il-aller-298224",
-      "image": "https://images.theconversation.com/files/775764/original/file-20261202-90-jzbwvq.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
-      "publishedAt": "2026-12-09T15:16:26.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "journalisme"
-      ],
-      "relevance": 79,
-      "relevanceLevel": "haute",
-      "urgency": 33,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a8u6c15",
-      "title": "Agents de la propreté urbaine : des experts de la ville trop invisibilisés",
-      "summary": "Bien que vêtu·es de tenues fluorescentes, cantonniers et cantonnières se sentent souvent invisibles (ici, travail de nuit à Lyon, en novembre 2026). Marie-Pierre Gibert, Fourni par l'auteur L’ESSENTIEL Indispensables à la bonne marche des villes, les femmes et hommes agents de propreté restent invisibilisé·es au quotid",
-      "link": "https://theconversation.com/agents-de-la-proprete-urbaine-des-experts-de-la-ville-trop-invisibilises-297097",
-      "image": "https://images.theconversation.com/files/776631/original/file-20261207-76-meaxb2.jpg?ixlib=rb-4.1.1&amp;rect=0%2C120%2C4080%2C2720&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-09T15:17:42.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 33,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "af44s9l",
-      "title": "Quand les supercalculateurs aident à prévoir le dégel du pergélisol dans la forêt boréale",
-      "summary": "L’ESSENTIEL Le pergélisol dégèle sous l’effet du changement climatique, avec des conséquences majeures : le risque de relâcher le carbone qu’il stocke bien sûr, mais aussi la déstabilisation des infrastructures établies à sa surface. Il est donc crucial de mieux comprendre et de mieux anticiper l’impact du changement c",
-      "link": "https://theconversation.com/quand-les-supercalculateurs-aident-a-prevoir-le-degel-du-pergelisol-dans-la-foret-boreale-294828",
-      "image": "https://images.theconversation.com/files/771616/original/file-20261112-64-ipbeo0.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-09T15:13:51.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 34,
       "urgencyLevel": "basse"
     }
   ]
