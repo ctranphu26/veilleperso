@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:35:52.635Z",
+  "generatedAt": "2026-12-13T11:46:48.095Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,90 @@
   "count": 35,
   "items": [
     {
+      "id": "a8lx5zx",
+      "title": "Gadi Eisenkot peut-il relancer le processus de paix à Gaza ?",
+      "summary": "L’ESSENTIEL Gadi Eisenkot a fini par obtenir une majorité à la Knesset et est donc devenu, jeudi 10 décembre, premier ministre d’Israël, succédant à Benyamin Nétanyahou, qu’il n’avait cessé de critiquer avec virulence. Dans le même temps, Israël et le Hamas ont donné leur accord au déploiement à Gaza d’une Force intern",
+      "link": "https://theconversation.com/gadi-eisenkot-peut-il-relancer-le-processus-de-paix-a-gaza-299000",
+      "image": "https://counter.theconversation.com/content/299000/count.gif",
+      "publishedAt": "2026-12-13T08:06:11.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 86,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "av0afex",
+      "title": "Comment augmenter l’immigration ? La souveraineté au siècle des Lumières",
+      "summary": "Dans ce tableau de Robert Warthmüller (1886), Frédéric le Grand inspecte la culture de la pomme de terre. Pour attirer chez lui des travailleurs exilés, le roi de Prusse se voit conseillé d’accorder aux immigrés le libre choix de leur occupation. Deutsches Historisches Museum, CC BY L’ESSENTIEL Alors que des candidats ",
+      "link": "https://theconversation.com/comment-augmenter-limmigration-la-souverainete-au-siecle-des-lumieres-298047",
+      "image": "https://images.theconversation.com/files/776933/original/file-20261208-62-7fax0l.jpg?ixlib=rb-4.1.1&amp;rect=86%2C0%2C1106%2C737&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-13T08:06:38.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "inclusion",
+      "keywords": [
+        "migration"
+      ],
+      "relevance": 73,
+      "relevanceLevel": "haute",
+      "urgency": 76,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aueey6e",
+      "title": "Non, l’IA n’a pas (encore) tué les maths",
+      "summary": "L’ESSENTIEL Le monde des mathématiques est ébranlé par les avancées de l’intelligence artificielle qui permettent de démontrer des théorèmes plus efficacement que les humains. Mais à quoi sert une preuve qu’aucun humain ne comprend ? Comment les mathématiciens peuvent-ils se servir de cette révolution pour repenser leu",
+      "link": "https://theconversation.com/non-lia-na-pas-encore-tue-les-maths-298647",
+      "image": "https://counter.theconversation.com/content/298647/count.gif",
+      "publishedAt": "2026-12-13T08:07:28.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "intelligence artificielle"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 76,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "al0eiwf",
+      "title": "Santé au travail : pourquoi les risques encourus par les femmes restent sous-estimés",
+      "summary": "L’ESSENTIEL En matière de prévention et de réparation des risques professionnels, les femmes ont longtemps fait l’objet d’une attention partielle. Les choses commencent à changer, notamment grâce aux recherches visant à comprendre comment les rapports sociaux entre les sexes, dans le travail et hors de celui-ci, influe",
+      "link": "https://theconversation.com/sante-au-travail-pourquoi-les-risques-encourus-par-les-femmes-restent-sous-estimes-298304",
+      "image": "https://counter.theconversation.com/content/298304/count.gif",
+      "publishedAt": "2026-12-13T08:07:06.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 76,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "ajb4c8t",
+      "title": "France-Maroc : les ressorts et les enjeux d’un rapprochement stratégique",
+      "summary": "L’ESSENTIEL Après plusieurs années de tensions, Paris et Rabat ont renoué un partenariat stratégique. L’alignement de Paris sur la position marocaine concernant le Sahara occidental constitue le principal marqueur politique de cette réconciliation. Économie, investissements, mobilités : un futur traité d’amitié doit in",
+      "link": "https://theconversation.com/france-maroc-les-ressorts-et-les-enjeux-dun-rapprochement-strategique-297874",
+      "image": "https://counter.theconversation.com/content/297874/count.gif",
+      "publishedAt": "2026-12-13T08:05:38.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 76,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "anwp4h0",
       "title": "Actualité de l’éducation du 7 au 11 décembre 2026",
       "summary": "Entre annonces gouvernementales, sanctions disciplinaires et violences policières, la colère persiste. Le Café pédagogique donne la parole aux élèves et aux personnels. Cette semaine, les chiffres de la pauvreté interrogeant L’article Actualité de l’éducation du 7 au 11 décembre 2026 est apparu en premier sur Le Café p",
@@ -133,8 +217,8 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 77,
-      "urgencyLevel": "haute"
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "amhilv4",
@@ -149,8 +233,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 61,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a9hwn8a",
@@ -167,7 +251,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 69,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -183,7 +267,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 69,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -202,7 +286,7 @@
       ],
       "relevance": 83,
       "relevanceLevel": "haute",
-      "urgency": 67,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -218,7 +302,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 67,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -234,7 +318,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 67,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -250,7 +334,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 67,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -266,7 +350,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 67,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -285,7 +369,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 60,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -301,7 +385,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 60,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -317,7 +401,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 60,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -336,7 +420,7 @@
       ],
       "relevance": 85,
       "relevanceLevel": "haute",
-      "urgency": 55,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -352,7 +436,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 50,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -368,7 +452,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 50,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -384,23 +468,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 50,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "awyuwh7",
-      "title": "Mieux protéger les astronautes des thromboses qui peuvent survenir lors des missions spatiales",
-      "summary": "L'astronaute Peggy Whitson, dans la Station spatiale internationale en 2016. NASA, CC BY-SA Durant le confinement mis en place pour lutter contre la pandémie de Covid-19, il était conseillé de pratiquer chaque jour au moins une heure d’activité physique par jour. Séparés de nos proches, avec lesquels nous ne pouvions c",
-      "link": "https://theconversation.com/mieux-proteger-les-astronautes-des-thromboses-qui-peuvent-survenir-lors-des-missions-spatiales-298790",
-      "image": "https://images.theconversation.com/files/777368/original/file-20200507-49546-112lyya.png?ixlib=rb-4.1.1&amp;rect=1%2C0%2C977%2C651&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-11T09:08:54.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 48,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -416,8 +484,24 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "awyuwh7",
+      "title": "Mieux protéger les astronautes des thromboses qui peuvent survenir lors des missions spatiales",
+      "summary": "L'astronaute Peggy Whitson, dans la Station spatiale internationale en 2016. NASA, CC BY-SA Durant le confinement mis en place pour lutter contre la pandémie de Covid-19, il était conseillé de pratiquer chaque jour au moins une heure d’activité physique par jour. Séparés de nos proches, avec lesquels nous ne pouvions c",
+      "link": "https://theconversation.com/mieux-proteger-les-astronautes-des-thromboses-qui-peuvent-survenir-lors-des-missions-spatiales-298790",
+      "image": "https://images.theconversation.com/files/777368/original/file-20200507-49546-112lyya.png?ixlib=rb-4.1.1&amp;rect=1%2C0%2C977%2C651&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-11T09:08:54.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 39,
+      "urgencyLevel": "basse"
     },
     {
       "id": "aur4vq5",
@@ -434,27 +518,8 @@
       ],
       "relevance": 91,
       "relevanceLevel": "haute",
-      "urgency": 45,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "akmbtsy",
-      "title": "L’IA en primaire, la grande oubliée ?",
-      "summary": "Le numérique et l’IA pour tous les âges ? Bruno Devauchelle estime que l’école primaire devient le « parent pauvre du numérique éducatif. Malgré des projets d’équipements massifs (TNE par exemple), la L’article L’IA en primaire, la grande oubliée ? est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/11/lia-au-primaire-la-grande-oubliee/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/Bruno-D-281x300.jpeg",
-      "publishedAt": "2026-12-11T04:45:08.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "école",
-        "numérique éducatif"
-      ],
-      "relevance": 64,
-      "relevanceLevel": "moyenne",
-      "urgency": 45,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "apy01oh",
@@ -469,8 +534,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 45,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a4ketcf",
@@ -485,8 +550,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 45,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "ai5azku",
@@ -504,8 +569,27 @@
       ],
       "relevance": 88,
       "relevanceLevel": "haute",
-      "urgency": 44,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "akmbtsy",
+      "title": "L’IA en primaire, la grande oubliée ?",
+      "summary": "Le numérique et l’IA pour tous les âges ? Bruno Devauchelle estime que l’école primaire devient le « parent pauvre du numérique éducatif. Malgré des projets d’équipements massifs (TNE par exemple), la L’article L’IA en primaire, la grande oubliée ? est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/11/lia-au-primaire-la-grande-oubliee/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/Bruno-D-281x300.jpeg",
+      "publishedAt": "2026-12-11T04:45:08.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "école",
+        "numérique éducatif"
+      ],
+      "relevance": 64,
+      "relevanceLevel": "moyenne",
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "ah1eo0e",
@@ -523,14 +607,14 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 44,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
-      "id": "akxkwwl",
-      "title": "Allongés sur Terre pour protéger les astronautes de la thrombose dans l’espace",
+      "id": "ajdirt7",
+      "title": "Pour protéger les astronautes des thromboses dans l’espace, les scientifiques redoublent d’ingéniosité sur Terre",
       "summary": "L’ESSENTIEL : La formation de caillots veineux peut mettre en danger les astronautes lors des longues missions spatiales. Pour comprendre comment l’impesanteur peut influer sur la survenue de tels caillots, des études qui en reproduisent certaines caractéristiques sont menées sur Terre. Les résultats permettront non se",
-      "link": "https://theconversation.com/allonges-sur-terre-pour-proteger-les-astronautes-de-la-thrombose-dans-lespace-296621",
+      "link": "https://theconversation.com/pour-proteger-les-astronautes-des-thromboses-dans-lespace-les-scientifiques-redoublent-dingeniosite-sur-terre-296621",
       "image": "https://counter.theconversation.com/content/296621/count.gif",
       "publishedAt": "2026-12-10T15:29:53.000Z",
       "source": "The Conversation (FR)",
@@ -541,43 +625,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a7g3hmi",
-      "title": "Lire sur écran : comment le « scrolling » influence-t-il nos lectures ?",
-      "summary": "L’ESSENTIEL Lire de longs textes sur écran nécessite communément de « scroller ». Contrôler le défilement d’un texte avec une souris aide les adultes à rechercher des informations. Cependant, les adolescents sont plus à l’aise avec un défilement automatique : faut-il donc repenser la manière dont on apprend à lire sur ",
-      "link": "https://theconversation.com/lire-sur-ecran-comment-le-scrolling-influence-t-il-nos-lectures-298646",
-      "image": "https://images.theconversation.com/files/776994/original/file-20261208-62-6idux9.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-10T15:25:49.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [
-        "formation"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 37,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "axbztyk",
-      "title": "Politique industrielle chinoise : ce que l’IA permet enfin de mesurer",
-      "summary": "L’ESSENTIEL La réalité de la politique industrielle chinoise est de premier abord difficile à appréhender. Elle regroupe des mesures relevant de multiples autorités, centrales ou locales. Les mesures concernées sont aussi très diverses. Les outils d’intelligence artificielle ont permis de construire des indicateurs spé",
-      "link": "https://theconversation.com/politique-industrielle-chinoise-ce-que-lia-permet-enfin-de-mesurer-298743",
-      "image": "https://counter.theconversation.com/content/298743/count.gif",
-      "publishedAt": "2026-12-10T15:25:19.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "intelligence artificielle"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -593,7 +641,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -609,7 +657,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -625,7 +673,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -641,7 +689,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -657,55 +705,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "akfpu7w",
-      "title": "Quand la « panique de 1825 » en Angleterre participe à la refonte du système financier et l’émergence du rôle de prêteur en dernier ressort",
-      "summary": "En décembre 1825, la Banque d’Angleterre, surnommée « The Old Lady of Threadneedle Street » et représentée ici, injecte secrètement 400 000 £ dans une banque londonienne en difficulté, Pole, Thornton & Co. Wikimediacommons L’ESSENTIEL En 1825, une crise financière majeure éclate en Angleterre, entraînant de nombreuses ",
-      "link": "https://theconversation.com/quand-la-panique-de-1825-en-angleterre-participe-a-la-refonte-du-systeme-financier-et-lemergence-du-role-de-preteur-en-dernier-ressort-297858",
-      "image": "https://images.theconversation.com/files/776915/original/file-20261208-90-qv1uyx.jpg?ixlib=rb-4.1.1&amp;rect=495%2C371%2C5019%2C3346&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-10T15:25:23.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 37,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "aqz7g3d",
-      "title": "« Tac, tac, hop ! » : pourquoi ces bruitages devant nos écrans ?",
-      "summary": "__ L’ESSENTIEL Face au silence croissant des interfaces numériques, nous accompagnons spontanément nos gestes de petites vocalisations (« tac », « hop »). Au guichet, ces sons rendent un travail invisible perceptible pour la personne qui formule une demande, maintenant le lien social malgré l’écran qui casse l’interact",
-      "link": "https://theconversation.com/tac-tac-hop-pourquoi-ces-bruitages-devant-nos-ecrans-297412",
-      "image": "https://counter.theconversation.com/content/297412/count.gif",
-      "publishedAt": "2026-12-10T15:24:29.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 37,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "afeh613",
-      "title": "Ce que lire 3 664 articles de presse sur l’éco-anxiété m’a appris",
-      "summary": "Florilège des titres d’articles consacrés à l’éco-anxiété parus dans la presse française de 2008 à fin 2025. CC BY L’ESSENTIEL Dans le cadre de ses travaux de thèse, la doctorante Diane Garinat a recensé et analysé presque tous les articles de presse française évoquant l’éco-anxiété entre 2008 et fin 2025. Dans ce corp",
-      "link": "https://theconversation.com/ce-que-lire-3-664-articles-de-presse-sur-leco-anxiete-ma-appris-298264",
-      "image": "https://images.theconversation.com/files/775857/original/file-20261203-62-d0sk3b.jpg?ixlib=rb-4.1.1&amp;rect=185%2C49%2C1488%2C992&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-10T10:04:56.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 34,
+      "urgency": 30,
       "urgencyLevel": "basse"
     }
   ]
