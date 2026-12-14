@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:46:48.095Z",
+  "generatedAt": "2026-12-14T03:17:54.135Z",
   "themes": [
     {
       "id": "education-medias",
@@ -131,7 +131,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 86,
+      "urgency": 71,
       "urgencyLevel": "haute"
     },
     {
@@ -149,8 +149,8 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 76,
-      "urgencyLevel": "haute"
+      "urgency": 61,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aueey6e",
@@ -167,8 +167,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 76,
-      "urgencyLevel": "haute"
+      "urgency": 61,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "al0eiwf",
@@ -183,8 +183,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 76,
-      "urgencyLevel": "haute"
+      "urgency": 61,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ajb4c8t",
@@ -199,8 +199,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 76,
-      "urgencyLevel": "haute"
+      "urgency": 61,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "anwp4h0",
@@ -217,7 +217,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 65,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -233,7 +233,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 53,
       "urgencyLevel": "moyenne"
     },
     {
@@ -251,7 +251,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 56,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -267,7 +267,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -286,7 +286,7 @@
       ],
       "relevance": 83,
       "relevanceLevel": "haute",
-      "urgency": 54,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -302,7 +302,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 54,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -318,7 +318,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 54,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -334,7 +334,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 54,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -350,7 +350,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 54,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -369,7 +369,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 51,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -385,7 +385,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -401,7 +401,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -420,56 +420,8 @@
       ],
       "relevance": 85,
       "relevanceLevel": "haute",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "abxx2zr",
-      "title": "Sauver la presse indépendante ? Oui, grâce à la mutualisation !",
-      "summary": "L’ESSENTIEL Pendant longtemps, la mutualisation a été perçue comme une menace pour l’autonomie éditoriale des médias indépendants. Face à la concentration des médias, une étude met en lumière six cas de mutualisation de presse indépendante aux États-Unis et en Europe. Mais que mutualiser ? Les médias indépendants se dé",
-      "link": "https://theconversation.com/sauver-la-presse-independante-oui-grace-a-la-mutualisation-281808",
-      "image": "https://counter.theconversation.com/content/281808/count.gif",
-      "publishedAt": "2026-12-11T13:06:27.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aepodbn",
-      "title": "La manosphère, angle mort d’une pop culture qui rassemble au-delà des partis",
-      "summary": "La consommation de podcasts ou de mèmes est mal prise en compte dans de nombreuses études. Japanexperterna.se/Wikimedia Commons, CC BY-SA, CC BY L’ESSENTIEL Aux États-Unis, 741 hommes de 18 à 49 ans interrogés en septembre 2025 placent les mêmes créateurs de contenu en tête de leurs listes, quel que soit leur camp poli",
-      "link": "https://theconversation.com/la-manosphere-angle-mort-dune-pop-culture-qui-rassemble-au-dela-des-partis-298988",
-      "image": "https://images.theconversation.com/files/777923/original/file-20261211-62-mrida1.jpg?ixlib=rb-4.1.1&amp;rect=80%2C0%2C864%2C576&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-11T13:05:03.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "anmu2zv",
-      "title": "« Minecraft », les raves techno, « brainrot »… Ces nouvelles tactiques électorales rapportent-elles des voix ?",
-      "summary": "Pour se faire remarquer des plus jeunes, de nombreux partis politiques tentent de s’approprier leurs références culturelles. Mais pour quels résultats ? Wikimedia, Con Chronis/AAP, @ t_a_u_b_e_/TikTok/The Conversation, CC BY L’ESSENTIEL En Australie, une fête autour du thème de Minecraft, organisée par le Parti travail",
-      "link": "https://theconversation.com/minecraft-les-raves-techno-brainrot-ces-nouvelles-tactiques-electorales-rapportent-elles-des-voix-298987",
-      "image": "https://images.theconversation.com/files/777917/original/file-20261116-64-rkgrv7.png?ixlib=rb-4.1.1&amp;rect=124%2C0%2C1350%2C900&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-11T13:04:32.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 39,
+      "urgencyLevel": "basse"
     },
     {
       "id": "ap0jy5v",
@@ -484,8 +436,56 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 34,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "abxx2zr",
+      "title": "Sauver la presse indépendante ? Oui, grâce à la mutualisation !",
+      "summary": "L’ESSENTIEL Pendant longtemps, la mutualisation a été perçue comme une menace pour l’autonomie éditoriale des médias indépendants. Face à la concentration des médias, une étude met en lumière six cas de mutualisation de presse indépendante aux États-Unis et en Europe. Mais que mutualiser ? Les médias indépendants se dé",
+      "link": "https://theconversation.com/sauver-la-presse-independante-oui-grace-a-la-mutualisation-281808",
+      "image": "https://counter.theconversation.com/content/281808/count.gif",
+      "publishedAt": "2026-12-11T13:06:27.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 33,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "aepodbn",
+      "title": "La manosphère, angle mort d’une pop culture qui rassemble au-delà des partis",
+      "summary": "La consommation de podcasts ou de mèmes est mal prise en compte dans de nombreuses études. Japanexperterna.se/Wikimedia Commons, CC BY-SA, CC BY L’ESSENTIEL Aux États-Unis, 741 hommes de 18 à 49 ans interrogés en septembre 2025 placent les mêmes créateurs de contenu en tête de leurs listes, quel que soit leur camp poli",
+      "link": "https://theconversation.com/la-manosphere-angle-mort-dune-pop-culture-qui-rassemble-au-dela-des-partis-298988",
+      "image": "https://images.theconversation.com/files/777923/original/file-20261211-62-mrida1.jpg?ixlib=rb-4.1.1&amp;rect=80%2C0%2C864%2C576&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-11T13:05:03.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 33,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "anmu2zv",
+      "title": "« Minecraft », les raves techno, « brainrot »… Ces nouvelles tactiques électorales rapportent-elles des voix ?",
+      "summary": "Pour se faire remarquer des plus jeunes, de nombreux partis politiques tentent de s’approprier leurs références culturelles. Mais pour quels résultats ? Wikimedia, Con Chronis/AAP, @ t_a_u_b_e_/TikTok/The Conversation, CC BY L’ESSENTIEL En Australie, une fête autour du thème de Minecraft, organisée par le Parti travail",
+      "link": "https://theconversation.com/minecraft-les-raves-techno-brainrot-ces-nouvelles-tactiques-electorales-rapportent-elles-des-voix-298987",
+      "image": "https://images.theconversation.com/files/777917/original/file-20261116-64-rkgrv7.png?ixlib=rb-4.1.1&amp;rect=124%2C0%2C1350%2C900&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-11T13:04:32.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 33,
+      "urgencyLevel": "basse"
     },
     {
       "id": "awyuwh7",
@@ -500,7 +500,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 39,
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -518,39 +518,7 @@
       ],
       "relevance": 91,
       "relevanceLevel": "haute",
-      "urgency": 37,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "apy01oh",
-      "title": "Parole de lycéenne : « Sanctionner quelqu’un qui se bat pour ses droits, c’est de l’oppression »",
-      "summary": "« On veut juste se faire écouter »– Des poubelles devant l’entrée, un accès laissé aux collégiens et aux BTS, c’est un décor que connaissent beaucoup de lycéen.nes désormais. A L’article Parole de lycéenne : « Sanctionner quelqu’un qui se bat pour ses droits, c’est de l’oppression » est apparu en premier sur Le Café pé",
-      "link": "https://www.cafepedagogique.net/2026/12/11/parole-de-lyceenne-sanctionner-quelquun-qui-se-bat-pour-ses-droits-cest-de-loppression/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/IMG_6770-300x225.jpeg",
-      "publishedAt": "2026-12-11T05:00:29.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 37,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a4ketcf",
-      "title": "Marseille : un lycéen arrêté chez lui après l’exclusion définitive",
-      "summary": "« Il semblerait que la direction de notre établissement ait porté plainte pour « acte d’intimidation auprès d’un personnel dépositaire de l’autorité » à la suite du conseil de discipline de cet L’article Marseille : un lycéen arrêté chez lui après l’exclusion définitive est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/11/a-marseille-larrestation-dun-lyceen-exclu-du-lycee-montgrand-met-le-feu-aux-poudres/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/flics-1-300x225.jpeg",
-      "publishedAt": "2026-12-11T04:59:29.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -569,7 +537,7 @@
       ],
       "relevance": 88,
       "relevanceLevel": "haute",
-      "urgency": 36,
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -588,7 +556,7 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 36,
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -607,7 +575,39 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 36,
+      "urgency": 29,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "apy01oh",
+      "title": "Parole de lycéenne : « Sanctionner quelqu’un qui se bat pour ses droits, c’est de l’oppression »",
+      "summary": "« On veut juste se faire écouter »– Des poubelles devant l’entrée, un accès laissé aux collégiens et aux BTS, c’est un décor que connaissent beaucoup de lycéen.nes désormais. A L’article Parole de lycéenne : « Sanctionner quelqu’un qui se bat pour ses droits, c’est de l’oppression » est apparu en premier sur Le Café pé",
+      "link": "https://www.cafepedagogique.net/2026/12/11/parole-de-lyceenne-sanctionner-quelquun-qui-se-bat-pour-ses-droits-cest-de-loppression/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/IMG_6770-300x225.jpeg",
+      "publishedAt": "2026-12-11T05:00:29.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 29,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "a4ketcf",
+      "title": "Marseille : un lycéen arrêté chez lui après l’exclusion définitive",
+      "summary": "« Il semblerait que la direction de notre établissement ait porté plainte pour « acte d’intimidation auprès d’un personnel dépositaire de l’autorité » à la suite du conseil de discipline de cet L’article Marseille : un lycéen arrêté chez lui après l’exclusion définitive est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/11/a-marseille-larrestation-dun-lyceen-exclu-du-lycee-montgrand-met-le-feu-aux-poudres/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/flics-1-300x225.jpeg",
+      "publishedAt": "2026-12-11T04:59:29.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -625,7 +625,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 24,
       "urgencyLevel": "basse"
     },
     {
@@ -641,7 +641,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 24,
       "urgencyLevel": "basse"
     },
     {
@@ -657,7 +657,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 24,
       "urgencyLevel": "basse"
     },
     {
@@ -673,7 +673,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 24,
       "urgencyLevel": "basse"
     },
     {
@@ -689,7 +689,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 24,
       "urgencyLevel": "basse"
     },
     {
@@ -705,7 +705,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 24,
       "urgencyLevel": "basse"
     }
   ]
