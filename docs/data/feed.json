@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:36:45.364Z",
+  "generatedAt": "2026-12-16T01:55:25.879Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,24 +119,377 @@
   "count": 35,
   "items": [
     {
-      "id": "a3juhum",
-      "title": "Alerte : les enseignants référents en souffrance",
-      "summary": "Depuis la rentrée 2026, les enseignants référents pour la scolarisation des élèves en situation de handicap (ERSEH) doivent rédiger leurs évaluations dans le Livret de parcours inclusif (LPI), un outil L’article Alerte : les enseignants référents en souffrance est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/14/alerte-les-enseignants-referents-en-souffrance/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/caroline-noir-et-blanc-1-e1797227173840-193x300.jpeg",
-      "publishedAt": "2026-12-14T04:52:10.000Z",
+      "id": "a9z7qb6",
+      "title": "Baisse démographique : les écoles de proximité, un enjeu de service public",
+      "summary": "L’ESSENTIEL D’ici à 2035, la France s’attend à une baisse de quelque 1 676 800 élèves dans ses écoles, collèges et lycées. Les petites écoles en milieu rural sont particulièrement menacées par des fermetures de classes. Cependant, au-delà de simples calculs d’effectifs, il y a des enjeux d’aménagement du territoire et ",
+      "link": "https://theconversation.com/baisse-demographique-les-ecoles-de-proximite-un-enjeu-de-service-public-296344",
+      "image": "https://images.theconversation.com/files/777336/original/file-20261209-62-7g20n4.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-15T15:08:51.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [
+        "école",
+        "élève",
+        "classe"
+      ],
+      "relevance": 90,
+      "relevanceLevel": "haute",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "alz7oml",
+      "title": "Comprimer de trop gros modèles d’intelligence artificielle : le principe de la distillation",
+      "summary": "L’ESSENTIEL Les systèmes d’IA les plus puissants sont d’énormes machines, lentes et gourmandes en électricité. Pourtant, on parvient à transvaser l’essentiel du savoir de ces gigantesques réseaux de neurones dans des modèles minuscules, capables de tourner sur des dispositifs portables, comme un téléphone ou un ordinat",
+      "link": "https://theconversation.com/comprimer-de-trop-gros-modeles-dintelligence-artificielle-le-principe-de-la-distillation-285523",
+      "image": "https://images.theconversation.com/files/777011/original/file-20261208-62-he9yz1.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-15T15:13:53.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "intelligence artificielle"
+      ],
+      "relevance": 73,
+      "relevanceLevel": "haute",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aavfofg",
+      "title": "La maladie rénale chronique : quand nos filtres s’usent en silence",
+      "summary": "L’ESSENTIEL La maladie rénale chronique, qui aboutit à la destruction de la fonction rénale, touche en France un adulte sur dix. Elle évolue silencieusement et fragilise l’ensemble de l’organisme, du cœur aux vaisseaux sanguins, en passant par les os et le cerveau. Le dépistage précoce est important, car il permet de p",
+      "link": "https://theconversation.com/la-maladie-renale-chronique-quand-nos-filtres-susent-en-silence-284998",
+      "image": "https://counter.theconversation.com/content/284998/count.gif",
+      "publishedAt": "2026-12-15T15:13:20.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a5d350h",
+      "title": "Pourquoi les partis progressistes européens devraient miser sur la prospective stratégique pour reconquérir l’avenir",
+      "summary": "L’ESSENTIEL Les partis progressistes européens n’ont plus de récit d’avenir à proposer, alors que la nostalgie de la droite séduit les électeurs. La prospective stratégique permet d’imaginer plusieurs avenirs possibles et d’en tirer des stratégies politiques concrètes. En s’en emparant, les progressistes pourraient rec",
+      "link": "https://theconversation.com/pourquoi-les-partis-progressistes-europeens-devraient-miser-sur-la-prospective-strategique-pour-reconquerir-lavenir-299016",
+      "image": "https://counter.theconversation.com/content/299016/count.gif",
+      "publishedAt": "2026-12-15T15:12:29.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a5cc6l7",
+      "title": "Musulmans de France : que vaut le récit de l’islamisation ?",
+      "summary": "Deux femmes partagent le même geste d’invocation au moment de la rupture du jeûne, l’une voilée, l’autre non : une pratique commune de l’islam, mais des manières différentes de l’habiter. Gül Işık/Pexels, CC BY L’ESSENTIEL Prière, jeûne, halal : les enquêtes d’opinion mesurent l’attachement des musulmans de France aux ",
+      "link": "https://theconversation.com/musulmans-de-france-que-vaut-le-recit-de-lislamisation-295634",
+      "image": "https://images.theconversation.com/files/772183/original/file-20261116-64-elf30x.jpg?ixlib=rb-4.1.1&amp;rect=0%2C1%2C7008%2C4672&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-15T15:12:12.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a6gu6yo",
+      "title": "États-Unis–Israël : quel avenir pour l’alliance à l’heure de la double recomposition politique ?",
+      "summary": "L’ESSENTIEL L’arrivée au pouvoir de Gadi Eisenkot ouvre une nouvelle séquence dans les relations entre Israël et les États-Unis. Aux États-Unis, le soutien bipartisan à Israël s’érode, sous l’effet des fractures partisanes et générationnelles. Dans ce contexte, l’alliance doit redéfinir ses fondements, à commencer par ",
+      "link": "https://theconversation.com/etats-unis-israel-quel-avenir-pour-lalliance-a-lheure-de-la-double-recomposition-politique-299066",
+      "image": "https://counter.theconversation.com/content/299066/count.gif",
+      "publishedAt": "2026-12-15T15:11:28.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aqtgx2",
+      "title": "Prébiotiques du sol : agir sur le microbiote pour aider les cultures ?",
+      "summary": "L’ESSENTIEL Les plantes aussi ont un microbiote, dont l’activité peut être stimulée par l’apport de prébiotiques. Les prébiotiques (extraits végétaux, éléments minéraux…) peuvent stimuler les processus naturels fertilisant les sols. Leur apport se révèle donc bénéfique sur le long terme, mais également face à des séche",
+      "link": "https://theconversation.com/prebiotiques-du-sol-agir-sur-le-microbiote-pour-aider-les-cultures-297318",
+      "image": "https://counter.theconversation.com/content/297318/count.gif",
+      "publishedAt": "2026-12-15T15:09:58.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "adfjzf",
+      "title": "« Kidultes » : ces parents qui jouent autant que leurs enfants",
+      "summary": "L’ESSENTIEL Les jouets ne sont plus réservés aux enfants. Des adultes de tout âge peuvent utiliser un jeu de construction ou d’autres types de jeux. Ce sont souvent des « kidultes ». Derrière ce mot-valise venu d’outre-Atlantique se trouvent des adultes qui adoptent des comportements autrefois réservés aux enfants. Dev",
+      "link": "https://theconversation.com/kidultes-ces-parents-qui-jouent-autant-que-leurs-enfants-295765",
+      "image": "https://counter.theconversation.com/content/295765/count.gif",
+      "publishedAt": "2026-12-15T15:07:41.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aqbhlql",
+      "title": "« La Bola Negra » : un hommage profondément émouvant à Lorca qui s’inscrit dans son héritage queer",
+      "summary": "L’ESSENTIEL Federico García Lorca est considéré comme le poète et dramaturge espagnol le plus influent du XXᵉ siècle. Le film La Bola Negra, qui sort en France cette semaine, est l’adaptation d’une de ses œuvres, dont seules quelques pages nous sont parvenues. Les réalisateurs y célèbrent le rôle que jouent les personn",
+      "link": "https://theconversation.com/la-bola-negra-un-hommage-profondement-emouvant-a-lorca-qui-sinscrit-dans-son-heritage-queer-296318",
+      "image": "https://images.theconversation.com/files/770519/original/file-20261106-64-eutepw.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
+      "publishedAt": "2026-12-15T15:06:03.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "amx2yoc",
+      "title": "Les maladies négligées : un danger dans un monde interconnecté",
+      "summary": "Micrographie électronique à transmission de particules du virus de la variole du singe (en bleu, fausses couleurs), cultivées et purifiées à partir d'une culture cellulaire. NIAID/NIH L’ESSENTIEL Ces dernières années, des épidémies telles que celles causées par les virus mpox ou Ebola, lequel est encore en cours en Rép",
+      "link": "https://theconversation.com/les-maladies-negligees-un-danger-dans-un-monde-interconnecte-298041",
+      "image": "https://images.theconversation.com/files/778649/original/file-20261215-62-z3n3hx.jpg?ixlib=rb-4.1.1&amp;rect=0%2C108%2C1157%2C771&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-15T13:25:19.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ancdmax",
+      "title": "Évolution : comment le paludisme a façonné les premières populations humaines",
+      "summary": "L’ESSENTIEL Le paludisme est un problème de santé publique majeur, responsable de centaines de milliers de décès chaque année. Ce fléau menace notre espèce depuis longtemps. Durant la majeure partie de la préhistoire, elle lui a interdit des pans entiers de territoires. Voici 15 000 ans, l’émergence d’une mutation conf",
+      "link": "https://theconversation.com/evolution-comment-le-paludisme-a-faconne-les-premieres-populations-humaines-299138",
+      "image": "https://counter.theconversation.com/content/299138/count.gif",
+      "publishedAt": "2026-12-15T13:25:09.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a8ssny7",
+      "title": "Quiz Santé – Jouez avec The Conversation pour tester vos connaissances sur la composition du lait entier et écrémé",
+      "summary": "Au supermarché, pour sa santé, faut-il privilégier l’achat de lait écrémé et se détourner du lait entier ? En d’autres termes, en matière de nutrition, est-ce pertinent de se focaliser sur la teneur en matières grasses des briques de lait ? Nous vous proposons ce Quiz Santé The Conversation pour vérifier vos connaissan",
+      "link": "https://theconversation.com/quiz-sante-jouez-avec-the-conversation-pour-tester-vos-connaissances-sur-la-composition-du-lait-entier-et-ecreme-299211",
+      "image": "https://images.theconversation.com/files/641191/original/file-20250108-15-cmvupq.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
+      "publishedAt": "2026-12-15T13:07:26.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ayqmj58",
+      "title": "Laïcité et mixité sociale : l’École publique doit redevenir la priorité",
+      "summary": "Comment tenir la promesse républicaine d’une École émancipatrice alors que les inégalités scolaires se creusent ? Dans cette tribune, Marie-Laure Tirelle, déléguée Laïcité du SE-Unsa, appelle à faire de l’École L’article Laïcité et mixité sociale : l’École publique doit redevenir la priorité est apparu en premier sur L",
+      "link": "https://www.cafepedagogique.net/2026/12/15/laicite-et-mixite-sociale-lecole-publique-doit-redevenir-la-priorite/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2025/12/Marie-Laure-Tirelle-Cafe-pedagogique-e1765133987510-221x300.jpg",
+      "publishedAt": "2026-12-15T04:32:43.000Z",
       "source": "Le Café pédagogique",
       "sourceId": "cafe-pedagogique",
       "themeId": "enseignement",
       "keywords": [
-        "élève",
-        "enseignant",
-        "évaluation"
+        "école"
       ],
-      "relevance": 88,
+      "relevance": 85,
       "relevanceLevel": "haute",
-      "urgency": 80,
-      "urgencyLevel": "haute"
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a6dk71t",
+      "title": "L’École selon David Lisnard : l’égalité à l’épreuve du libéralisme",
+      "summary": "Tapis rouge pour les inégalités et la ségrégation ? Durant son premier meeting, comme dans nombre de ses interventions, le maire de Cannes et candidat à l’élection présidentielle, David Lisnard L’article L’École selon David Lisnard : l’égalité à l’épreuve du libéralisme est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/15/lecole-selon-david-lisnard-le-libre-choix-au-risque-de-la-segregation/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Lisnard-David-272x300.png",
+      "publishedAt": "2026-12-15T05:00:47.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "inclusion",
+      "keywords": [
+        "égalité"
+      ],
+      "relevance": 81,
+      "relevanceLevel": "haute",
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a68s2ri",
+      "title": "De Madelin à Lisnard : l’éternel retour de l’école à la carte",
+      "summary": "Suppression de la carte scolaire, libre choix des familles, mise en concurrence des établissements : le programme éducatif de David Lisnard a comme un air de déjà-vu. Dès 1984, Alain L’article De Madelin à Lisnard : l’éternel retour de l’école à la carte est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/15/de-madelin-a-lisnard-leternel-retour-de-lecole-a-la-carte/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/08/claude-lelievre_historien-300x200.jpg",
+      "publishedAt": "2026-12-15T04:58:39.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "école"
+      ],
+      "relevance": 77,
+      "relevanceLevel": "haute",
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "armd65f",
+      "title": "Quand le privé s’invite dans l’École publique au nom du bien-être des jeunes",
+      "summary": "« Sous couvert d’innovation, d’agilité et d’empowerment, l’arrivée d’actions privées dans l’Éducation nationale entérine le désengagement financier et structurel de l’État, accélérant la substitution du droit universel au service public ». Présenté L’article Quand le privé s’invite dans l’École publique au nom du bien-",
+      "link": "https://www.cafepedagogique.net/2026/12/15/perm-activ-quand-le-prive-sinvite-dans-lecole-publique-au-nom-du-bien-etre-des-jeunes/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/julieRieu-e1797264900668-298x300.jpeg",
+      "publishedAt": "2026-12-15T04:35:56.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "école"
+      ],
+      "relevance": 77,
+      "relevanceLevel": "haute",
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aysuu8r",
+      "title": "Dette curriculaire : les savoirs oubliés ont un coût",
+      "summary": "Les technologies évoluent vite. Les apprentissages se construisent lentement. De la calculatrice à l’intelligence artificielle, comment introduire de nouveaux outils sans fragiliser les savoirs fondamentaux ? Nawal Madjoudj, professeure de L’article Dette curriculaire : les savoirs oubliés ont un coût est apparu en pre",
+      "link": "https://www.cafepedagogique.net/2026/12/15/dette-curriculaire-les-savoirs-oublies-ont-un-cout/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Nawal-Madjoudj-1-168x300.jpeg",
+      "publishedAt": "2026-12-15T04:45:37.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "professeur",
+        "apprentissage"
+      ],
+      "relevance": 64,
+      "relevanceLevel": "moyenne",
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "az12p0n",
+      "title": "SVT : faire parler les données sismiques par Anne Florimond",
+      "summary": "Comment faire découvrir les zones de subduction aux lycéens ? En première spécialité SVT, cette séquence pédagogique invite les élèves à confronter le modèle sismique PREM à des données scientifiques L’article SVT : faire parler les données sismiques par Anne Florimond est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/15/svt-faire-parler-les-donnees-sismiques-par-anne-florimond/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/photo2_AF-300x225.jpg",
+      "publishedAt": "2026-12-15T04:30:59.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "élève"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "anycl8l",
+      "title": "Maths : un exerciseur interactif l’arithmétique en 4e",
+      "summary": "Le site Mathix propose un exerciseur interactif destiné aux élèves de 4e. Six ateliers permettent de travailler les multiples, les diviseurs, la décomposition en facteurs premiers, le PGCD et le L’article Maths : un exerciseur interactif l’arithmétique en 4e est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/15/maths-un-exerciseur-interactif-larithmetique-en-4e/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/21.png",
+      "publishedAt": "2026-12-15T04:29:19.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "élève"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aa6iz9u",
+      "title": "Concours général du collège : un sujet zéro consacré à la myopie",
+      "summary": "A quoi va ressembler le concours général du collège ? Le sujet zéro pour l’épreuve de mathématiques et sciences (SVT et physique-chimie) porte sur la myopie. Deux heures trente et L’article Concours général du collège : un sujet zéro consacré à la myopie est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/15/concours-general-du-college-un-sujet-zero-consacre-a-la-myopie/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/myopie-300x135.png",
+      "publishedAt": "2026-12-15T04:29:05.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ag06ykg",
+      "title": "42 films gratuits pour éduquer, débattre et s’émanciper",
+      "summary": "La 22e édition du Festival International du Film d’Éducation organisée par les CEMÉA vient de se terminer à Evreux mais le festival se poursuit gratuitement en ligne en décembre et L’article 42 films gratuits pour éduquer, débattre et s’émanciper est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/15/42-films-gratuits-pour-eduquer-debattre-et-semanciper/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/cemea-300x227.png",
+      "publishedAt": "2026-12-15T04:28:27.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ac4fz3q",
+      "title": "Balzac, le vin et les ambitions sociales",
+      "summary": "Dans La Comédie humaine, Balzac accorde une place importante au vin, qui révèle les goûts, le statut social et les caractères de ses personnages : il raconte une époque, dévoile L’article Balzac, le vin et les ambitions sociales est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/15/balzac-le-vin-et-les-ambitions-sociales/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/balzac-228x300.png",
+      "publishedAt": "2026-12-15T04:28:27.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 47,
+      "relevanceLevel": "moyenne",
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aox5x02",
@@ -153,8 +506,8 @@
       ],
       "relevance": 83,
       "relevanceLevel": "haute",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 49,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "adx014w",
@@ -171,8 +524,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 49,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ahy58s6",
@@ -187,8 +540,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 49,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "avbq1nx",
@@ -203,8 +556,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 49,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aqwv9pv",
@@ -219,8 +572,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 49,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aarfdqi",
@@ -235,8 +588,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 49,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a3b9ubi",
@@ -251,8 +604,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 49,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "az99tuh",
@@ -267,8 +620,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 49,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a3u2b4s",
@@ -283,8 +636,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 49,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "amndm4l",
@@ -299,7 +652,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 68,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -315,7 +668,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -331,7 +684,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -347,361 +700,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aq54hvk",
-      "title": "Nos parents, Napoléon et Simone Veil… ce que la délibération fait au leadership",
-      "summary": "L’ESSENTIEL Face à leurs pairs, les étudiants abandonnent leurs leaders intimes (un parent, un entraîneur) au profit des grandes figures de l’histoire. Les femmes progressent dans les listes, surtout grâce à Simone Veil, mais chez les répondants masculins, une partie de ce gain disparaît dès qu’ils choisissent seuls. L",
-      "link": "https://theconversation.com/nos-parents-napoleon-et-simone-veil-ce-que-la-deliberation-fait-au-leadership-287247",
-      "image": "https://counter.theconversation.com/content/287247/count.gif",
-      "publishedAt": "2026-12-14T11:21:24.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 66,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "azhsyvi",
-      "title": "David Lisnard veut en finir avec le statut de fonctionnaire pour les nouveaux enseignants",
-      "summary": "Des enseignants recrutés sous contrat par les établissements, davantage d’autonomie pour les chefs d’établissement, suppression de la carte scolaire et instauration d’un chèque éducation. Le maire de Cannes et candidat L’article David Lisnard veut en finir avec le statut de fonctionnaire pour les nouveaux enseignants e",
-      "link": "https://www.cafepedagogique.net/2026/12/14/david-lisnard-veut-en-finir-avec-le-statut-de-fonctionnaire-pour-les-nouveaux-enseignants/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/david-lisnard-206x300.png",
-      "publishedAt": "2026-12-14T04:59:42.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "enseignant"
-      ],
-      "relevance": 81,
-      "relevanceLevel": "haute",
-      "urgency": 60,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a94usfr",
-      "title": "Carole Merle : la classe est un théâtre",
-      "summary": "En classe, ne faudrait-il pas dire le théâtre plus encore que de le lire ? Déployer une expérience de l’œuvre qui soit bien plus orale et plus vivante que d’ordinaire, L’article Carole Merle : la classe est un théâtre est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/14/carole-merle-la-classe-est-un-theatre/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Carole-Merle-167x300.jpg",
-      "publishedAt": "2026-12-14T04:30:11.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "classe"
-      ],
-      "relevance": 81,
-      "relevanceLevel": "haute",
-      "urgency": 60,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aeo0dch",
-      "title": "Inclusion scolaire : à force d’individualiser, oublie-t-on d’enseigner ?",
-      "summary": "L’école inclusive serait-elle en train de connaître un retour de bâton ? Alors que l’ambition d’accueillir tous les élèves s’est progressivement imposée dans les politiques éducatives, les critiques se multiplient, L’article Inclusion scolaire : à force d’individualiser, oublie-t-on d’enseigner ? est apparu en premier ",
-      "link": "https://www.cafepedagogique.net/2026/12/14/inclusion-scolaire-a-force-dindividualiser-oublie-t-on-denseigner/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/losego-philippe.jpg",
-      "publishedAt": "2026-12-14T04:45:17.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "inclusion",
-      "keywords": [
-        "inclusion"
-      ],
-      "relevance": 77,
-      "relevanceLevel": "haute",
-      "urgency": 60,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "apzyihq",
-      "title": "Emancipations lycéennes avec Simone de Beauvoir",
-      "summary": "« L’exemple de l’émancipation de Simone de Beauvoir parle-t-il encore aux générations contemporaines ? » Sujet de débat proposé par Olivier Thircuir, enseignant au lycée Hélène-Boucher à Paris, qui partage des ressources L’article Emancipations lycéennes avec Simone de Beauvoir est apparu en premier sur Le Café pédagog",
-      "link": "https://www.cafepedagogique.net/2026/12/14/emancipations-lyceennes-avec-simone-de-beauvoir/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Emancipations-lyceennes-avec-Simone-de-Beauvoir-270x300.png",
-      "publishedAt": "2026-12-14T04:29:34.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "education-medias",
-      "keywords": [
-        "source"
-      ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 60,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ab2l5l7",
-      "title": "Lire au lycée à l’heure de l’IA",
-      "summary": "L’Intelligence Artificielle Générative peut-elle favoriser l’engagement dans la lecture et l’appropriation d’une œuvre littéraire ? Professeure documentaliste au lycée Giraux Sannier de Saint-Martin-Boulogne, Mélanie Serret partage en ce sens un L’article Lire au lycée à l’heure de l’IA est apparu en premier sur Le Caf",
-      "link": "https://www.cafepedagogique.net/2026/12/14/lire-au-lycee-a-lheure-de-lia/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Lire-au-lycee-a-lheure-de-lIA-Pecheur-150x300.png",
-      "publishedAt": "2026-12-14T04:29:04.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "education-medias",
-      "keywords": [
-        "intelligence artificielle"
-      ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 60,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ar8t2zb",
-      "title": "Epinay-sur-Seine (93) : au lycée Feyder, « pas de retour à la normale »",
-      "summary": "« Il est essentiel d’affirmer que nous voyons le lycée et l’éducation de manière plus générale, comme émancipatrice et incompatible avec une politique sécuritaire, répressive et discrétionnaire ». Blocus depuis L’article Epinay-sur-Seine (93) : au lycée Feyder, « pas de retour à la normale » est apparu en premier sur L",
-      "link": "https://www.cafepedagogique.net/2026/12/14/epinay-sur-seine-93-au-lycee-feyder-pas-de-retour-a-la-normale/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/lycee-feyder-300x225.jpg",
-      "publishedAt": "2026-12-14T05:00:10.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 60,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a1qfpgi",
-      "title": "Élections professionnelles : la FSU en tête, suivie de l’UNSA",
-      "summary": "Que retenir des élections professionnelles qui se sont déroulées du 3 au 10 décembre ? Avec 41,78 % de participation (+2 points), elles reconduisent la FSU en tête au CSA L’article Élections professionnelles : la FSU en tête, suivie de l’UNSA est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/14/elections-professionnelles-la-fsu-en-tete-suivie-de-lunsa/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Logo_Votes-300x169.png",
-      "publishedAt": "2026-12-14T04:55:55.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 60,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "amnpvny",
-      "title": "Droits de l’enfant : une Convention trop souvent oubliée",
-      "summary": "Et si les droits de l’enfant devenaient une boussole pour les politiques éducatives ? Encore trop méconnue, la Convention internationale des droits de l’enfant peine à trouver sa place dans L’article Droits de l’enfant : une Convention trop souvent oubliée est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/14/droits-de-lenfant-une-convention-trop-souvent-oubliee/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/arton1777.jpg-225x300.webp",
-      "publishedAt": "2026-12-14T04:40:48.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 60,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a2zz0yn",
-      "title": "Sciences et société : cinq soirées pour éveiller les esprits",
-      "summary": "Cinq soirs, cinq films, cinq débats : avec le Festival Ciné Science 2026, l’Université Paris Cité vous invite, du 14 au 18 décembre, à une réflexion collective sur les défis L’article Sciences et société : cinq soirées pour éveiller les esprits est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/14/sciences-et-societe-cinq-soirees-pour-eveiller-les-esprits/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/cinesciences-300x300.jpg",
-      "publishedAt": "2026-12-14T04:28:46.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 60,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a8lx5zx",
-      "title": "Gadi Eisenkot peut-il relancer le processus de paix à Gaza ?",
-      "summary": "L’ESSENTIEL Gadi Eisenkot a fini par obtenir une majorité à la Knesset et est donc devenu, jeudi 10 décembre, premier ministre d’Israël, succédant à Benyamin Nétanyahou, qu’il n’avait cessé de critiquer avec virulence. Dans le même temps, Israël et le Hamas ont donné leur accord au déploiement à Gaza d’une Force intern",
-      "link": "https://theconversation.com/gadi-eisenkot-peut-il-relancer-le-processus-de-paix-a-gaza-299000",
-      "image": "https://counter.theconversation.com/content/299000/count.gif",
-      "publishedAt": "2026-12-13T08:06:11.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 55,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "av0afex",
-      "title": "Comment augmenter l’immigration ? La souveraineté au siècle des Lumières",
-      "summary": "Dans ce tableau de Robert Warthmüller (1886), Frédéric le Grand inspecte la culture de la pomme de terre. Pour attirer chez lui des travailleurs exilés, le roi de Prusse se voit conseillé d’accorder aux immigrés le libre choix de leur occupation. Deutsches Historisches Museum, CC BY L’ESSENTIEL Alors que des candidats ",
-      "link": "https://theconversation.com/comment-augmenter-limmigration-la-souverainete-au-siecle-des-lumieres-298047",
-      "image": "https://images.theconversation.com/files/776933/original/file-20261208-62-7fax0l.jpg?ixlib=rb-4.1.1&amp;rect=86%2C0%2C1106%2C737&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-13T08:06:38.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "inclusion",
-      "keywords": [
-        "migration"
-      ],
-      "relevance": 73,
-      "relevanceLevel": "haute",
-      "urgency": 45,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aueey6e",
-      "title": "Non, l’IA n’a pas (encore) tué les maths",
-      "summary": "L’ESSENTIEL Le monde des mathématiques est ébranlé par les avancées de l’intelligence artificielle qui permettent de démontrer des théorèmes plus efficacement que les humains. Mais à quoi sert une preuve qu’aucun humain ne comprend ? Comment les mathématiciens peuvent-ils se servir de cette révolution pour repenser leu",
-      "link": "https://theconversation.com/non-lia-na-pas-encore-tue-les-maths-298647",
-      "image": "https://counter.theconversation.com/content/298647/count.gif",
-      "publishedAt": "2026-12-13T08:07:28.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "intelligence artificielle"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 45,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "al0eiwf",
-      "title": "Santé au travail : pourquoi les risques encourus par les femmes restent sous-estimés",
-      "summary": "L’ESSENTIEL En matière de prévention et de réparation des risques professionnels, les femmes ont longtemps fait l’objet d’une attention partielle. Les choses commencent à changer, notamment grâce aux recherches visant à comprendre comment les rapports sociaux entre les sexes, dans le travail et hors de celui-ci, influe",
-      "link": "https://theconversation.com/sante-au-travail-pourquoi-les-risques-encourus-par-les-femmes-restent-sous-estimes-298304",
-      "image": "https://counter.theconversation.com/content/298304/count.gif",
-      "publishedAt": "2026-12-13T08:07:06.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 45,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ajb4c8t",
-      "title": "France-Maroc : les ressorts et les enjeux d’un rapprochement stratégique",
-      "summary": "L’ESSENTIEL Après plusieurs années de tensions, Paris et Rabat ont renoué un partenariat stratégique. L’alignement de Paris sur la position marocaine concernant le Sahara occidental constitue le principal marqueur politique de cette réconciliation. Économie, investissements, mobilités : un futur traité d’amitié doit in",
-      "link": "https://theconversation.com/france-maroc-les-ressorts-et-les-enjeux-dun-rapprochement-strategique-297874",
-      "image": "https://counter.theconversation.com/content/297874/count.gif",
-      "publishedAt": "2026-12-13T08:05:38.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 45,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "acklcsh",
-      "title": "Pénuries d’enseignants : l’histoire peut-elle nous aider à anticiper les crises ?",
-      "summary": "L’ESSENTIEL La crise des lycées a relancé le débat sur le recrutement et le remplacement des professeurs. Mais pourquoi les pénuries d’enseignants semblent-elles si difficiles à résorber ? L’histoire de l’éducation révèle une alternance entre manque et excédent de candidats qui invite à repenser les politiques éducativ",
-      "link": "https://theconversation.com/penuries-denseignants-lhistoire-peut-elle-nous-aider-a-anticiper-les-crises-298455",
-      "image": "https://counter.theconversation.com/content/298455/count.gif",
-      "publishedAt": "2026-12-12T08:45:54.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [
-        "enseignant",
-        "professeur"
-      ],
-      "relevance": 83,
-      "relevanceLevel": "haute",
-      "urgency": 32,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "avfnxkz",
-      "title": "Comment identifier les refuges climatiques marins, essentiels à la préservation des océans du monde entier ?",
-      "summary": "L’ESSENTIEL Les refuges climatiques marins sont des zones où des conditions environnementales relativement stables aident les espèces et les écosystèmes à résister au changement climatique. Ils sont identifiés selon trois critères : faible exposition aux aléas climatiques, résilience écologique et adéquation de l’habit",
-      "link": "https://theconversation.com/comment-identifier-les-refuges-climatiques-marins-essentiels-a-la-preservation-des-oceans-du-monde-entier-297857",
-      "image": "https://counter.theconversation.com/content/297857/count.gif",
-      "publishedAt": "2026-12-12T08:46:26.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 32,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "ao7f71l",
-      "title": "Le bitcoin s’effondre à cause des défaillances de sécurité : peut-il tomber à zéro ?",
-      "summary": "L’ESSENTIEL Près de 6,5 millions de Français et de Françaises détiennent des cryptoactifs en 2026. Pour toute une génération, c’est la promesse d’un enrichissement sans un gros capital de départ. Les spéculateurs en herbe oublient souvent la règle d’or de la gestion de patrimoine : sécuriser ses actifs avant de les val",
-      "link": "https://theconversation.com/le-bitcoin-seffondre-a-cause-des-defaillances-de-securite-peut-il-tomber-a-zero-298531",
-      "image": "https://counter.theconversation.com/content/298531/count.gif",
-      "publishedAt": "2026-12-12T08:45:40.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 32,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a6jwpze",
-      "title": "Au fait, combien coûte vraiment un verre d’eau ?",
-      "summary": "L’ESSENTIEL Les consommateurs ignorent largement le prix de l’eau, au robinet ou en bouteille. C’est ce que montre une recherche récente. L’écart entre les deux formes de distribution de l’eau est particulièrement sous-estimé. Le choix entre le robinet ou la bouteille n’est pas qu’une question d’argent. D’autres facteu",
-      "link": "https://theconversation.com/au-fait-combien-coute-vraiment-un-verre-deau-297677",
-      "image": "https://counter.theconversation.com/content/297677/count.gif",
-      "publishedAt": "2026-12-12T08:45:06.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 32,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a114498",
-      "title": "Dans « Dune », l’Orient fantasmé de la science-fiction",
-      "summary": "L’imaginaire d’un Orient fantasmé est largement convoqué dans *Dune*, réalisé par Denis Villeneuve. Allociné L’ESSENTIEL L’obsession des écrivains et des peintres du XIXᵉ siècle pour un Orient fantasmé a donné un nouvel élan au courant orientaliste. Cet orientalisme a lui-même irrigué les débuts de la littérature de sc",
-      "link": "https://theconversation.com/dans-dune-lorient-fantasme-de-la-science-fiction-298527",
-      "image": "https://images.theconversation.com/files/777670/original/file-20261210-76-daobvj.jpg?ixlib=rb-4.1.1&amp;rect=297%2C0%2C1005%2C670&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-12T08:44:46.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 32,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "abxx2zr",
-      "title": "Sauver la presse indépendante ? Oui, grâce à la mutualisation !",
-      "summary": "L’ESSENTIEL Pendant longtemps, la mutualisation a été perçue comme une menace pour l’autonomie éditoriale des médias indépendants. Face à la concentration des médias, une étude met en lumière six cas de mutualisation de presse indépendante aux États-Unis et en Europe. Mais que mutualiser ? Les médias indépendants se dé",
-      "link": "https://theconversation.com/sauver-la-presse-independante-oui-grace-a-la-mutualisation-281808",
-      "image": "https://counter.theconversation.com/content/281808/count.gif",
-      "publishedAt": "2026-12-11T13:06:27.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 24,
-      "urgencyLevel": "basse"
     }
   ]
 }
