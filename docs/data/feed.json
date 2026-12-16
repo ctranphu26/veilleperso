@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:43:02.450Z",
+  "generatedAt": "2026-12-16T23:45:48.266Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,22 @@
   "count": 35,
   "items": [
     {
+      "id": "ag43b8l",
+      "title": "A Arras, des personnels s’insurgent contre la nomination d’un proviseur accusé de management toxique",
+      "summary": "De nombreux personnels du lycée Guy-Mollet, à Arras, ont fait grève le 1er décembre, jour de l’arrivée d’un nouveau proviseur. Ils protestent contre cette nomination en raison des accusations graves L’article A Arras, des personnels s’insurgent contre la nomination d’un proviseur accusé de management toxique est apparu",
+      "link": "https://www.cafepedagogique.net/2026/12/16/a-arras-des-personnels-sinsurgent-contre-la-nomination-dun-proviseur-accuse-de-management-toxique/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/IMG-20261127-WA0006-300x225.jpeg",
+      "publishedAt": "2026-12-16T05:00:28.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 81,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "ax0y7u1",
       "title": "Encadrement des loyers : un outil de régulation à l’épreuve des inégalités",
       "summary": "À Paris et à Lyon-Villeurbanne, environ un tiers des annonces immobilières ne respectent pas les plafonds en 2026. Chloé Reiser, Fourni par l'auteur L’ESSENTIEL Le 19 novembre 2026, l’Assemblée nationale a entériné la prolongation pour deux ans de l’encadrement des loyers, un dispositif qui vise à préserver l’abordabil",
@@ -133,23 +149,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 88,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "ag43b8l",
-      "title": "A Arras, des personnels s’insurgent contre la nomination d’un proviseur accusé de management toxique",
-      "summary": "De nombreux personnels du lycée Guy-Mollet, à Arras, ont fait grève le 1er décembre, jour de l’arrivée d’un nouveau proviseur. Ils protestent contre cette nomination en raison des accusations graves L’article A Arras, des personnels s’insurgent contre la nomination d’un proviseur accusé de management toxique est apparu",
-      "link": "https://www.cafepedagogique.net/2026/12/16/a-arras-des-personnels-sinsurgent-contre-la-nomination-dun-proviseur-accuse-de-management-toxique/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/IMG-20261127-WA0006-300x225.jpeg",
-      "publishedAt": "2026-12-16T05:00:28.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 88,
+      "urgency": 80,
       "urgencyLevel": "haute"
     },
     {
@@ -165,7 +165,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 84,
+      "urgency": 77,
       "urgencyLevel": "haute"
     },
     {
@@ -183,7 +183,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 78,
+      "urgency": 71,
       "urgencyLevel": "haute"
     },
     {
@@ -201,7 +201,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 78,
+      "urgency": 70,
       "urgencyLevel": "haute"
     },
     {
@@ -219,7 +219,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 78,
+      "urgency": 70,
       "urgencyLevel": "haute"
     },
     {
@@ -235,7 +235,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 78,
+      "urgency": 70,
       "urgencyLevel": "haute"
     },
     {
@@ -251,7 +251,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 78,
+      "urgency": 70,
       "urgencyLevel": "haute"
     },
     {
@@ -267,7 +267,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 78,
+      "urgency": 70,
       "urgencyLevel": "haute"
     },
     {
@@ -283,7 +283,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 78,
+      "urgency": 70,
       "urgencyLevel": "haute"
     },
     {
@@ -299,7 +299,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 78,
+      "urgency": 70,
       "urgencyLevel": "haute"
     },
     {
@@ -315,7 +315,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 78,
+      "urgency": 70,
       "urgencyLevel": "haute"
     },
     {
@@ -333,8 +333,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 77,
-      "urgencyLevel": "haute"
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "avsr7zy",
@@ -349,8 +349,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 76,
-      "urgencyLevel": "haute"
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ascyvvf",
@@ -367,8 +367,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 74,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a29ut3q",
@@ -383,8 +383,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 74,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "an8jv71",
@@ -399,8 +399,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 74,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a55pad2",
@@ -415,25 +415,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 74,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "asaem5y",
-      "title": "Nouveaux programmes de SNT et PIX IA",
-      "summary": "Comment enseigner l’intelligence artificielle ? Le projet de nouveau programme de sciences numériques et technologie (SNT) en seconde et le dispositif Pix IA tentent de s’y atteler. Mais quelle articulation L’article Nouveaux programmes de SNT et PIX IA est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/16/nouveaux-programmes-de-snt-et-pix-ia/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/Bruno-D-281x300.jpeg",
-      "publishedAt": "2026-12-16T04:56:22.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "education-medias",
-      "keywords": [
-        "intelligence artificielle"
-      ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 68,
+      "urgency": 67,
       "urgencyLevel": "moyenne"
     },
     {
@@ -453,7 +435,7 @@
       ],
       "relevance": 88,
       "relevanceLevel": "haute",
-      "urgency": 67,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -471,7 +453,25 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 67,
+      "urgency": 61,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "asaem5y",
+      "title": "Nouveaux programmes de SNT et PIX IA",
+      "summary": "Comment enseigner l’intelligence artificielle ? Le projet de nouveau programme de sciences numériques et technologie (SNT) en seconde et le dispositif Pix IA tentent de s’y atteler. Mais quelle articulation L’article Nouveaux programmes de SNT et PIX IA est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/16/nouveaux-programmes-de-snt-et-pix-ia/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/Bruno-D-281x300.jpeg",
+      "publishedAt": "2026-12-16T04:56:22.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "education-medias",
+      "keywords": [
+        "intelligence artificielle"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -489,7 +489,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 67,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -505,7 +505,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 67,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -521,7 +521,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 67,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -537,7 +537,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 67,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -553,7 +553,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 67,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -573,7 +573,7 @@
       ],
       "relevance": 90,
       "relevanceLevel": "haute",
-      "urgency": 56,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -591,7 +591,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 56,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -607,7 +607,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -623,7 +623,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -639,7 +639,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -655,7 +655,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -671,7 +671,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -687,7 +687,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -703,7 +703,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 55,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     }
   ]
