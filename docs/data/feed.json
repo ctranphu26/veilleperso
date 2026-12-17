@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:44:04.097Z",
+  "generatedAt": "2026-12-17T12:24:33.780Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,61 +119,73 @@
   "count": 35,
   "items": [
     {
-      "id": "af58x1z",
-      "title": "La formation continue un levier indispensable pour le développement professionnel des enseignants",
-      "summary": "Les compétences du métier d’enseignant et plus largement d’éducateur ne peuvent se limiter ni à une formation initiale ni à la réussite à un concours. Et ce d’autant plus que L’article La formation continue un levier indispensable pour le développement professionnel des enseignants est apparu en premier sur Le Café péd",
-      "link": "https://www.cafepedagogique.net/2026/12/17/la-formation-continue-un-levier-indispensable-pour-le-developpement-professionnel-des-enseignants/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/cfdt-300x269.png",
-      "publishedAt": "2026-12-17T04:31:55.000Z",
+      "id": "a6bpfx5",
+      "title": "« Ce qui est attaqué aujourd’hui, à travers notre collègue, c’est notre droit à tous de nous exprimer » : la répression frappe les personnels",
+      "summary": "Convocations, mises à pied, mutations « dans l’intérêt du service », signalements au procureur : alors que la répression du mouvement des lycéens s’étend aux adultes qui les entourent, les L’article « Ce qui est attaqué aujourd’hui, à travers notre collègue, c’est notre droit à tous de nous exprimer » : la répression f",
+      "link": "https://www.cafepedagogique.net/2026/12/17/ce-qui-est-attaque-aujourdhui-a-travers-notre-collegue-cest-notre-droit-a-tous-de-nous-exprimer-la-repression-frappe-les-personnels/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/repression-300x161.jpeg",
+      "publishedAt": "2026-12-17T05:05:34.000Z",
       "source": "Le Café pédagogique",
       "sourceId": "cafe-pedagogique",
       "themeId": "enseignement",
-      "keywords": [
-        "enseignant",
-        "formation",
-        "compétence"
-      ],
-      "relevance": 98,
-      "relevanceLevel": "haute",
-      "urgency": 80,
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 82,
       "urgencyLevel": "haute"
     },
     {
-      "id": "as49v96",
-      "title": "AE-EPS : « Nous prônons une EPS qui contribue fortement à l’émancipation de l’élève »",
-      "summary": "En cette année scolaire aux enjeux particulièrement cruciaux pour l’Ecole, le Café pédagogique a souhaité mettre en lumière les associations enseignantes, leur engagement et leurs projets. Pour le sixième volet L’article AE-EPS : « Nous prônons une EPS qui contribue fortement à l’émancipation de l’élève » est apparu en",
-      "link": "https://www.cafepedagogique.net/2026/12/17/ae-eps-nous-pronons-une-eps-qui-contribue-fortement-a-lemancipation-de-leleve/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/AE-EPS-visuel-300x203.jpeg",
-      "publishedAt": "2026-12-17T04:30:00.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
+      "id": "a13uew2",
+      "title": "Labelling AI-generated content is our best defence against disinformation. Here’s why",
+      "summary": "Every day, millions of people read news online, scroll through social media feeds, and ask AI chatbots a myriad of questions, from health to electoral advice. Yet they are increasingly left guessing about a fundamental question: was what I am seeing created by a human or a machine? A 2025 social media survey found that",
+      "link": "https://theconversation.com/labelling-ai-generated-content-is-our-best-defence-against-disinformation-heres-why-296725",
+      "image": "https://images.theconversation.com/files/653322/original/file-20250305-56-uw659u.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
+      "publishedAt": "2026-12-17T09:50:21.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
       "themeId": "enseignement",
       "keywords": [
-        "école",
-        "élève",
-        "enseignant"
+        "formation"
       ],
-      "relevance": 85,
+      "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 80,
+      "urgency": 77,
       "urgencyLevel": "haute"
     },
     {
-      "id": "aj4p690",
-      "title": "Inscrivez-vous à « La classe, l’œuvre ! » pour 2027",
-      "summary": "Créée en 2013, « La classe, l’œuvre ! » est une opération d’éducation artistique et culturelle adossée à la « Nuit européenne des musées ». Son objectif est de favoriser le contact direct entre les L’article Inscrivez-vous à « La classe, l’œuvre ! » pour 2027 est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/17/inscrivez-vous-a-la-classe-loeuvre-pour-2027/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/La-classe-loueuvre-285x300.png",
-      "publishedAt": "2026-12-17T04:28:52.000Z",
+      "id": "abbcarp",
+      "title": "Feu de cheminée : une pollution méconnue qu’il faut rendre visible",
+      "summary": "En France, près de 40 000 décès par an sont attribués aux particules fines (PM2,5). La première source de cette pollution de l’air est le chauffage domestique au bois. Stéphane Juban/Unsplash, CC BY L’ESSENTIEL En France, le chauffage domestique au bois émet plus de la moitié des particules fines PM2,5, le polluant de ",
+      "link": "https://theconversation.com/feu-de-cheminee-une-pollution-meconnue-quil-faut-rendre-visible-298670",
+      "image": "https://images.theconversation.com/files/777031/original/file-20261208-62-f7cy7e.jpg?ixlib=rb-4.1.1&amp;rect=0%2C336%2C4032%2C2688&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-17T09:32:52.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "source"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 77,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a29r29f",
+      "title": "Les mathématiques, championnes des spécialités… et des inégalités",
+      "summary": "Choisies par deux élèves sur trois, les mathématiques sont la spécialité la plus suivie en Première toutes combinaisons confondues. Qu’est-ce qui se cache derrière ce chiffre ? Adoptées par 65% L’article Les mathématiques, championnes des spécialités… et des inégalités est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/17/les-mathematiques-championnes-des-specialites-et-des-inegalites/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/specialite-filles-garcon.png",
+      "publishedAt": "2026-12-17T05:00:38.000Z",
       "source": "Le Café pédagogique",
       "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
+      "themeId": "inclusion",
       "keywords": [
-        "classe"
+        "égalité"
       ],
-      "relevance": 81,
+      "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 80,
+      "urgency": 72,
       "urgencyLevel": "haute"
     },
     {
@@ -193,7 +205,97 @@
       ],
       "relevance": 71,
       "relevanceLevel": "haute",
-      "urgency": 80,
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aa35swf",
+      "title": "Parcoursup, le simple reflet de problèmes qui viennent d’ailleurs ?",
+      "summary": "Pour le Haut-commissariat à la stratégie et au plan, instance rattachée au Premier ministre, Parcoursup n’est pas la principale cause des difficultés d’orientation et d’affectation des étudiants français. Il pointe L’article Parcoursup, le simple reflet de problèmes qui viennent d’ailleurs ? est apparu en premier sur L",
+      "link": "https://www.cafepedagogique.net/2026/12/17/parcoursup-le-simple-reflet-de-problemes-qui-viennent-dailleurs/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2025/03/mesri_logo_parcoursup-e1741892576720-300x177.jpg",
+      "publishedAt": "2026-12-17T04:55:57.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "ac75g34",
+      "title": "Numérique scolaire : qui vérifie que les analyses d’impact sont réalisées ?",
+      "summary": "Derrière un ordinateur remis à un lycéen, il y a des comptes, des services en ligne, des données de connexion et parfois des traitements réalisés par un fournisseur pour son L’article Numérique scolaire : qui vérifie que les analyses d’impact sont réalisées ? est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/17/numerique-scolaire-qui-verifie-que-les-analyses-dimpact-sont-realisees/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Jacky-Galicher-e1797439661346-300x296.jpeg",
+      "publishedAt": "2026-12-17T04:45:23.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "af58x1z",
+      "title": "La formation continue un levier indispensable pour le développement professionnel des enseignants",
+      "summary": "Les compétences du métier d’enseignant et plus largement d’éducateur ne peuvent se limiter ni à une formation initiale ni à la réussite à un concours. Et ce d’autant plus que L’article La formation continue un levier indispensable pour le développement professionnel des enseignants est apparu en premier sur Le Café péd",
+      "link": "https://www.cafepedagogique.net/2026/12/17/la-formation-continue-un-levier-indispensable-pour-le-developpement-professionnel-des-enseignants/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/cfdt-300x269.png",
+      "publishedAt": "2026-12-17T04:31:55.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "enseignant",
+        "formation",
+        "compétence"
+      ],
+      "relevance": 98,
+      "relevanceLevel": "haute",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "as49v96",
+      "title": "AE-EPS : « Nous prônons une EPS qui contribue fortement à l’émancipation de l’élève »",
+      "summary": "En cette année scolaire aux enjeux particulièrement cruciaux pour l’Ecole, le Café pédagogique a souhaité mettre en lumière les associations enseignantes, leur engagement et leurs projets. Pour le sixième volet L’article AE-EPS : « Nous prônons une EPS qui contribue fortement à l’émancipation de l’élève » est apparu en",
+      "link": "https://www.cafepedagogique.net/2026/12/17/ae-eps-nous-pronons-une-eps-qui-contribue-fortement-a-lemancipation-de-leleve/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/AE-EPS-visuel-300x203.jpeg",
+      "publishedAt": "2026-12-17T04:30:00.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "école",
+        "élève",
+        "enseignant"
+      ],
+      "relevance": 85,
+      "relevanceLevel": "haute",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aj4p690",
+      "title": "Inscrivez-vous à « La classe, l’œuvre ! » pour 2027",
+      "summary": "Créée en 2013, « La classe, l’œuvre ! » est une opération d’éducation artistique et culturelle adossée à la « Nuit européenne des musées ». Son objectif est de favoriser le contact direct entre les L’article Inscrivez-vous à « La classe, l’œuvre ! » pour 2027 est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/17/inscrivez-vous-a-la-classe-loeuvre-pour-2027/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/La-classe-loueuvre-285x300.png",
+      "publishedAt": "2026-12-17T04:28:52.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "classe"
+      ],
+      "relevance": 81,
+      "relevanceLevel": "haute",
+      "urgency": 71,
       "urgencyLevel": "haute"
     },
     {
@@ -211,23 +313,23 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 80,
+      "urgency": 71,
       "urgencyLevel": "haute"
     },
     {
-      "id": "ag43b8l",
-      "title": "A Arras, des personnels s’insurgent contre la nomination d’un proviseur accusé de management toxique",
-      "summary": "De nombreux personnels du lycée Guy-Mollet, à Arras, ont fait grève le 1er décembre, jour de l’arrivée d’un nouveau proviseur. Ils protestent contre cette nomination en raison des accusations graves L’article A Arras, des personnels s’insurgent contre la nomination d’un proviseur accusé de management toxique est apparu",
-      "link": "https://www.cafepedagogique.net/2026/12/16/a-arras-des-personnels-sinsurgent-contre-la-nomination-dun-proviseur-accuse-de-management-toxique/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/IMG-20261127-WA0006-300x225.jpeg",
-      "publishedAt": "2026-12-16T05:00:28.000Z",
+      "id": "ajqpo39",
+      "title": "Cinéma d’animation & dossier pédagogique : « Carmen, l’oiseau rebelle » de Sébastien Laudembach",
+      "summary": "Imaginer une transposition moderne, à hauteur d’enfant, en cinéma d’animation, de l’opéra de Bizet, l’œuvre lyrique la plus jouée au monde. Voilà le défi artistique que Sébastien Laudenbach et toute L’article Cinéma d’animation & dossier pédagogique : « Carmen, l’oiseau rebelle » de Sébastien Laudembach est apparu en p",
+      "link": "https://www.cafepedagogique.net/2026/12/17/cinema-danimation-dossier-pedagogique-carmen-loiseau-rebelle-de-sebastien-laudembach/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/affiche-carmen-220x300.jpeg",
+      "publishedAt": "2026-12-17T04:28:34.000Z",
       "source": "Le Café pédagogique",
       "sourceId": "cafe-pedagogique",
       "themeId": "enseignement",
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 77,
+      "urgency": 71,
       "urgencyLevel": "haute"
     },
     {
@@ -245,8 +347,8 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 76,
-      "urgencyLevel": "haute"
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "axxnthe",
@@ -261,25 +363,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 72,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "a5ibogd",
-      "title": "Finistère : les trombinoscopes d’élèves ont été détruits",
-      "summary": "Le parquet de Brest a annoncé ce mardi 15 décembre avoir procédé à la destruction des trombinoscopes des 230 élèves du lycée bilingue breton-français Diwan de Carhaix. Ceux-ci avaient été L’article Finistère : les trombinoscopes d’élèves ont été détruits est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/16/finistere-les-trombinoscopes-deleves-ont-ete-detruits/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/trombinoscope-300x200.png",
-      "publishedAt": "2026-12-16T04:50:55.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "élève"
-      ],
-      "relevance": 81,
-      "relevanceLevel": "haute",
-      "urgency": 67,
+      "urgency": 66,
       "urgencyLevel": "moyenne"
     },
     {
@@ -297,7 +381,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 66,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -315,7 +399,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 66,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -331,7 +415,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -347,7 +431,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -363,7 +447,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -379,7 +463,39 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "addxq6l",
+      "title": "Dévoiler les coûts d’un produit donne-t-il pour autant envie aux consommateurs de l’acheter ?",
+      "summary": "L’ESSENTIEL Dans une négociation commerciale entre la grande distribution et les industriels, la structure des coûts d’un produit est clé. Une étude souligne que, pour les consommateurs, connaître la structure des coûts d’un produit peut les conduire à considérer son prix plus juste. Une autre rappelle que, pour une ma",
+      "link": "https://theconversation.com/devoiler-les-couts-dun-produit-donne-t-il-pour-autant-envie-aux-consommateurs-de-lacheter-293616",
+      "image": "https://images.theconversation.com/files/777950/original/file-20261211-62-8ysxmp.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-16T14:43:50.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 59,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "abtw8bl",
+      "title": "Les Égyptiennes portaient-elles vraiment des robes sexy à l’époque des pharaons ?",
+      "summary": "L’actrice vénézuélienne Patricia Velásquez, dans le rôle d’Anck-Su-Namun, dans *la Momie*, 1999. Capture d’écran. L’ESSENTIEL Dans la culture populaire contemporaine, les Égyptiennes antiques sont fortement érotisées, notamment à travers des vêtements transparents et moulants. Certaines découvertes archéologiques perme",
+      "link": "https://theconversation.com/les-egyptiennes-portaient-elles-vraiment-des-robes-sexy-a-lepoque-des-pharaons-298924",
+      "image": "https://images.theconversation.com/files/778414/original/file-20261214-62-anf7lu.png?ixlib=rb-4.1.1&amp;rect=39%2C0%2C1362%2C908&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-16T14:42:15.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -397,39 +513,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 65,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "addxq6l",
-      "title": "Dévoiler les coûts d’un produit donne-t-il pour autant envie aux consommateurs de l’acheter ?",
-      "summary": "L’ESSENTIEL Dans une négociation commerciale entre la grande distribution et les industriels, la structure des coûts d’un produit est clé. Une étude souligne que, pour les consommateurs, connaître la structure des coûts d’un produit peut les conduire à considérer son prix plus juste. Une autre rappelle que, pour une ma",
-      "link": "https://theconversation.com/devoiler-les-couts-dun-produit-donne-t-il-pour-autant-envie-aux-consommateurs-de-lacheter-293616",
-      "image": "https://images.theconversation.com/files/777950/original/file-20261211-62-8ysxmp.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-16T14:43:50.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 65,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "abtw8bl",
-      "title": "Les Égyptiennes portaient-elles vraiment des robes sexy à l’époque des pharaons ?",
-      "summary": "L’actrice vénézuélienne Patricia Velásquez, dans le rôle d’Anck-Su-Namun, dans *la Momie*, 1999. Capture d’écran. L’ESSENTIEL Dans la culture populaire contemporaine, les Égyptiennes antiques sont fortement érotisées, notamment à travers des vêtements transparents et moulants. Certaines découvertes archéologiques perme",
-      "link": "https://theconversation.com/les-egyptiennes-portaient-elles-vraiment-des-robes-sexy-a-lepoque-des-pharaons-298924",
-      "image": "https://images.theconversation.com/files/778414/original/file-20261214-62-anf7lu.png?ixlib=rb-4.1.1&amp;rect=39%2C0%2C1362%2C908&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-16T14:42:15.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 65,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -445,7 +529,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -463,7 +547,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -479,7 +563,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -495,7 +579,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -511,59 +595,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "akyr0l8",
-      "title": "École maternelle : penser le travail collectif avant les programmes",
-      "summary": "« Dans le contexte actuel, la pression sur les acquisitions scolaires est très forte ». Autrice de Petite histoire de la maternelle (La dispute, 2025), Fabienne Montmasson-Michel (Inspé de Poitiers) L’article École maternelle : penser le travail collectif avant les programmes est apparu en premier sur Le Café pédagogiq",
-      "link": "https://www.cafepedagogique.net/2026/12/16/ecole-maternelle-penser-le-travail-collectif-avant-les-programmes/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/Photo-Fabienne-Montmasson-Michel-225x300.jpeg",
-      "publishedAt": "2026-12-16T04:35:00.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "école"
-      ],
-      "relevance": 77,
-      "relevanceLevel": "haute",
-      "urgency": 57,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "asaem5y",
-      "title": "Nouveaux programmes de SNT et PIX IA",
-      "summary": "Comment enseigner l’intelligence artificielle ? Le projet de nouveau programme de sciences numériques et technologie (SNT) en seconde et le dispositif Pix IA tentent de s’y atteler. Mais quelle articulation L’article Nouveaux programmes de SNT et PIX IA est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/16/nouveaux-programmes-de-snt-et-pix-ia/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/Bruno-D-281x300.jpeg",
-      "publishedAt": "2026-12-16T04:56:22.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "education-medias",
-      "keywords": [
-        "intelligence artificielle"
-      ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 57,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a6ddzdh",
-      "title": "Appel aux dons pour un média indépendant",
-      "summary": "Vous cherchez un cadeau pour tous les jours ? Un cadeau qui dure toute l’année 2027 ? Enquêtes, reportages, témoignages, décryptage, analyses : le Café pédagogique informe. Le Café pédagogique L’article Appel aux dons pour un média indépendant est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/16/vous-etes-nombreux-a-nous-lire-aidez-nous-a-continuer/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/05/appel-aux-dons-300x200.jpg",
-      "publishedAt": "2026-12-16T04:40:51.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 57,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -583,7 +615,7 @@
       ],
       "relevance": 90,
       "relevanceLevel": "haute",
-      "urgency": 47,
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
@@ -601,7 +633,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 47,
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
@@ -617,7 +649,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
@@ -633,7 +665,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
@@ -649,7 +681,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
@@ -665,7 +697,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
@@ -681,39 +713,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "adfjzf",
-      "title": "« Kidultes » : ces parents qui jouent autant que leurs enfants",
-      "summary": "L’ESSENTIEL Les jouets ne sont plus réservés aux enfants. Des adultes de tout âge peuvent utiliser un jeu de construction ou d’autres types de jeux. Ce sont souvent des « kidultes ». Derrière ce mot-valise venu d’outre-Atlantique se trouvent des adultes qui adoptent des comportements autrefois réservés aux enfants. Dev",
-      "link": "https://theconversation.com/kidultes-ces-parents-qui-jouent-autant-que-leurs-enfants-295765",
-      "image": "https://counter.theconversation.com/content/295765/count.gif",
-      "publishedAt": "2026-12-15T15:07:41.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 47,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aqbhlql",
-      "title": "« La Bola Negra » : un hommage profondément émouvant à Lorca qui s’inscrit dans son héritage queer",
-      "summary": "L’ESSENTIEL Federico García Lorca est considéré comme le poète et dramaturge espagnol le plus influent du XXᵉ siècle. Le film La Bola Negra, qui sort en France cette semaine, est l’adaptation d’une de ses œuvres, dont seules quelques pages nous sont parvenues. Les réalisateurs y célèbrent le rôle que jouent les personn",
-      "link": "https://theconversation.com/la-bola-negra-un-hommage-profondement-emouvant-a-lorca-qui-sinscrit-dans-son-heritage-queer-296318",
-      "image": "https://images.theconversation.com/files/770519/original/file-20261106-64-eutepw.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
-      "publishedAt": "2026-12-15T15:06:03.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     }
   ]
