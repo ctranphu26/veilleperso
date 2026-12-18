@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:59:54.536Z",
+  "generatedAt": "2026-12-18T17:38:23.151Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,40 @@
   "count": 35,
   "items": [
     {
+      "id": "arve1uw",
+      "title": "Les jeunes plébiscitent LFI : clash familial en vue ?",
+      "summary": "À quelques mois de la présidentielle de 2027, plus de 40 % des 18-24 ans comptent voter pour Jean-Luc Mélenchon. La France insoumise mise sur la jeunesse pour convaincre parents et grands-parents pendant les fêtes. Un conflit de générations – on pense à Mai 68 – aura-t-il lieu ? Entretien avec la politiste Anne Muxel. ",
+      "link": "https://theconversation.com/les-jeunes-plebiscitent-lfi-clash-familial-en-vue-299212",
+      "image": "https://images.theconversation.com/files/779452/original/file-20261217-62-s29v7e.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
+      "publishedAt": "2026-12-18T13:09:21.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 85,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "afxnc4x",
+      "title": "Dans l’histoire de la Grande-Bretagne, l’humour a été une précieuse ressource contre l’adversité",
+      "summary": "Le Chapelier fou et le Lièvre de Mars mettant le Loir dans la théière, illustration de John Tenniel tirée des *Aventures d’Alice au pays des merveilles*, de Lewis Carroll, 1865. Meisterdrucke L’ESSENTIEL Le Bouquin de l’humour anglais, signé Marc Porée et paru aux éditions Bouquins en novembre 2026, explore l’humour br",
+      "link": "https://theconversation.com/dans-lhistoire-de-la-grande-bretagne-lhumour-a-ete-une-precieuse-ressource-contre-ladversite-297911",
+      "image": "https://images.theconversation.com/files/779301/original/file-20261217-62-urm12h.jpg?ixlib=rb-4.1.1&amp;rect=0%2C91%2C1260%2C839&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-18T12:15:00.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "source"
+      ],
+      "relevance": 73,
+      "relevanceLevel": "haute",
+      "urgency": 84,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "a9kbc5c",
       "title": "Ce décret qui renforce le pouvoir des DASEN en matière de discipline malgré une opposition unanime au CSE",
       "summary": "Les DASEN pourront présider les conseils de discipline à la place du chef d’établissement, où siégeront deux nouveaux représentants des services académiques. Le décret devrait être publié prochainement suite au L’article Ce décret qui renforce le pouvoir des DASEN en matière de discipline malgré une opposition unanime ",
@@ -133,7 +167,173 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 82,
+      "urgency": 77,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a7zg1g",
+      "title": "Invités, bruit, routines bousculées : pourquoi Noël stresse les chiens",
+      "summary": "Faites très attention au chocolat, qui traîne partout à Noël, particulièrement dangereux pour les chiens. Olga Ilina/Shutterstock L’ESSENTIEL Près de 50 % des chiens seraient sensibles au bruit, un trouble qui les rend aussi plus anxieux face aux foules. Les chiens ont des rythmes circadiens bien réglés : changer leurs",
+      "link": "https://theconversation.com/invites-bruit-routines-bousculees-pourquoi-noel-stresse-les-chiens-299406",
+      "image": "https://images.theconversation.com/files/779422/original/file-20261214-62-pnngvt.jpg?ixlib=rb-4.1.1&amp;rect=2121%2C1520%2C5250%2C3500&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-18T13:35:38.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 76,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a2dn1ul",
+      "title": "Une cartographie de l’IA entre logiciels de preuves mathématiques et IA génératives",
+      "summary": "Carte du monde, réalisée en 1531 par le mathématicien français Oronce Fine (1494-1555). Orontius Fineus/Library of Congress L’ESSENTIEL Pas une journée sans entendre parler de systèmes d’intelligence artificielle, avec des noms techniques peu accessibles ou bien une seule dénomination, au singulier, qui recouvre en réa",
+      "link": "https://theconversation.com/une-cartographie-de-lia-entre-logiciels-de-preuves-mathematiques-et-ia-generatives-298764",
+      "image": "https://images.theconversation.com/files/778646/original/file-20261215-62-6t2d32.jpg?ixlib=rb-4.1.1&amp;rect=87%2C44%2C1251%2C834&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-18T13:13:13.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "intelligence artificielle"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 75,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "at9qakq",
+      "title": "Une nouvelle machine du Cern pourrait percer les secrets de l’électron",
+      "summary": "Rendu 3D du Futur Collisionneur Circulaire, qui sera construit au Cern. Cern/Pixelrise L’ESSENTIEL Le modèle standard explique comment les particules acquièrent leur masse grâce au champ de Higgs, mais pas pourquoi leurs masses sont si différentes. Le projet de Futur Collisionneur Circulaire ambitionne, dans un premier",
+      "link": "https://theconversation.com/une-nouvelle-machine-du-cern-pourrait-percer-les-secrets-de-lelectron-298804",
+      "image": "https://images.theconversation.com/files/777407/original/file-20261024-50-1sb46r.jpg?ixlib=rb-4.1.1&amp;rect=313%2C109%2C1450%2C966&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-18T13:12:55.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 75,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a5tfpvg",
+      "title": "Allergies alimentaires : ce qu’a changé, en Australie, la recommandation qui consiste à introduire tôt l’arachide et l’œuf",
+      "summary": "Les recommandations australiennes conseillent d’introduire l’arachide au cours de la première année de vie. Ivar Leidus/Wikimedia Commons, CC BY-SA. , CC BY L’ESSENTIEL Introduire tôt les allergènes alimentaires, pendant que le système immunitaire se développe, peut l’aider à comprendre qu’ils sont sans danger. L’Austr",
+      "link": "https://theconversation.com/allergies-alimentaires-ce-qua-change-en-australie-la-recommandation-qui-consiste-a-introduire-tot-larachide-et-loeuf-298787",
+      "image": "https://images.theconversation.com/files/777365/original/file-20261209-62-sap2v2.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C6000%2C4000&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-18T13:11:22.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 75,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a5ne17c",
+      "title": "Marine Le Pen sera-t-elle empêchée par son pourvoi en cassation ?",
+      "summary": "L’ESSENTIEL Condamnée dans l’affaire des assistants d’eurodéputés, Marine Le Pen verra son pourvoi en cassation examiné le 4 mars. Pour le juriste Vincent Sizaire, le pourvoi en cassation de Marine Le Pen pourrait conduire à l’interdiction de sa candidature à l’élection présidentielle. Au-delà des questions juridiques ",
+      "link": "https://theconversation.com/marine-le-pen-sera-t-elle-empechee-par-son-pourvoi-en-cassation-299384",
+      "image": "https://counter.theconversation.com/content/299384/count.gif",
+      "publishedAt": "2026-12-18T13:10:17.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 75,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "abnilx1",
+      "title": "France-Italie : les limites des alliances partisanes",
+      "summary": "L’ESSENTIEL La participation de Marine Le Pen à un meeting de Fratelli d’Italia n’a pas débouché sur l’expression d’une véritable synthèse politique entre le Rassemblement national et le parti de Giorgia Meloni. Au-delà des deux actuelles responsables d’extrême droite, on constate que les rapports ont souvent été compl",
+      "link": "https://theconversation.com/france-italie-les-limites-des-alliances-partisanes-299203",
+      "image": "https://counter.theconversation.com/content/299203/count.gif",
+      "publishedAt": "2026-12-18T13:05:31.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 75,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "ak2xv2z",
+      "title": "« Gator bait » : le cri des supporters de l’Université de Floride et son passé raciste",
+      "summary": "Le stade Ben-Hill-Griffin de l’Université de Floride, surnommé « The Swamp », lors d’un match en 2017. GATORFAN2525/Wikimedia Commons, CC BY-SA, CC BY __—- L’ESSENTIEL Interdit en 2020, le cri « Gator bait » des supporters de football universitaire de Floride est revenu dans les tribunes en 2026. Popularisée à la fin d",
+      "link": "https://theconversation.com/gator-bait-le-cri-des-supporters-de-luniversite-de-floride-et-son-passe-raciste-297912",
+      "image": "https://images.theconversation.com/files/775059/original/file-20261130-62-fxv8w2.jpg?ixlib=rb-4.1.1&amp;rect=1546%2C0%2C5100%2C3398&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-18T13:04:00.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 75,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "akqzqgq",
+      "title": "À l’université, apprendre à repérer les textes écrits par IA (et en faire un atout pour progresser en langues)",
+      "summary": "L’ESSENTIEL À compter de décembre 2026, les contenus générés par intelligence artificielle doivent être identifiés par des filigranes numériques. Ce marquage peut-il aider les enseignants à repérer les usages problématiques dans les copies d’étudiants ? Repérer les tics d’écriture des IA ne serait-il pas plus porteur s",
+      "link": "https://theconversation.com/a-luniversite-apprendre-a-reperer-les-textes-ecrits-par-ia-et-en-faire-un-atout-pour-progresser-en-langues-297177",
+      "image": "https://images.theconversation.com/files/778365/original/file-20261214-62-tisu1p.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-18T12:24:14.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "intelligence artificielle"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 74,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aoosh2e",
+      "title": "Comment éviter que le management algorithmique des plateformes devienne le chef invisible des microtravailleurs",
+      "summary": "L’ESSENTIEL De plus en plus, des plateformes numériques proposent des prestations de microtravail, moyennant une contrepartie financière, le crowdwork ou « travail de la foule ». Le management par les algorithmes et par les données enferme les travailleurs indépendants dans une dépendance accrue aux plateformes : c’est",
+      "link": "https://theconversation.com/comment-eviter-que-le-management-algorithmique-des-plateformes-devienne-le-chef-invisible-des-microtravailleurs-292620",
+      "image": "https://counter.theconversation.com/content/292620/count.gif",
+      "publishedAt": "2026-12-18T12:22:52.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "algorithme"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 74,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a5xoapy",
+      "title": "Déficit commercial ou déficit public : lequel menace le plus l’avenir économique de la France ?",
+      "summary": "L’ESSENTIEL En France, le débat économique tourne presque exclusivement autour du déficit public et de la dette de l’État. L’élection présidentielle ne fait pas exception. Pourtant, un autre déséquilibre, celui de notre commerce extérieur, en dit peut-être davantage sur nos faiblesses. Derrière ces deux soldes se cache",
+      "link": "https://theconversation.com/deficit-commercial-ou-deficit-public-lequel-menace-le-plus-lavenir-economique-de-la-france-297931",
+      "image": "https://counter.theconversation.com/content/297931/count.gif",
+      "publishedAt": "2026-12-18T12:22:16.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 74,
       "urgencyLevel": "haute"
     },
     {
@@ -153,8 +353,58 @@
       ],
       "relevance": 93,
       "relevanceLevel": "haute",
-      "urgency": 72,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aqcgrm2",
+      "title": "TEMOIGNAGES – Neuf semaines de mobilisation lycéenne : entre engagement et désillusion",
+      "summary": "A la veille des vacances, la Rédaction du Café pédagogique donne la parole à quatre élèves de Terminale. « On a vraiment soulevé un problème de fond », soulignent-elles. La L’article TEMOIGNAGES – Neuf semaines de mobilisation lycéenne : entre engagement et désillusion est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/18/317445/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/10/Manifestation-Marseille-Cafe-pedagogique-13-octobre-2026-6-300x225.jpeg",
+      "publishedAt": "2026-12-18T05:04:51.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "élève"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "al0u7ee",
+      "title": "Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État »",
+      "summary": "Neuf semaines de mobilisation, que disent les jeunes ? Le Café pédagogique leur donne la parole à la veille des vacances. « Il y a toujours des personnes qui ont besoin L’article Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État » est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/18/mobilisation-lyceenne-parole-de-lyceen-en-terminale-on-paie-notre-affront-a-letat/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/Manifestation-Marseille-10-novembre-2026-Cafe-pedagogique-225x300.jpg",
+      "publishedAt": "2026-12-18T05:05:51.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ajcd68h",
+      "title": "Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protestations »",
+      "summary": "Presque 8 000 interpellations entre le 25 septembre et le 8 octobre, une vingtaine d’amputations et d’éborgnements, des grenades explosives et des LBD toujours en service : pour le politologue L’article Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protes",
+      "link": "https://www.cafepedagogique.net/2026/12/18/entretien-avec-sebastian-roche-ce-nest-plus-du-maintien-de-lordre-cest-une-tentative-detouffement-des-protestations/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/sebastian-roche-270x300.jpeg",
+      "publishedAt": "2026-12-18T05:00:12.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ahcj115",
@@ -172,8 +422,8 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 72,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aq4kfjq",
@@ -190,8 +440,8 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 72,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a4t3rm",
@@ -208,26 +458,8 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 72,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "aqcgrm2",
-      "title": "TEMOIGNAGES – Neuf semaines de mobilisation lycéenne : entre engagement et désillusion",
-      "summary": "A la veille des vacances, la Rédaction du Café pédagogique donne la parole à quatre élèves de Terminale. « On a vraiment soulevé un problème de fond », soulignent-elles. La L’article TEMOIGNAGES – Neuf semaines de mobilisation lycéenne : entre engagement et désillusion est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/18/317445/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/10/Manifestation-Marseille-Cafe-pedagogique-13-octobre-2026-6-300x225.jpeg",
-      "publishedAt": "2026-12-18T05:04:51.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "élève"
-      ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 72,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "am1xdzv",
@@ -244,40 +476,8 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 72,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "al0u7ee",
-      "title": "Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État »",
-      "summary": "Neuf semaines de mobilisation, que disent les jeunes ? Le Café pédagogique leur donne la parole à la veille des vacances. « Il y a toujours des personnes qui ont besoin L’article Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État » est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/18/mobilisation-lyceenne-parole-de-lyceen-en-terminale-on-paie-notre-affront-a-letat/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/Manifestation-Marseille-10-novembre-2026-Cafe-pedagogique-225x300.jpg",
-      "publishedAt": "2026-12-18T05:05:51.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 72,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "ajcd68h",
-      "title": "Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protestations »",
-      "summary": "Presque 8 000 interpellations entre le 25 septembre et le 8 octobre, une vingtaine d’amputations et d’éborgnements, des grenades explosives et des LBD toujours en service : pour le politologue L’article Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protes",
-      "link": "https://www.cafepedagogique.net/2026/12/18/entretien-avec-sebastian-roche-ce-nest-plus-du-maintien-de-lordre-cest-une-tentative-detouffement-des-protestations/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/sebastian-roche-270x300.jpeg",
-      "publishedAt": "2026-12-18T05:00:12.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 72,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "apmlft3",
@@ -292,8 +492,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 72,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a2no7fi",
@@ -310,8 +510,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "axpsn7k",
@@ -328,7 +528,7 @@
       ],
       "relevance": 83,
       "relevanceLevel": "haute",
-      "urgency": 60,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -346,7 +546,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 60,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -364,7 +564,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 60,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -380,7 +580,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 60,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -396,7 +596,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 60,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -412,7 +612,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 60,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -428,7 +628,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 60,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -446,7 +646,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 55,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -464,41 +664,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 55,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ax0y7u1",
-      "title": "Encadrement des loyers : un outil de régulation à l’épreuve des inégalités",
-      "summary": "À Paris et à Lyon-Villeurbanne, environ un tiers des annonces immobilières ne respectent pas les plafonds en 2026. Chloé Reiser, Fourni par l'auteur L’ESSENTIEL Le 19 novembre 2026, l’Assemblée nationale a entériné la prolongation pour deux ans de l’encadrement des loyers, un dispositif qui vise à préserver l’abordabil",
-      "link": "https://theconversation.com/encadrement-des-loyers-un-outil-de-regulation-a-lepreuve-des-inegalites-294902",
-      "image": "https://images.theconversation.com/files/777604/original/file-20261210-62-h23jrk.jpg?ixlib=rb-4.1.1&amp;rect=0%2C627%2C2268%2C1512&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-16T14:44:10.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "inclusion",
-      "keywords": [
-        "égalité"
-      ],
-      "relevance": 73,
-      "relevanceLevel": "haute",
-      "urgency": 52,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "axxnthe",
-      "title": "La Grande Mosquée de Paris raconte une histoire coloniale autant que religieuse",
-      "summary": "La Grande Mosquée de Paris célèbre son centième anniversaire. LPLT via Wikimedia Commons, CC BY-NC-SA L’ESSENTIEL Les musulmans représentaient environ 70 % des 100 000 soldats coloniaux tués au combat pour la France entre 1914 et 1918. Pour ne pas enfreindre la loi de 1905, l’État passa par une association musulmane, à",
-      "link": "https://theconversation.com/la-grande-mosquee-de-paris-raconte-une-histoire-coloniale-autant-que-religieuse-297922",
-      "image": "https://images.theconversation.com/files/775070/original/file-20260824-50-difkmr.jpeg?ixlib=rb-4.1.1&amp;rect=0%2C128%2C3072%2C2048&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-16T11:03:13.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 50,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -516,26 +682,8 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "akc0jll",
-      "title": "Comment les activités humaines peuvent réduire la diversité de formes des poissons d’eau douce",
-      "summary": "En haut, féra du Léman (_Coregonus fera_) , espèce disparue au début du XXᵉ siècle à cause de la surpêche. Au centre, espadon de Chine (_ Psephurus gladius_), espèce déclarée éteinte en 2020. En bas, skiffia doré, _Skiffia francesae_, espèce déclarée disparue à l’état sauvage en 2010. Wikimédia, CC BY L’ESSENTIEL Les l",
-      "link": "https://theconversation.com/comment-les-activites-humaines-peuvent-reduire-la-diversite-de-formes-des-poissons-deau-douce-298034",
-      "image": "https://images.theconversation.com/files/775296/original/file-20261201-62-db10rm.jpg?ixlib=rb-4.1.1&amp;rect=681%2C0%2C5062%2C3375&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-16T14:46:06.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "inclusion",
-      "keywords": [
-        "diversité"
-      ],
-      "relevance": 73,
-      "relevanceLevel": "haute",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 39,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a9gmfn5",
@@ -550,8 +698,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 39,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a3pvrz6",
@@ -566,156 +714,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ab397qa",
-      "title": "Aux États-Unis comme en Europe, le coût de la vie a été le moteur des récents basculements électoraux",
-      "summary": "L’ESSENTIEL La victoire des démocrates aux dernières élections de mi-mandat aux États-Unis montre que les électeurs peuvent sanctionner un pouvoir, même populiste, lorsque ses promesses se heurtent à leurs préoccupations quotidiennes. Le coût de la vie, la corruption et les conséquences de la politique économique de Tr",
-      "link": "https://theconversation.com/aux-etats-unis-comme-en-europe-le-cout-de-la-vie-a-ete-le-moteur-des-recents-basculements-electoraux-298793",
-      "image": "https://counter.theconversation.com/content/298793/count.gif",
-      "publishedAt": "2026-12-16T14:47:51.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aq1x7s3",
-      "title": "Jouer dehors, une liberté qui recule pour les enfants britanniques",
-      "summary": "Au Royaume-Uni, les enfants ne jouent dehors sans surveillance qu’à partir de 11 ans environ. BearFotos/Shutterstock L’ESSENTIEL Les enfants de Grande-Bretagne jouent dehors 1,5 heure par jour, dont trois minutes seulement sans surveillance. Dès 9 ans, ils commencent à avoir plus de liberté, mais, pour jouer seul dehor",
-      "link": "https://theconversation.com/jouer-dehors-une-liberte-qui-recule-pour-les-enfants-britanniques-298928",
-      "image": "https://images.theconversation.com/files/777723/original/file-20261202-62-g1lnhx.jpg?ixlib=rb-4.1.1&amp;rect=0%2C79%2C4722%2C3148&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-16T14:45:28.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "addxq6l",
-      "title": "Dévoiler les coûts d’un produit donne-t-il pour autant envie aux consommateurs de l’acheter ?",
-      "summary": "L’ESSENTIEL Dans une négociation commerciale entre la grande distribution et les industriels, la structure des coûts d’un produit est clé. Une étude souligne que, pour les consommateurs, connaître la structure des coûts d’un produit peut les conduire à considérer son prix plus juste. Une autre rappelle que, pour une ma",
-      "link": "https://theconversation.com/devoiler-les-couts-dun-produit-donne-t-il-pour-autant-envie-aux-consommateurs-de-lacheter-293616",
-      "image": "https://images.theconversation.com/files/777950/original/file-20261211-62-8ysxmp.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-16T14:43:50.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "abtw8bl",
-      "title": "Les Égyptiennes portaient-elles vraiment des robes sexy à l’époque des pharaons ?",
-      "summary": "L’actrice vénézuélienne Patricia Velásquez, dans le rôle d’Anck-Su-Namun, dans *la Momie*, 1999. Capture d’écran. L’ESSENTIEL Dans la culture populaire contemporaine, les Égyptiennes antiques sont fortement érotisées, notamment à travers des vêtements transparents et moulants. Certaines découvertes archéologiques perme",
-      "link": "https://theconversation.com/les-egyptiennes-portaient-elles-vraiment-des-robes-sexy-a-lepoque-des-pharaons-298924",
-      "image": "https://images.theconversation.com/files/778414/original/file-20261214-62-anf7lu.png?ixlib=rb-4.1.1&amp;rect=39%2C0%2C1362%2C908&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-16T14:42:15.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ay4yv09",
-      "title": "Ce que la régulation de l’IA pourrait apprendre des industries les plus dangereuses du monde",
-      "summary": "Des manifestants contre l’intelligence artificielle devant la Maison-Blanche, en septembre 2026. Hasan Akbas/Shutterstock L’ESSENTIEL Certains dirigeants de la tech semblent s’alarmer de la probabilité que l’IA tue tous les humains d’ici à dix ans. Dans les systèmes complexes, un accident peut naître des interactions e",
-      "link": "https://theconversation.com/ce-que-la-regulation-de-lia-pourrait-apprendre-des-industries-les-plus-dangereuses-du-monde-298059",
-      "image": "https://images.theconversation.com/files/775349/original/file-20261105-64-d04u46.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C6000%2C3999&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-16T13:54:29.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "intelligence artificielle"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "avsr7zy",
-      "title": "Quiz ‑ Depuis quand offre‑t‑on des jouets aux enfants à Noël ?",
-      "summary": "La Fête de Saint-Nicolas, Richard Brakenburgh, 1685 via Wikimedia Commons Des jouets de l’Antiquité aux vitrines des grands magasins du XIXe siècle, les cadeaux de Noël n’ont pas toujours eu la même place dans la vie des enfants. Entre traditions antiques, figures légendaires et petites anecdotes historiques, découvrez",
-      "link": "https://theconversation.com/quiz-depuis-quand-offre-t-on-des-jouets-aux-enfants-a-noel-299321",
-      "image": "https://images.theconversation.com/files/779064/original/file-20261216-62-urh3ff.jpg?ixlib=rb-4.1.1&amp;rect=0%2C171%2C1920%2C1280&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-16T13:23:47.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ascyvvf",
-      "title": "Quiz Histoire - Les luddites étaient-ils vraiment des ennemis du progrès ?",
-      "summary": "Caricature coloriée de Charles Williams (1819) : un forgeron fracasse une machine d’un coup de maillet, tandis qu’un vétérinaire s’en prend à un dandy. Charles Williams/Wellcome Collection, CC BY 4.0, CC BY « Luddite » : le mot sert encore à taxer d’arriération les critiques de l’intelligence artificielle. Mais qui éta",
-      "link": "https://theconversation.com/quiz-histoire-les-luddites-etaient-ils-vraiment-des-ennemis-du-progres-298752",
-      "image": "https://images.theconversation.com/files/777248/original/file-20261209-62-dkdm34.jpg?ixlib=rb-4.1.1&amp;rect=0%2C26%2C1280%2C853&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-16T11:01:28.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "intelligence artificielle"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a29ut3q",
-      "title": "Préhistoire : pourquoi Homo sapiens a délaissé les lacs de l’« Arabie verte »",
-      "summary": "Un lac alimenté par des eaux souterraines dans le désert du Rub’ al-Khali, en 2023. Des lacs de ce type existaient lors des anciennes phases humides, mais les terrains voisins n’offraient aucune pierre propre à la fabrication d’outils. R. Dellmour, Fourni par l'auteur L’ESSENTIEL Sur 1 500 kilomètres au cœur du désert ",
-      "link": "https://theconversation.com/prehistoire-pourquoi-homo-sapiens-a-delaisse-les-lacs-de-l-arabie-verte-297914",
-      "image": "https://images.theconversation.com/files/775062/original/file-20261117-64-pocqyr.JPG?ixlib=rb-4.1.1&amp;rect=0%2C285%2C4032%2C2688&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-16T11:04:46.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "an8jv71",
-      "title": "Du ruban de papier aux centres de données, un siècle de dépendance de la finance à ses infrastructures",
-      "summary": "En novembre 1918, à l’hôtel Waldorf-Astoria de New York, une employée lit le ruban sorti du ticker pendant qu’une autre reporte les cours sur le tableau. Underwood & Underwood/National Archives via Wikimedia Commons, CC BY L’ESSENTIEL La finance n’a jamais cessé de dépendre d’infrastructures matérielles, dont l’accès, ",
-      "link": "https://theconversation.com/du-ruban-de-papier-aux-centres-de-donnees-un-siecle-de-dependance-de-la-finance-a-ses-infrastructures-297725",
-      "image": "https://images.theconversation.com/files/774623/original/file-20261126-126-hgmvnf.jpg?ixlib=rb-4.1.1&amp;rect=0%2C9%2C1920%2C1280&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-16T11:01:05.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 39,
+      "urgencyLevel": "basse"
     }
   ]
 }
