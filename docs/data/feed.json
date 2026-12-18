@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:48:06.492Z",
+  "generatedAt": "2026-12-18T03:59:59.582Z",
   "themes": [
     {
       "id": "education-medias",
@@ -133,8 +133,24 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 83,
+      "urgency": 77,
       "urgencyLevel": "haute"
+    },
+    {
+      "id": "a6bpfx5",
+      "title": "« Ce qui est attaqué aujourd’hui, à travers notre collègue, c’est notre droit à tous de nous exprimer » : la répression frappe les personnels",
+      "summary": "Convocations, mises à pied, mutations « dans l’intérêt du service », signalements au procureur : alors que la répression du mouvement des lycéens s’étend aux adultes qui les entourent, les L’article « Ce qui est attaqué aujourd’hui, à travers notre collègue, c’est notre droit à tous de nous exprimer » : la répression f",
+      "link": "https://www.cafepedagogique.net/2026/12/17/ce-qui-est-attaque-aujourdhui-a-travers-notre-collegue-cest-notre-droit-a-tous-de-nous-exprimer-la-repression-frappe-les-personnels/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/repression-300x161.jpeg",
+      "publishedAt": "2026-12-17T05:05:34.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 68,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "axpsn7k",
@@ -151,8 +167,8 @@
       ],
       "relevance": 83,
       "relevanceLevel": "haute",
-      "urgency": 73,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "atz8o7n",
@@ -169,8 +185,8 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 73,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "arldnnp",
@@ -187,8 +203,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 73,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "at910h",
@@ -203,8 +219,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 73,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a27zaa3",
@@ -219,8 +235,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 73,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "alu5f0v",
@@ -235,8 +251,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 73,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ab2nnde",
@@ -251,24 +267,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 73,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "a6bpfx5",
-      "title": "« Ce qui est attaqué aujourd’hui, à travers notre collègue, c’est notre droit à tous de nous exprimer » : la répression frappe les personnels",
-      "summary": "Convocations, mises à pied, mutations « dans l’intérêt du service », signalements au procureur : alors que la répression du mouvement des lycéens s’étend aux adultes qui les entourent, les L’article « Ce qui est attaqué aujourd’hui, à travers notre collègue, c’est notre droit à tous de nous exprimer » : la répression f",
-      "link": "https://www.cafepedagogique.net/2026/12/17/ce-qui-est-attaque-aujourdhui-a-travers-notre-collegue-cest-notre-droit-a-tous-de-nous-exprimer-la-repression-frappe-les-personnels/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/repression-300x161.jpeg",
-      "publishedAt": "2026-12-17T05:05:34.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 73,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a13uew2",
@@ -285,7 +285,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 67,
+      "urgency": 62,
       "urgencyLevel": "moyenne"
     },
     {
@@ -303,7 +303,41 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 67,
+      "urgency": 61,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a29r29f",
+      "title": "Les mathématiques, championnes des spécialités… et des inégalités",
+      "summary": "Choisies par deux élèves sur trois, les mathématiques sont la spécialité la plus suivie en Première toutes combinaisons confondues. Qu’est-ce qui se cache derrière ce chiffre ? Adoptées par 65% L’article Les mathématiques, championnes des spécialités… et des inégalités est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/17/les-mathematiques-championnes-des-specialites-et-des-inegalites/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/specialite-filles-garcon.png",
+      "publishedAt": "2026-12-17T05:00:38.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "inclusion",
+      "keywords": [
+        "égalité"
+      ],
+      "relevance": 77,
+      "relevanceLevel": "haute",
+      "urgency": 58,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aa35swf",
+      "title": "Parcoursup, le simple reflet de problèmes qui viennent d’ailleurs ?",
+      "summary": "Pour le Haut-commissariat à la stratégie et au plan, instance rattachée au Premier ministre, Parcoursup n’est pas la principale cause des difficultés d’orientation et d’affectation des étudiants français. Il pointe L’article Parcoursup, le simple reflet de problèmes qui viennent d’ailleurs ? est apparu en premier sur L",
+      "link": "https://www.cafepedagogique.net/2026/12/17/parcoursup-le-simple-reflet-de-problemes-qui-viennent-dailleurs/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2025/03/mesri_logo_parcoursup-e1741892576720-300x177.jpg",
+      "publishedAt": "2026-12-17T04:55:57.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -323,77 +357,7 @@
       ],
       "relevance": 98,
       "relevanceLevel": "haute",
-      "urgency": 63,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a29r29f",
-      "title": "Les mathématiques, championnes des spécialités… et des inégalités",
-      "summary": "Choisies par deux élèves sur trois, les mathématiques sont la spécialité la plus suivie en Première toutes combinaisons confondues. Qu’est-ce qui se cache derrière ce chiffre ? Adoptées par 65% L’article Les mathématiques, championnes des spécialités… et des inégalités est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/17/les-mathematiques-championnes-des-specialites-et-des-inegalites/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/specialite-filles-garcon.png",
-      "publishedAt": "2026-12-17T05:00:38.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "inclusion",
-      "keywords": [
-        "égalité"
-      ],
-      "relevance": 77,
-      "relevanceLevel": "haute",
-      "urgency": 63,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a87wo60",
-      "title": "Apprendre, en corps, et toujours",
-      "summary": "Et si l’école contribuait, par son organisation même, à entretenir l’inactivité des élèves ? Dimitri Le Roy (INSPE de Bretagne), Florent Desplanques (professeur d’EPS) et Boris Cheval (ENS de Rennes) L’article Apprendre, en corps, et toujours est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/17/apprendre-en-corps-et-toujours/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/EPS-300x111.png",
-      "publishedAt": "2026-12-17T04:35:21.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "école",
-        "élève",
-        "professeur"
-      ],
-      "relevance": 71,
-      "relevanceLevel": "haute",
-      "urgency": 63,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aa35swf",
-      "title": "Parcoursup, le simple reflet de problèmes qui viennent d’ailleurs ?",
-      "summary": "Pour le Haut-commissariat à la stratégie et au plan, instance rattachée au Premier ministre, Parcoursup n’est pas la principale cause des difficultés d’orientation et d’affectation des étudiants français. Il pointe L’article Parcoursup, le simple reflet de problèmes qui viennent d’ailleurs ? est apparu en premier sur L",
-      "link": "https://www.cafepedagogique.net/2026/12/17/parcoursup-le-simple-reflet-de-problemes-qui-viennent-dailleurs/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2025/03/mesri_logo_parcoursup-e1741892576720-300x177.jpg",
-      "publishedAt": "2026-12-17T04:55:57.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 63,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ac75g34",
-      "title": "Numérique scolaire : qui vérifie que les analyses d’impact sont réalisées ?",
-      "summary": "Derrière un ordinateur remis à un lycéen, il y a des comptes, des services en ligne, des données de connexion et parfois des traitements réalisés par un fournisseur pour son L’article Numérique scolaire : qui vérifie que les analyses d’impact sont réalisées ? est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/17/numerique-scolaire-qui-verifie-que-les-analyses-dimpact-sont-realisees/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Jacky-Galicher-e1797439661346-300x296.jpeg",
-      "publishedAt": "2026-12-17T04:45:23.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 63,
+      "urgency": 57,
       "urgencyLevel": "moyenne"
     },
     {
@@ -413,7 +377,7 @@
       ],
       "relevance": 85,
       "relevanceLevel": "haute",
-      "urgency": 62,
+      "urgency": 57,
       "urgencyLevel": "moyenne"
     },
     {
@@ -431,41 +395,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 62,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aa10rn3",
-      "title": "Le dernier numéro de TRACeS est sorti !",
-      "summary": "Après l’encart dans le numéro précédent, TRACeS a décidé de consacrer un dossier entier à cette lutte qui bouscule depuis plusieurs mois le « bon » fonctionnement des écoles parce qu’une partie L’article Le dernier numéro de TRACeS est sorti ! est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/17/le-dernier-numero-de-traces-est-sorti/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/image-3-212x300.png",
-      "publishedAt": "2026-12-17T04:26:36.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "école"
-      ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 62,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ajqpo39",
-      "title": "Cinéma d’animation & dossier pédagogique : « Carmen, l’oiseau rebelle » de Sébastien Laudembach",
-      "summary": "Imaginer une transposition moderne, à hauteur d’enfant, en cinéma d’animation, de l’opéra de Bizet, l’œuvre lyrique la plus jouée au monde. Voilà le défi artistique que Sébastien Laudenbach et toute L’article Cinéma d’animation & dossier pédagogique : « Carmen, l’oiseau rebelle » de Sébastien Laudembach est apparu en p",
-      "link": "https://www.cafepedagogique.net/2026/12/17/cinema-danimation-dossier-pedagogique-carmen-loiseau-rebelle-de-sebastien-laudembach/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/affiche-carmen-220x300.jpeg",
-      "publishedAt": "2026-12-17T04:28:34.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 57,
       "urgencyLevel": "moyenne"
     },
     {
@@ -483,7 +413,77 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 61,
+      "urgency": 57,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a87wo60",
+      "title": "Apprendre, en corps, et toujours",
+      "summary": "Et si l’école contribuait, par son organisation même, à entretenir l’inactivité des élèves ? Dimitri Le Roy (INSPE de Bretagne), Florent Desplanques (professeur d’EPS) et Boris Cheval (ENS de Rennes) L’article Apprendre, en corps, et toujours est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/17/apprendre-en-corps-et-toujours/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/EPS-300x111.png",
+      "publishedAt": "2026-12-17T04:35:21.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "école",
+        "élève",
+        "professeur"
+      ],
+      "relevance": 71,
+      "relevanceLevel": "haute",
+      "urgency": 57,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aa10rn3",
+      "title": "Le dernier numéro de TRACeS est sorti !",
+      "summary": "Après l’encart dans le numéro précédent, TRACeS a décidé de consacrer un dossier entier à cette lutte qui bouscule depuis plusieurs mois le « bon » fonctionnement des écoles parce qu’une partie L’article Le dernier numéro de TRACeS est sorti ! est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/17/le-dernier-numero-de-traces-est-sorti/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/image-3-212x300.png",
+      "publishedAt": "2026-12-17T04:26:36.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "école"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 57,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ac75g34",
+      "title": "Numérique scolaire : qui vérifie que les analyses d’impact sont réalisées ?",
+      "summary": "Derrière un ordinateur remis à un lycéen, il y a des comptes, des services en ligne, des données de connexion et parfois des traitements réalisés par un fournisseur pour son L’article Numérique scolaire : qui vérifie que les analyses d’impact sont réalisées ? est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/17/numerique-scolaire-qui-verifie-que-les-analyses-dimpact-sont-realisees/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Jacky-Galicher-e1797439661346-300x296.jpeg",
+      "publishedAt": "2026-12-17T04:45:23.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 57,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ajqpo39",
+      "title": "Cinéma d’animation & dossier pédagogique : « Carmen, l’oiseau rebelle » de Sébastien Laudembach",
+      "summary": "Imaginer une transposition moderne, à hauteur d’enfant, en cinéma d’animation, de l’opéra de Bizet, l’œuvre lyrique la plus jouée au monde. Voilà le défi artistique que Sébastien Laudenbach et toute L’article Cinéma d’animation & dossier pédagogique : « Carmen, l’oiseau rebelle » de Sébastien Laudembach est apparu en p",
+      "link": "https://www.cafepedagogique.net/2026/12/17/cinema-danimation-dossier-pedagogique-carmen-loiseau-rebelle-de-sebastien-laudembach/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/affiche-carmen-220x300.jpeg",
+      "publishedAt": "2026-12-17T04:28:34.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 57,
       "urgencyLevel": "moyenne"
     },
     {
@@ -499,7 +499,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 59,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -517,7 +517,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 51,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -535,7 +535,103 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 51,
+      "urgency": 47,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a9gmfn5",
+      "title": "Why chasing clicks with polarising content can cost news publishers their subscribers",
+      "summary": "KEY TAKEAWAYS Emotionally charged, divisive content wins clicks but not subscribers. At politically charged moments, polarising content can even cost subscriptions: in our study, the subscription revenue at risk from one extra click was at least 59 times the advertising revenue it earned. Publishers should look beyond ",
+      "link": "https://theconversation.com/why-chasing-clicks-with-polarising-content-can-cost-news-publishers-their-subscribers-287220",
+      "image": "https://counter.theconversation.com/content/287220/count.gif",
+      "publishedAt": "2026-12-16T14:50:24.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 47,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a3pvrz6",
+      "title": "LFI, Écologistes, PS : la gauche joue déjà les législatives",
+      "summary": "L’ESSENTIEL Les Écologistes ne présenteront pas de candidat à la présidentielle et soutiendront Jean-Luc Mélenchon, pourtant donné perdant face à Marine Le Pen au second tour. L’accord conclu avec La France insoumise (LFI) porte en réalité sur les législatives qui devraient suivre, pour lesquelles le premier tour de l’",
+      "link": "https://theconversation.com/lfi-ecologistes-ps-la-gauche-joue-deja-les-legislatives-298452",
+      "image": "https://counter.theconversation.com/content/298452/count.gif",
+      "publishedAt": "2026-12-16T14:48:32.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 47,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ab397qa",
+      "title": "Aux États-Unis comme en Europe, le coût de la vie a été le moteur des récents basculements électoraux",
+      "summary": "L’ESSENTIEL La victoire des démocrates aux dernières élections de mi-mandat aux États-Unis montre que les électeurs peuvent sanctionner un pouvoir, même populiste, lorsque ses promesses se heurtent à leurs préoccupations quotidiennes. Le coût de la vie, la corruption et les conséquences de la politique économique de Tr",
+      "link": "https://theconversation.com/aux-etats-unis-comme-en-europe-le-cout-de-la-vie-a-ete-le-moteur-des-recents-basculements-electoraux-298793",
+      "image": "https://counter.theconversation.com/content/298793/count.gif",
+      "publishedAt": "2026-12-16T14:47:51.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 47,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aq1x7s3",
+      "title": "Jouer dehors, une liberté qui recule pour les enfants britanniques",
+      "summary": "Au Royaume-Uni, les enfants ne jouent dehors sans surveillance qu’à partir de 11 ans environ. BearFotos/Shutterstock L’ESSENTIEL Les enfants de Grande-Bretagne jouent dehors 1,5 heure par jour, dont trois minutes seulement sans surveillance. Dès 9 ans, ils commencent à avoir plus de liberté, mais, pour jouer seul dehor",
+      "link": "https://theconversation.com/jouer-dehors-une-liberte-qui-recule-pour-les-enfants-britanniques-298928",
+      "image": "https://images.theconversation.com/files/777723/original/file-20261202-62-g1lnhx.jpg?ixlib=rb-4.1.1&amp;rect=0%2C79%2C4722%2C3148&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-16T14:45:28.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 47,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "addxq6l",
+      "title": "Dévoiler les coûts d’un produit donne-t-il pour autant envie aux consommateurs de l’acheter ?",
+      "summary": "L’ESSENTIEL Dans une négociation commerciale entre la grande distribution et les industriels, la structure des coûts d’un produit est clé. Une étude souligne que, pour les consommateurs, connaître la structure des coûts d’un produit peut les conduire à considérer son prix plus juste. Une autre rappelle que, pour une ma",
+      "link": "https://theconversation.com/devoiler-les-couts-dun-produit-donne-t-il-pour-autant-envie-aux-consommateurs-de-lacheter-293616",
+      "image": "https://images.theconversation.com/files/777950/original/file-20261211-62-8ysxmp.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-16T14:43:50.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 47,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "abtw8bl",
+      "title": "Les Égyptiennes portaient-elles vraiment des robes sexy à l’époque des pharaons ?",
+      "summary": "L’actrice vénézuélienne Patricia Velásquez, dans le rôle d’Anck-Su-Namun, dans *la Momie*, 1999. Capture d’écran. L’ESSENTIEL Dans la culture populaire contemporaine, les Égyptiennes antiques sont fortement érotisées, notamment à travers des vêtements transparents et moulants. Certaines découvertes archéologiques perme",
+      "link": "https://theconversation.com/les-egyptiennes-portaient-elles-vraiment-des-robes-sexy-a-lepoque-des-pharaons-298924",
+      "image": "https://images.theconversation.com/files/778414/original/file-20261214-62-anf7lu.png?ixlib=rb-4.1.1&amp;rect=39%2C0%2C1362%2C908&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-16T14:42:15.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -553,103 +649,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a9gmfn5",
-      "title": "Why chasing clicks with polarising content can cost news publishers their subscribers",
-      "summary": "KEY TAKEAWAYS Emotionally charged, divisive content wins clicks but not subscribers. At politically charged moments, polarising content can even cost subscriptions: in our study, the subscription revenue at risk from one extra click was at least 59 times the advertising revenue it earned. Publishers should look beyond ",
-      "link": "https://theconversation.com/why-chasing-clicks-with-polarising-content-can-cost-news-publishers-their-subscribers-287220",
-      "image": "https://counter.theconversation.com/content/287220/count.gif",
-      "publishedAt": "2026-12-16T14:50:24.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a3pvrz6",
-      "title": "LFI, Écologistes, PS : la gauche joue déjà les législatives",
-      "summary": "L’ESSENTIEL Les Écologistes ne présenteront pas de candidat à la présidentielle et soutiendront Jean-Luc Mélenchon, pourtant donné perdant face à Marine Le Pen au second tour. L’accord conclu avec La France insoumise (LFI) porte en réalité sur les législatives qui devraient suivre, pour lesquelles le premier tour de l’",
-      "link": "https://theconversation.com/lfi-ecologistes-ps-la-gauche-joue-deja-les-legislatives-298452",
-      "image": "https://counter.theconversation.com/content/298452/count.gif",
-      "publishedAt": "2026-12-16T14:48:32.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ab397qa",
-      "title": "Aux États-Unis comme en Europe, le coût de la vie a été le moteur des récents basculements électoraux",
-      "summary": "L’ESSENTIEL La victoire des démocrates aux dernières élections de mi-mandat aux États-Unis montre que les électeurs peuvent sanctionner un pouvoir, même populiste, lorsque ses promesses se heurtent à leurs préoccupations quotidiennes. Le coût de la vie, la corruption et les conséquences de la politique économique de Tr",
-      "link": "https://theconversation.com/aux-etats-unis-comme-en-europe-le-cout-de-la-vie-a-ete-le-moteur-des-recents-basculements-electoraux-298793",
-      "image": "https://counter.theconversation.com/content/298793/count.gif",
-      "publishedAt": "2026-12-16T14:47:51.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aq1x7s3",
-      "title": "Jouer dehors, une liberté qui recule pour les enfants britanniques",
-      "summary": "Au Royaume-Uni, les enfants ne jouent dehors sans surveillance qu’à partir de 11 ans environ. BearFotos/Shutterstock L’ESSENTIEL Les enfants de Grande-Bretagne jouent dehors 1,5 heure par jour, dont trois minutes seulement sans surveillance. Dès 9 ans, ils commencent à avoir plus de liberté, mais, pour jouer seul dehor",
-      "link": "https://theconversation.com/jouer-dehors-une-liberte-qui-recule-pour-les-enfants-britanniques-298928",
-      "image": "https://images.theconversation.com/files/777723/original/file-20261202-62-g1lnhx.jpg?ixlib=rb-4.1.1&amp;rect=0%2C79%2C4722%2C3148&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-16T14:45:28.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "addxq6l",
-      "title": "Dévoiler les coûts d’un produit donne-t-il pour autant envie aux consommateurs de l’acheter ?",
-      "summary": "L’ESSENTIEL Dans une négociation commerciale entre la grande distribution et les industriels, la structure des coûts d’un produit est clé. Une étude souligne que, pour les consommateurs, connaître la structure des coûts d’un produit peut les conduire à considérer son prix plus juste. Une autre rappelle que, pour une ma",
-      "link": "https://theconversation.com/devoiler-les-couts-dun-produit-donne-t-il-pour-autant-envie-aux-consommateurs-de-lacheter-293616",
-      "image": "https://images.theconversation.com/files/777950/original/file-20261211-62-8ysxmp.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-16T14:43:50.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "abtw8bl",
-      "title": "Les Égyptiennes portaient-elles vraiment des robes sexy à l’époque des pharaons ?",
-      "summary": "L’actrice vénézuélienne Patricia Velásquez, dans le rôle d’Anck-Su-Namun, dans *la Momie*, 1999. Capture d’écran. L’ESSENTIEL Dans la culture populaire contemporaine, les Égyptiennes antiques sont fortement érotisées, notamment à travers des vêtements transparents et moulants. Certaines découvertes archéologiques perme",
-      "link": "https://theconversation.com/les-egyptiennes-portaient-elles-vraiment-des-robes-sexy-a-lepoque-des-pharaons-298924",
-      "image": "https://images.theconversation.com/files/778414/original/file-20261214-62-anf7lu.png?ixlib=rb-4.1.1&amp;rect=39%2C0%2C1362%2C908&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-16T14:42:15.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -665,7 +665,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 50,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -683,7 +683,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 49,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -699,7 +699,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 49,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -715,7 +715,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 49,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     }
   ]
