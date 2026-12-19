@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:32:44.905Z",
+  "generatedAt": "2026-12-19T20:53:45.271Z",
   "themes": [
     {
       "id": "education-medias",
@@ -133,7 +133,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 81,
+      "urgency": 77,
       "urgencyLevel": "haute"
     },
     {
@@ -151,8 +151,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 73,
-      "urgencyLevel": "haute"
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "av3c3ru",
@@ -167,8 +167,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 73,
-      "urgencyLevel": "haute"
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "axs6son",
@@ -183,8 +183,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 73,
-      "urgencyLevel": "haute"
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ajs75ch",
@@ -199,8 +199,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 73,
-      "urgencyLevel": "haute"
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a1s43y2",
@@ -215,8 +215,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 73,
-      "urgencyLevel": "haute"
+      "urgency": 69,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "avez997",
@@ -234,8 +234,8 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "arve1uw",
@@ -250,7 +250,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -268,7 +268,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 63,
+      "urgency": 60,
       "urgencyLevel": "moyenne"
     },
     {
@@ -286,7 +286,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 58,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -304,7 +304,103 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 54,
+      "urgency": 51,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a7zg1g",
+      "title": "Invités, bruit, routines bousculées : pourquoi Noël stresse les chiens",
+      "summary": "Faites très attention au chocolat, qui traîne partout à Noël, particulièrement dangereux pour les chiens. Olga Ilina/Shutterstock L’ESSENTIEL Près de 50 % des chiens seraient sensibles au bruit, un trouble qui les rend aussi plus anxieux face aux foules. Les chiens ont des rythmes circadiens bien réglés : changer leurs",
+      "link": "https://theconversation.com/invites-bruit-routines-bousculees-pourquoi-noel-stresse-les-chiens-299406",
+      "image": "https://images.theconversation.com/files/779422/original/file-20261214-62-pnngvt.jpg?ixlib=rb-4.1.1&amp;rect=2121%2C1520%2C5250%2C3500&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-18T13:35:38.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 51,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "at9qakq",
+      "title": "Une nouvelle machine du Cern pourrait percer les secrets de l’électron",
+      "summary": "Rendu 3D du Futur Collisionneur Circulaire, qui sera construit au Cern. Cern/Pixelrise L’ESSENTIEL Le modèle standard explique comment les particules acquièrent leur masse grâce au champ de Higgs, mais pas pourquoi leurs masses sont si différentes. Le projet de Futur Collisionneur Circulaire ambitionne, dans un premier",
+      "link": "https://theconversation.com/une-nouvelle-machine-du-cern-pourrait-percer-les-secrets-de-lelectron-298804",
+      "image": "https://images.theconversation.com/files/777407/original/file-20261024-50-1sb46r.jpg?ixlib=rb-4.1.1&amp;rect=313%2C109%2C1450%2C966&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-18T13:12:55.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 51,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a5tfpvg",
+      "title": "Allergies alimentaires : ce qu’a changé, en Australie, la recommandation qui consiste à introduire tôt l’arachide et l’œuf",
+      "summary": "Les recommandations australiennes conseillent d’introduire l’arachide au cours de la première année de vie. Ivar Leidus/Wikimedia Commons, CC BY-SA. , CC BY L’ESSENTIEL Introduire tôt les allergènes alimentaires, pendant que le système immunitaire se développe, peut l’aider à comprendre qu’ils sont sans danger. L’Austr",
+      "link": "https://theconversation.com/allergies-alimentaires-ce-qua-change-en-australie-la-recommandation-qui-consiste-a-introduire-tot-larachide-et-loeuf-298787",
+      "image": "https://images.theconversation.com/files/777365/original/file-20261209-62-sap2v2.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C6000%2C4000&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-18T13:11:22.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 51,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a5ne17c",
+      "title": "Marine Le Pen sera-t-elle empêchée par son pourvoi en cassation ?",
+      "summary": "L’ESSENTIEL Condamnée dans l’affaire des assistants d’eurodéputés, Marine Le Pen verra son pourvoi en cassation examiné le 4 mars. Pour le juriste Vincent Sizaire, le pourvoi en cassation de Marine Le Pen pourrait conduire à l’interdiction de sa candidature à l’élection présidentielle. Au-delà des questions juridiques ",
+      "link": "https://theconversation.com/marine-le-pen-sera-t-elle-empechee-par-son-pourvoi-en-cassation-299384",
+      "image": "https://counter.theconversation.com/content/299384/count.gif",
+      "publishedAt": "2026-12-18T13:10:17.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 51,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "abnilx1",
+      "title": "France-Italie : les limites des alliances partisanes",
+      "summary": "L’ESSENTIEL La participation de Marine Le Pen à un meeting de Fratelli d’Italia n’a pas débouché sur l’expression d’une véritable synthèse politique entre le Rassemblement national et le parti de Giorgia Meloni. Au-delà des deux actuelles responsables d’extrême droite, on constate que les rapports ont souvent été compl",
+      "link": "https://theconversation.com/france-italie-les-limites-des-alliances-partisanes-299203",
+      "image": "https://counter.theconversation.com/content/299203/count.gif",
+      "publishedAt": "2026-12-18T13:05:31.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 51,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ak2xv2z",
+      "title": "« Gator bait » : le cri des supporters de l’Université de Floride et son passé raciste",
+      "summary": "Le stade Ben-Hill-Griffin de l’Université de Floride, surnommé « The Swamp », lors d’un match en 2017. GATORFAN2525/Wikimedia Commons, CC BY-SA, CC BY __—- L’ESSENTIEL Interdit en 2020, le cri « Gator bait » des supporters de football universitaire de Floride est revenu dans les tribunes en 2026. Popularisée à la fin d",
+      "link": "https://theconversation.com/gator-bait-le-cri-des-supporters-de-luniversite-de-floride-et-son-passe-raciste-297912",
+      "image": "https://images.theconversation.com/files/775059/original/file-20261130-62-fxv8w2.jpg?ixlib=rb-4.1.1&amp;rect=1546%2C0%2C5100%2C3398&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-18T13:04:00.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -322,7 +418,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 54,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -340,103 +436,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 54,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a7zg1g",
-      "title": "Invités, bruit, routines bousculées : pourquoi Noël stresse les chiens",
-      "summary": "Faites très attention au chocolat, qui traîne partout à Noël, particulièrement dangereux pour les chiens. Olga Ilina/Shutterstock L’ESSENTIEL Près de 50 % des chiens seraient sensibles au bruit, un trouble qui les rend aussi plus anxieux face aux foules. Les chiens ont des rythmes circadiens bien réglés : changer leurs",
-      "link": "https://theconversation.com/invites-bruit-routines-bousculees-pourquoi-noel-stresse-les-chiens-299406",
-      "image": "https://images.theconversation.com/files/779422/original/file-20261214-62-pnngvt.jpg?ixlib=rb-4.1.1&amp;rect=2121%2C1520%2C5250%2C3500&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-18T13:35:38.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 54,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "at9qakq",
-      "title": "Une nouvelle machine du Cern pourrait percer les secrets de l’électron",
-      "summary": "Rendu 3D du Futur Collisionneur Circulaire, qui sera construit au Cern. Cern/Pixelrise L’ESSENTIEL Le modèle standard explique comment les particules acquièrent leur masse grâce au champ de Higgs, mais pas pourquoi leurs masses sont si différentes. Le projet de Futur Collisionneur Circulaire ambitionne, dans un premier",
-      "link": "https://theconversation.com/une-nouvelle-machine-du-cern-pourrait-percer-les-secrets-de-lelectron-298804",
-      "image": "https://images.theconversation.com/files/777407/original/file-20261024-50-1sb46r.jpg?ixlib=rb-4.1.1&amp;rect=313%2C109%2C1450%2C966&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-18T13:12:55.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 54,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a5tfpvg",
-      "title": "Allergies alimentaires : ce qu’a changé, en Australie, la recommandation qui consiste à introduire tôt l’arachide et l’œuf",
-      "summary": "Les recommandations australiennes conseillent d’introduire l’arachide au cours de la première année de vie. Ivar Leidus/Wikimedia Commons, CC BY-SA. , CC BY L’ESSENTIEL Introduire tôt les allergènes alimentaires, pendant que le système immunitaire se développe, peut l’aider à comprendre qu’ils sont sans danger. L’Austr",
-      "link": "https://theconversation.com/allergies-alimentaires-ce-qua-change-en-australie-la-recommandation-qui-consiste-a-introduire-tot-larachide-et-loeuf-298787",
-      "image": "https://images.theconversation.com/files/777365/original/file-20261209-62-sap2v2.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C6000%2C4000&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-18T13:11:22.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 54,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a5ne17c",
-      "title": "Marine Le Pen sera-t-elle empêchée par son pourvoi en cassation ?",
-      "summary": "L’ESSENTIEL Condamnée dans l’affaire des assistants d’eurodéputés, Marine Le Pen verra son pourvoi en cassation examiné le 4 mars. Pour le juriste Vincent Sizaire, le pourvoi en cassation de Marine Le Pen pourrait conduire à l’interdiction de sa candidature à l’élection présidentielle. Au-delà des questions juridiques ",
-      "link": "https://theconversation.com/marine-le-pen-sera-t-elle-empechee-par-son-pourvoi-en-cassation-299384",
-      "image": "https://counter.theconversation.com/content/299384/count.gif",
-      "publishedAt": "2026-12-18T13:10:17.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 54,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "abnilx1",
-      "title": "France-Italie : les limites des alliances partisanes",
-      "summary": "L’ESSENTIEL La participation de Marine Le Pen à un meeting de Fratelli d’Italia n’a pas débouché sur l’expression d’une véritable synthèse politique entre le Rassemblement national et le parti de Giorgia Meloni. Au-delà des deux actuelles responsables d’extrême droite, on constate que les rapports ont souvent été compl",
-      "link": "https://theconversation.com/france-italie-les-limites-des-alliances-partisanes-299203",
-      "image": "https://counter.theconversation.com/content/299203/count.gif",
-      "publishedAt": "2026-12-18T13:05:31.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 54,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ak2xv2z",
-      "title": "« Gator bait » : le cri des supporters de l’Université de Floride et son passé raciste",
-      "summary": "Le stade Ben-Hill-Griffin de l’Université de Floride, surnommé « The Swamp », lors d’un match en 2017. GATORFAN2525/Wikimedia Commons, CC BY-SA, CC BY __—- L’ESSENTIEL Interdit en 2020, le cri « Gator bait » des supporters de football universitaire de Floride est revenu dans les tribunes en 2026. Popularisée à la fin d",
-      "link": "https://theconversation.com/gator-bait-le-cri-des-supporters-de-luniversite-de-floride-et-son-passe-raciste-297912",
-      "image": "https://images.theconversation.com/files/775059/original/file-20261130-62-fxv8w2.jpg?ixlib=rb-4.1.1&amp;rect=1546%2C0%2C5100%2C3398&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-18T13:04:00.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 54,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -452,7 +452,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 53,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -470,7 +470,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 50,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -490,7 +490,7 @@
       ],
       "relevance": 93,
       "relevanceLevel": "haute",
-      "urgency": 48,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -508,7 +508,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 48,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -526,7 +526,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 48,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -544,7 +544,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 48,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -562,7 +562,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 48,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -578,7 +578,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 48,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -594,7 +594,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 48,
+      "urgency": 45,
       "urgencyLevel": "moyenne"
     },
     {
@@ -612,8 +612,8 @@
       ],
       "relevance": 83,
       "relevanceLevel": "haute",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "atz8o7n",
@@ -630,8 +630,8 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "arldnnp",
@@ -648,8 +648,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "at910h",
@@ -664,8 +664,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a27zaa3",
@@ -680,8 +680,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "alu5f0v",
@@ -696,8 +696,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "ab2nnde",
@@ -712,8 +712,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     }
   ]
 }
