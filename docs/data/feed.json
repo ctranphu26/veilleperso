@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:36:43.475Z",
+  "generatedAt": "2026-12-19T03:56:26.663Z",
   "themes": [
     {
       "id": "education-medias",
@@ -131,7 +131,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 81,
+      "urgency": 75,
       "urgencyLevel": "haute"
     },
     {
@@ -149,7 +149,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 80,
+      "urgency": 74,
       "urgencyLevel": "haute"
     },
     {
@@ -167,8 +167,8 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 73,
-      "urgencyLevel": "haute"
+      "urgency": 68,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a2dn1ul",
@@ -185,8 +185,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a7zg1g",
@@ -201,8 +201,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "at9qakq",
@@ -217,8 +217,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a5tfpvg",
@@ -233,8 +233,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a5ne17c",
@@ -249,8 +249,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "abnilx1",
@@ -265,8 +265,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ak2xv2z",
@@ -281,8 +281,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "akqzqgq",
@@ -299,8 +299,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aoosh2e",
@@ -317,8 +317,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a5xoapy",
@@ -333,8 +333,76 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a2no7fi",
+      "title": "Manifestations étudiantes et lycéennes : Une jeunesse qui refuse de vivre à l’étroit",
+      "summary": "L’ESSENTIEL Jamais il n’a autant été demandé aux jeunes de déterminer leur projet professionnel, à l’heure même où les représentations collectives de l’avenir s’appauvrissent. L’irrévérence qu’ils ont cultivée cet automne en manifestation, à travers déguisements et slogans, ouvre-t-elle de nouveaux possibles ? Derrière",
+      "link": "https://theconversation.com/manifestations-etudiantes-et-lyceennes-une-jeunesse-qui-refuse-de-vivre-a-letroit-298958",
+      "image": "https://counter.theconversation.com/content/298958/count.gif",
+      "publishedAt": "2026-12-17T15:48:12.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "représentation"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 58,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aqcgrm2",
+      "title": "TEMOIGNAGES – Neuf semaines de mobilisation lycéenne : entre engagement et désillusion",
+      "summary": "A la veille des vacances, la Rédaction du Café pédagogique donne la parole à quatre élèves de Terminale. « On a vraiment soulevé un problème de fond », soulignent-elles. La L’article TEMOIGNAGES – Neuf semaines de mobilisation lycéenne : entre engagement et désillusion est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/18/317445/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/10/Manifestation-Marseille-Cafe-pedagogique-13-octobre-2026-6-300x225.jpeg",
+      "publishedAt": "2026-12-18T05:04:51.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "élève"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 58,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "al0u7ee",
+      "title": "Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État »",
+      "summary": "Neuf semaines de mobilisation, que disent les jeunes ? Le Café pédagogique leur donne la parole à la veille des vacances. « Il y a toujours des personnes qui ont besoin L’article Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État » est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/18/mobilisation-lyceenne-parole-de-lyceen-en-terminale-on-paie-notre-affront-a-letat/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/Manifestation-Marseille-10-novembre-2026-Cafe-pedagogique-225x300.jpg",
+      "publishedAt": "2026-12-18T05:05:51.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 58,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ajcd68h",
+      "title": "Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protestations »",
+      "summary": "Presque 8 000 interpellations entre le 25 septembre et le 8 octobre, une vingtaine d’amputations et d’éborgnements, des grenades explosives et des LBD toujours en service : pour le politologue L’article Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protes",
+      "link": "https://www.cafepedagogique.net/2026/12/18/entretien-avec-sebastian-roche-ce-nest-plus-du-maintien-de-lordre-cest-une-tentative-detouffement-des-protestations/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/sebastian-roche-270x300.jpeg",
+      "publishedAt": "2026-12-18T05:00:12.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 58,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ai9uwnw",
@@ -353,7 +421,7 @@
       ],
       "relevance": 93,
       "relevanceLevel": "haute",
-      "urgency": 63,
+      "urgency": 57,
       "urgencyLevel": "moyenne"
     },
     {
@@ -372,7 +440,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 63,
+      "urgency": 57,
       "urgencyLevel": "moyenne"
     },
     {
@@ -390,7 +458,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 63,
+      "urgency": 57,
       "urgencyLevel": "moyenne"
     },
     {
@@ -408,25 +476,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 63,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aqcgrm2",
-      "title": "TEMOIGNAGES – Neuf semaines de mobilisation lycéenne : entre engagement et désillusion",
-      "summary": "A la veille des vacances, la Rédaction du Café pédagogique donne la parole à quatre élèves de Terminale. « On a vraiment soulevé un problème de fond », soulignent-elles. La L’article TEMOIGNAGES – Neuf semaines de mobilisation lycéenne : entre engagement et désillusion est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/18/317445/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/10/Manifestation-Marseille-Cafe-pedagogique-13-octobre-2026-6-300x225.jpeg",
-      "publishedAt": "2026-12-18T05:04:51.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "élève"
-      ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 63,
+      "urgency": 57,
       "urgencyLevel": "moyenne"
     },
     {
@@ -444,39 +494,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 63,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "al0u7ee",
-      "title": "Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État »",
-      "summary": "Neuf semaines de mobilisation, que disent les jeunes ? Le Café pédagogique leur donne la parole à la veille des vacances. « Il y a toujours des personnes qui ont besoin L’article Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État » est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/18/mobilisation-lyceenne-parole-de-lyceen-en-terminale-on-paie-notre-affront-a-letat/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/Manifestation-Marseille-10-novembre-2026-Cafe-pedagogique-225x300.jpg",
-      "publishedAt": "2026-12-18T05:05:51.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 63,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ajcd68h",
-      "title": "Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protestations »",
-      "summary": "Presque 8 000 interpellations entre le 25 septembre et le 8 octobre, une vingtaine d’amputations et d’éborgnements, des grenades explosives et des LBD toujours en service : pour le politologue L’article Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protes",
-      "link": "https://www.cafepedagogique.net/2026/12/18/entretien-avec-sebastian-roche-ce-nest-plus-du-maintien-de-lordre-cest-une-tentative-detouffement-des-protestations/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/sebastian-roche-270x300.jpeg",
-      "publishedAt": "2026-12-18T05:00:12.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 63,
+      "urgency": 57,
       "urgencyLevel": "moyenne"
     },
     {
@@ -492,25 +510,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 63,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a2no7fi",
-      "title": "Manifestations étudiantes et lycéennes : Une jeunesse qui refuse de vivre à l’étroit",
-      "summary": "L’ESSENTIEL Jamais il n’a autant été demandé aux jeunes de déterminer leur projet professionnel, à l’heure même où les représentations collectives de l’avenir s’appauvrissent. L’irrévérence qu’ils ont cultivée cet automne en manifestation, à travers déguisements et slogans, ouvre-t-elle de nouveaux possibles ? Derrière",
-      "link": "https://theconversation.com/manifestations-etudiantes-et-lyceennes-une-jeunesse-qui-refuse-de-vivre-a-letroit-298958",
-      "image": "https://counter.theconversation.com/content/298958/count.gif",
-      "publishedAt": "2026-12-17T15:48:12.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "représentation"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 57,
       "urgencyLevel": "moyenne"
     },
     {
@@ -528,7 +528,7 @@
       ],
       "relevance": 83,
       "relevanceLevel": "haute",
-      "urgency": 52,
+      "urgency": 48,
       "urgencyLevel": "moyenne"
     },
     {
@@ -546,7 +546,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 52,
+      "urgency": 48,
       "urgencyLevel": "moyenne"
     },
     {
@@ -564,7 +564,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 52,
+      "urgency": 48,
       "urgencyLevel": "moyenne"
     },
     {
@@ -580,7 +580,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 52,
+      "urgency": 48,
       "urgencyLevel": "moyenne"
     },
     {
@@ -596,7 +596,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 52,
+      "urgency": 48,
       "urgencyLevel": "moyenne"
     },
     {
@@ -612,7 +612,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 52,
+      "urgency": 48,
       "urgencyLevel": "moyenne"
     },
     {
@@ -628,7 +628,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 52,
+      "urgency": 48,
       "urgencyLevel": "moyenne"
     },
     {
@@ -646,7 +646,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 48,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -664,7 +664,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 48,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -682,7 +682,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 37,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -698,7 +698,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -714,7 +714,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 33,
       "urgencyLevel": "basse"
     }
   ]
