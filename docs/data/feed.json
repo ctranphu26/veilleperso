@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:40:15.862Z",
+  "generatedAt": "2026-12-20T16:51:46.906Z",
   "themes": [
     {
       "id": "education-medias",
@@ -131,7 +131,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 85,
+      "urgency": 80,
       "urgencyLevel": "haute"
     },
     {
@@ -149,7 +149,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
+      "urgency": 70,
       "urgencyLevel": "haute"
     },
     {
@@ -167,7 +167,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 64,
+      "urgency": 60,
       "urgencyLevel": "moyenne"
     },
     {
@@ -185,7 +185,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 52,
       "urgencyLevel": "moyenne"
     },
     {
@@ -201,7 +201,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 52,
       "urgencyLevel": "moyenne"
     },
     {
@@ -217,7 +217,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 52,
       "urgencyLevel": "moyenne"
     },
     {
@@ -233,7 +233,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 52,
       "urgencyLevel": "moyenne"
     },
     {
@@ -249,7 +249,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 52,
       "urgencyLevel": "moyenne"
     },
     {
@@ -268,7 +268,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 54,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -286,7 +286,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 51,
+      "urgency": 48,
       "urgencyLevel": "moyenne"
     },
     {
@@ -302,7 +302,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 48,
       "urgencyLevel": "moyenne"
     },
     {
@@ -320,7 +320,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 47,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -338,8 +338,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 38,
+      "urgencyLevel": "basse"
     },
     {
       "id": "akqzqgq",
@@ -356,8 +356,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 38,
+      "urgencyLevel": "basse"
     },
     {
       "id": "aoosh2e",
@@ -374,120 +374,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a7zg1g",
-      "title": "Invités, bruit, routines bousculées : pourquoi Noël stresse les chiens",
-      "summary": "Faites très attention au chocolat, qui traîne partout à Noël, particulièrement dangereux pour les chiens. Olga Ilina/Shutterstock L’ESSENTIEL Près de 50 % des chiens seraient sensibles au bruit, un trouble qui les rend aussi plus anxieux face aux foules. Les chiens ont des rythmes circadiens bien réglés : changer leurs",
-      "link": "https://theconversation.com/invites-bruit-routines-bousculees-pourquoi-noel-stresse-les-chiens-299406",
-      "image": "https://images.theconversation.com/files/779422/original/file-20261214-62-pnngvt.jpg?ixlib=rb-4.1.1&amp;rect=2121%2C1520%2C5250%2C3500&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-18T13:35:38.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "at9qakq",
-      "title": "Une nouvelle machine du Cern pourrait percer les secrets de l’électron",
-      "summary": "Rendu 3D du Futur Collisionneur Circulaire, qui sera construit au Cern. Cern/Pixelrise L’ESSENTIEL Le modèle standard explique comment les particules acquièrent leur masse grâce au champ de Higgs, mais pas pourquoi leurs masses sont si différentes. Le projet de Futur Collisionneur Circulaire ambitionne, dans un premier",
-      "link": "https://theconversation.com/une-nouvelle-machine-du-cern-pourrait-percer-les-secrets-de-lelectron-298804",
-      "image": "https://images.theconversation.com/files/777407/original/file-20261024-50-1sb46r.jpg?ixlib=rb-4.1.1&amp;rect=313%2C109%2C1450%2C966&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-18T13:12:55.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a5tfpvg",
-      "title": "Allergies alimentaires : ce qu’a changé, en Australie, la recommandation qui consiste à introduire tôt l’arachide et l’œuf",
-      "summary": "Les recommandations australiennes conseillent d’introduire l’arachide au cours de la première année de vie. Ivar Leidus/Wikimedia Commons, CC BY-SA. , CC BY L’ESSENTIEL Introduire tôt les allergènes alimentaires, pendant que le système immunitaire se développe, peut l’aider à comprendre qu’ils sont sans danger. L’Austr",
-      "link": "https://theconversation.com/allergies-alimentaires-ce-qua-change-en-australie-la-recommandation-qui-consiste-a-introduire-tot-larachide-et-loeuf-298787",
-      "image": "https://images.theconversation.com/files/777365/original/file-20261209-62-sap2v2.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C6000%2C4000&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-18T13:11:22.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a5ne17c",
-      "title": "Marine Le Pen sera-t-elle empêchée par son pourvoi en cassation ?",
-      "summary": "L’ESSENTIEL Condamnée dans l’affaire des assistants d’eurodéputés, Marine Le Pen verra son pourvoi en cassation examiné le 4 mars. Pour le juriste Vincent Sizaire, le pourvoi en cassation de Marine Le Pen pourrait conduire à l’interdiction de sa candidature à l’élection présidentielle. Au-delà des questions juridiques ",
-      "link": "https://theconversation.com/marine-le-pen-sera-t-elle-empechee-par-son-pourvoi-en-cassation-299384",
-      "image": "https://counter.theconversation.com/content/299384/count.gif",
-      "publishedAt": "2026-12-18T13:10:17.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "abnilx1",
-      "title": "France-Italie : les limites des alliances partisanes",
-      "summary": "L’ESSENTIEL La participation de Marine Le Pen à un meeting de Fratelli d’Italia n’a pas débouché sur l’expression d’une véritable synthèse politique entre le Rassemblement national et le parti de Giorgia Meloni. Au-delà des deux actuelles responsables d’extrême droite, on constate que les rapports ont souvent été compl",
-      "link": "https://theconversation.com/france-italie-les-limites-des-alliances-partisanes-299203",
-      "image": "https://counter.theconversation.com/content/299203/count.gif",
-      "publishedAt": "2026-12-18T13:05:31.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ak2xv2z",
-      "title": "« Gator bait » : le cri des supporters de l’Université de Floride et son passé raciste",
-      "summary": "Le stade Ben-Hill-Griffin de l’Université de Floride, surnommé « The Swamp », lors d’un match en 2017. GATORFAN2525/Wikimedia Commons, CC BY-SA, CC BY __—- L’ESSENTIEL Interdit en 2020, le cri « Gator bait » des supporters de football universitaire de Floride est revenu dans les tribunes en 2026. Popularisée à la fin d",
-      "link": "https://theconversation.com/gator-bait-le-cri-des-supporters-de-luniversite-de-floride-et-son-passe-raciste-297912",
-      "image": "https://images.theconversation.com/files/775059/original/file-20261130-62-fxv8w2.jpg?ixlib=rb-4.1.1&amp;rect=1546%2C0%2C5100%2C3398&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-18T13:04:00.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a5xoapy",
-      "title": "Déficit commercial ou déficit public : lequel menace le plus l’avenir économique de la France ?",
-      "summary": "L’ESSENTIEL En France, le débat économique tourne presque exclusivement autour du déficit public et de la dette de l’État. L’élection présidentielle ne fait pas exception. Pourtant, un autre déséquilibre, celui de notre commerce extérieur, en dit peut-être davantage sur nos faiblesses. Derrière ces deux soldes se cache",
-      "link": "https://theconversation.com/deficit-commercial-ou-deficit-public-lequel-menace-le-plus-lavenir-economique-de-la-france-297931",
-      "image": "https://counter.theconversation.com/content/297931/count.gif",
-      "publishedAt": "2026-12-18T12:22:16.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 38,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a2no7fi",
@@ -504,8 +392,120 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 38,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "a7zg1g",
+      "title": "Invités, bruit, routines bousculées : pourquoi Noël stresse les chiens",
+      "summary": "Faites très attention au chocolat, qui traîne partout à Noël, particulièrement dangereux pour les chiens. Olga Ilina/Shutterstock L’ESSENTIEL Près de 50 % des chiens seraient sensibles au bruit, un trouble qui les rend aussi plus anxieux face aux foules. Les chiens ont des rythmes circadiens bien réglés : changer leurs",
+      "link": "https://theconversation.com/invites-bruit-routines-bousculees-pourquoi-noel-stresse-les-chiens-299406",
+      "image": "https://images.theconversation.com/files/779422/original/file-20261214-62-pnngvt.jpg?ixlib=rb-4.1.1&amp;rect=2121%2C1520%2C5250%2C3500&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-18T13:35:38.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 38,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "at9qakq",
+      "title": "Une nouvelle machine du Cern pourrait percer les secrets de l’électron",
+      "summary": "Rendu 3D du Futur Collisionneur Circulaire, qui sera construit au Cern. Cern/Pixelrise L’ESSENTIEL Le modèle standard explique comment les particules acquièrent leur masse grâce au champ de Higgs, mais pas pourquoi leurs masses sont si différentes. Le projet de Futur Collisionneur Circulaire ambitionne, dans un premier",
+      "link": "https://theconversation.com/une-nouvelle-machine-du-cern-pourrait-percer-les-secrets-de-lelectron-298804",
+      "image": "https://images.theconversation.com/files/777407/original/file-20261024-50-1sb46r.jpg?ixlib=rb-4.1.1&amp;rect=313%2C109%2C1450%2C966&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-18T13:12:55.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 38,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "a5tfpvg",
+      "title": "Allergies alimentaires : ce qu’a changé, en Australie, la recommandation qui consiste à introduire tôt l’arachide et l’œuf",
+      "summary": "Les recommandations australiennes conseillent d’introduire l’arachide au cours de la première année de vie. Ivar Leidus/Wikimedia Commons, CC BY-SA. , CC BY L’ESSENTIEL Introduire tôt les allergènes alimentaires, pendant que le système immunitaire se développe, peut l’aider à comprendre qu’ils sont sans danger. L’Austr",
+      "link": "https://theconversation.com/allergies-alimentaires-ce-qua-change-en-australie-la-recommandation-qui-consiste-a-introduire-tot-larachide-et-loeuf-298787",
+      "image": "https://images.theconversation.com/files/777365/original/file-20261209-62-sap2v2.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C6000%2C4000&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-18T13:11:22.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 38,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "a5ne17c",
+      "title": "Marine Le Pen sera-t-elle empêchée par son pourvoi en cassation ?",
+      "summary": "L’ESSENTIEL Condamnée dans l’affaire des assistants d’eurodéputés, Marine Le Pen verra son pourvoi en cassation examiné le 4 mars. Pour le juriste Vincent Sizaire, le pourvoi en cassation de Marine Le Pen pourrait conduire à l’interdiction de sa candidature à l’élection présidentielle. Au-delà des questions juridiques ",
+      "link": "https://theconversation.com/marine-le-pen-sera-t-elle-empechee-par-son-pourvoi-en-cassation-299384",
+      "image": "https://counter.theconversation.com/content/299384/count.gif",
+      "publishedAt": "2026-12-18T13:10:17.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 38,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "abnilx1",
+      "title": "France-Italie : les limites des alliances partisanes",
+      "summary": "L’ESSENTIEL La participation de Marine Le Pen à un meeting de Fratelli d’Italia n’a pas débouché sur l’expression d’une véritable synthèse politique entre le Rassemblement national et le parti de Giorgia Meloni. Au-delà des deux actuelles responsables d’extrême droite, on constate que les rapports ont souvent été compl",
+      "link": "https://theconversation.com/france-italie-les-limites-des-alliances-partisanes-299203",
+      "image": "https://counter.theconversation.com/content/299203/count.gif",
+      "publishedAt": "2026-12-18T13:05:31.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 38,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "ak2xv2z",
+      "title": "« Gator bait » : le cri des supporters de l’Université de Floride et son passé raciste",
+      "summary": "Le stade Ben-Hill-Griffin de l’Université de Floride, surnommé « The Swamp », lors d’un match en 2017. GATORFAN2525/Wikimedia Commons, CC BY-SA, CC BY __—- L’ESSENTIEL Interdit en 2020, le cri « Gator bait » des supporters de football universitaire de Floride est revenu dans les tribunes en 2026. Popularisée à la fin d",
+      "link": "https://theconversation.com/gator-bait-le-cri-des-supporters-de-luniversite-de-floride-et-son-passe-raciste-297912",
+      "image": "https://images.theconversation.com/files/775059/original/file-20261130-62-fxv8w2.jpg?ixlib=rb-4.1.1&amp;rect=1546%2C0%2C5100%2C3398&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-18T13:04:00.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 38,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "a5xoapy",
+      "title": "Déficit commercial ou déficit public : lequel menace le plus l’avenir économique de la France ?",
+      "summary": "L’ESSENTIEL En France, le débat économique tourne presque exclusivement autour du déficit public et de la dette de l’État. L’élection présidentielle ne fait pas exception. Pourtant, un autre déséquilibre, celui de notre commerce extérieur, en dit peut-être davantage sur nos faiblesses. Derrière ces deux soldes se cache",
+      "link": "https://theconversation.com/deficit-commercial-ou-deficit-public-lequel-menace-le-plus-lavenir-economique-de-la-france-297931",
+      "image": "https://counter.theconversation.com/content/297931/count.gif",
+      "publishedAt": "2026-12-18T12:22:16.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 38,
+      "urgencyLevel": "basse"
     },
     {
       "id": "ai9uwnw",
@@ -524,57 +524,7 @@
       ],
       "relevance": 93,
       "relevanceLevel": "haute",
-      "urgency": 37,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "aqcgrm2",
-      "title": "TEMOIGNAGES – Neuf semaines de mobilisation lycéenne : entre engagement et désillusion",
-      "summary": "A la veille des vacances, la Rédaction du Café pédagogique donne la parole à quatre élèves de Terminale. « On a vraiment soulevé un problème de fond », soulignent-elles. La L’article TEMOIGNAGES – Neuf semaines de mobilisation lycéenne : entre engagement et désillusion est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/18/317445/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/10/Manifestation-Marseille-Cafe-pedagogique-13-octobre-2026-6-300x225.jpeg",
-      "publishedAt": "2026-12-18T05:04:51.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "élève"
-      ],
-      "relevance": 55,
-      "relevanceLevel": "moyenne",
-      "urgency": 37,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "al0u7ee",
-      "title": "Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État »",
-      "summary": "Neuf semaines de mobilisation, que disent les jeunes ? Le Café pédagogique leur donne la parole à la veille des vacances. « Il y a toujours des personnes qui ont besoin L’article Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État » est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/18/mobilisation-lyceenne-parole-de-lyceen-en-terminale-on-paie-notre-affront-a-letat/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/Manifestation-Marseille-10-novembre-2026-Cafe-pedagogique-225x300.jpg",
-      "publishedAt": "2026-12-18T05:05:51.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 37,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "ajcd68h",
-      "title": "Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protestations »",
-      "summary": "Presque 8 000 interpellations entre le 25 septembre et le 8 octobre, une vingtaine d’amputations et d’éborgnements, des grenades explosives et des LBD toujours en service : pour le politologue L’article Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protes",
-      "link": "https://www.cafepedagogique.net/2026/12/18/entretien-avec-sebastian-roche-ce-nest-plus-du-maintien-de-lordre-cest-une-tentative-detouffement-des-protestations/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/sebastian-roche-270x300.jpeg",
-      "publishedAt": "2026-12-18T05:00:12.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 34,
       "urgencyLevel": "basse"
     },
     {
@@ -592,7 +542,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 36,
+      "urgency": 34,
       "urgencyLevel": "basse"
     },
     {
@@ -610,7 +560,25 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 36,
+      "urgency": 34,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "aqcgrm2",
+      "title": "TEMOIGNAGES – Neuf semaines de mobilisation lycéenne : entre engagement et désillusion",
+      "summary": "A la veille des vacances, la Rédaction du Café pédagogique donne la parole à quatre élèves de Terminale. « On a vraiment soulevé un problème de fond », soulignent-elles. La L’article TEMOIGNAGES – Neuf semaines de mobilisation lycéenne : entre engagement et désillusion est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/18/317445/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/10/Manifestation-Marseille-Cafe-pedagogique-13-octobre-2026-6-300x225.jpeg",
+      "publishedAt": "2026-12-18T05:04:51.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "élève"
+      ],
+      "relevance": 55,
+      "relevanceLevel": "moyenne",
+      "urgency": 34,
       "urgencyLevel": "basse"
     },
     {
@@ -628,7 +596,39 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 36,
+      "urgency": 34,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "al0u7ee",
+      "title": "Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État »",
+      "summary": "Neuf semaines de mobilisation, que disent les jeunes ? Le Café pédagogique leur donne la parole à la veille des vacances. « Il y a toujours des personnes qui ont besoin L’article Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État » est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/18/mobilisation-lyceenne-parole-de-lyceen-en-terminale-on-paie-notre-affront-a-letat/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/Manifestation-Marseille-10-novembre-2026-Cafe-pedagogique-225x300.jpg",
+      "publishedAt": "2026-12-18T05:05:51.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 34,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "ajcd68h",
+      "title": "Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protestations »",
+      "summary": "Presque 8 000 interpellations entre le 25 septembre et le 8 octobre, une vingtaine d’amputations et d’éborgnements, des grenades explosives et des LBD toujours en service : pour le politologue L’article Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protes",
+      "link": "https://www.cafepedagogique.net/2026/12/18/entretien-avec-sebastian-roche-ce-nest-plus-du-maintien-de-lordre-cest-une-tentative-detouffement-des-protestations/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/sebastian-roche-270x300.jpeg",
+      "publishedAt": "2026-12-18T05:00:12.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 34,
       "urgencyLevel": "basse"
     },
     {
@@ -646,7 +646,7 @@
       ],
       "relevance": 83,
       "relevanceLevel": "haute",
-      "urgency": 30,
+      "urgency": 28,
       "urgencyLevel": "basse"
     },
     {
@@ -664,7 +664,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 28,
       "urgencyLevel": "basse"
     },
     {
@@ -680,7 +680,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 28,
       "urgencyLevel": "basse"
     },
     {
@@ -696,7 +696,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 28,
       "urgencyLevel": "basse"
     },
     {
@@ -712,7 +712,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 28,
       "urgencyLevel": "basse"
     }
   ]
