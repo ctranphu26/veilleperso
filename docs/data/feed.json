@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:44:39.670Z",
+  "generatedAt": "2026-12-20T11:40:15.862Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,40 @@
   "count": 35,
   "items": [
     {
+      "id": "aj03679",
+      "title": "Comment les gains de Trump en cryptomonnaies ont sapé la campagne du secteur pour une réglementation plus souple",
+      "summary": "L’ESSENTIEL Donald Trump a déclaré plus de 1,4 milliard de dollars (environ 1,3 milliard d’euros) de revenus en cryptomonnaies pour 2025. Les démocrates du Sénat ont retiré leur soutien au projet de loi Clarity, de peur de passer pour ceux qui veulent enrichir le président. Le secteur mise désormais sur la réglementati",
+      "link": "https://theconversation.com/comment-les-gains-de-trump-en-cryptomonnaies-ont-sape-la-campagne-du-secteur-pour-une-reglementation-plus-souple-298947",
+      "image": "https://counter.theconversation.com/content/298947/count.gif",
+      "publishedAt": "2026-12-20T07:34:39.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 85,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aqjsgyy",
+      "title": "Pourquoi les publicités de Noël générées par l’IA laissent généralement le public de marbre",
+      "summary": "En gommant ou en déformant certains détails, l’IA risque d’appauvrir le plaisir esthétique que nous procurent les publicités qu’elle génère. Alliance Images/Shutterstock L’ESSENTIEL Aux Pays-Bas, McDonald’s a retiré sa publicité de Noël générée par l’IA après trois jours, face au tollé des spectateurs. Quand on apprend",
+      "link": "https://theconversation.com/pourquoi-les-publicites-de-noel-generees-par-lia-laissent-generalement-le-public-de-marbre-299021",
+      "image": "https://images.theconversation.com/files/777988/original/file-20261112-64-ipqg6c.jpg?ixlib=rb-4.1.1&amp;rect=0%2C487%2C6632%2C4421&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-20T07:35:45.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "image"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 75,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "alirfy7",
       "title": "Actualité de l’éducation du 14 au 18 décembre 2026 : Une École sous pression à l’aube de 2027",
       "summary": "À la veille des vacances, l’École reste sous tension. Après neuf semaines de mobilisation, les lycéens témoignent entre engagement, fatigue et désillusion. Le sociologue Sébastian Roché alerte d’ailleurs sur l’ampleur L’article Actualité de l’éducation du 14 au 18 décembre 2026 : Une École sous pression à l’aube de 202",
@@ -133,39 +167,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 71,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "av3c3ru",
-      "title": "Au XVIIᵉ siècle, les puritains ont supprimé Noël en Angleterre pendant treize ans",
-      "summary": "*La Fête du roi de la fève*, Jacob Jordaens (vers 1645). En Angleterre, Noël a été interdit pendant treize ans. Jacob Jordaens/Museum of Fine Arts, Vienne, domaine public L’ESSENTIEL Noël a été supprimé en Écosse en 1640, puis aboli en Angleterre par le Parlement en juin 1647. Les puritains jugeaient ces festins sans f",
-      "link": "https://theconversation.com/au-xvii-siecle-les-puritains-ont-supprime-noel-en-angleterre-pendant-treize-ans-299405",
-      "image": "https://images.theconversation.com/files/779417/original/file-20261130-62-2lnq2x.jpg?ixlib=rb-4.1.1&amp;rect=0%2C217%2C1920%2C1280&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-19T10:28:21.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 63,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "axs6son",
-      "title": "Pourquoi Noël est-il célébré le 25 décembre ?",
-      "summary": "L’ESSENTIEL Aucun Évangile ne date la naissance de Jésus. La fête du 25 décembre n’apparaît qu’au IVᵉ siècle, à Rome. Deux explications s’affrontent : remplacer les Saturnales et la fête du Soleil invaincu ou calculer neuf mois après une conception le 25 mars. L’origine reste débattue, mais la date s’est imposée presqu",
-      "link": "https://theconversation.com/pourquoi-noel-est-il-celebre-le-25-decembre-299408",
-      "image": "https://images.theconversation.com/files/776795/original/file-20261207-62-ba50go.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
-      "publishedAt": "2026-12-19T10:27:53.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 63,
+      "urgency": 64,
       "urgencyLevel": "moyenne"
     },
     {
@@ -183,7 +185,39 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 56,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "av3c3ru",
+      "title": "Au XVIIᵉ siècle, les puritains ont supprimé Noël en Angleterre pendant treize ans",
+      "summary": "*La Fête du roi de la fève*, Jacob Jordaens (vers 1645). En Angleterre, Noël a été interdit pendant treize ans. Jacob Jordaens/Museum of Fine Arts, Vienne, domaine public L’ESSENTIEL Noël a été supprimé en Écosse en 1640, puis aboli en Angleterre par le Parlement en juin 1647. Les puritains jugeaient ces festins sans f",
+      "link": "https://theconversation.com/au-xvii-siecle-les-puritains-ont-supprime-noel-en-angleterre-pendant-treize-ans-299405",
+      "image": "https://images.theconversation.com/files/779417/original/file-20261130-62-2lnq2x.jpg?ixlib=rb-4.1.1&amp;rect=0%2C217%2C1920%2C1280&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-19T10:28:21.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 56,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "axs6son",
+      "title": "Pourquoi Noël est-il célébré le 25 décembre ?",
+      "summary": "L’ESSENTIEL Aucun Évangile ne date la naissance de Jésus. La fête du 25 décembre n’apparaît qu’au IVᵉ siècle, à Rome. Deux explications s’affrontent : remplacer les Saturnales et la fête du Soleil invaincu ou calculer neuf mois après une conception le 25 mars. L’origine reste débattue, mais la date s’est imposée presqu",
+      "link": "https://theconversation.com/pourquoi-noel-est-il-celebre-le-25-decembre-299408",
+      "image": "https://images.theconversation.com/files/776795/original/file-20261207-62-ba50go.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
+      "publishedAt": "2026-12-19T10:27:53.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -199,7 +233,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -215,7 +249,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -234,7 +268,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 60,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -252,12 +286,12 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 56,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
       "id": "arve1uw",
-      "title": "Les jeunes plébiscitent LFI : clash familial en vue ?",
+      "title": "Les jeunes plébiscitent LFI : clash familial en vue ?",
       "summary": "À quelques mois de la présidentielle de 2027, plus de 40 % des 18-24 ans comptent voter pour Jean-Luc Mélenchon. La France insoumise mise sur la jeunesse pour convaincre parents et grands-parents pendant les fêtes. Un conflit de générations – on pense à Mai 68 – aura-t-il lieu ? Entretien avec la politiste Anne Muxel. ",
       "link": "https://theconversation.com/les-jeunes-plebiscitent-lfi-clash-familial-en-vue-299212",
       "image": "https://images.theconversation.com/files/779452/original/file-20261217-62-s29v7e.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
@@ -268,7 +302,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -286,7 +320,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 51,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -304,7 +338,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -322,7 +356,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -340,7 +374,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -356,7 +390,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -372,7 +406,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -388,7 +422,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -404,7 +438,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -420,7 +454,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -436,7 +470,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -452,7 +486,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -470,7 +504,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 44,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -490,44 +524,8 @@
       ],
       "relevance": 93,
       "relevanceLevel": "haute",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aq4kfjq",
-      "title": "Philosopher au musée pour briser les inégalités culturelles par Prunelle Angenard",
-      "summary": "Et si une journée au musée changeait le rapport des élèves à la philosophie ? Depuis six ans, Prunelle Angenard, enseignante de philosophie emmène ses classes de terminale au musée L’article Philosopher au musée pour briser les inégalités culturelles par Prunelle Angenard est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/18/philosopher-au-musee-pour-briser-les-inegalites-culturelles-par-prunelle-angenard/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Prunelle-Angenard-e1797527510477-293x300.jpg",
-      "publishedAt": "2026-12-18T04:30:24.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "inclusion",
-      "keywords": [
-        "égalité"
-      ],
-      "relevance": 77,
-      "relevanceLevel": "haute",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a4t3rm",
-      "title": "« APRES BAC » : le guide de l’Onisep pour préparer son orientation dans l’enseignement supérieur",
-      "summary": "À l’occasion du Salon de l’éducation à Paris, l’Onisep a publié la nouvelle édition de son guide « Après bac ». Un outil complet et pratique pour aider les lycéens à construire leur L’article « APRES BAC » : le guide de l’Onisep pour préparer son orientation dans l’enseignement supérieur est apparu en premier sur Le Ca",
-      "link": "https://www.cafepedagogique.net/2026/12/18/apres-bac-le-guide-de-lonisep-pour-preparer-son-orientation-dans-lenseignement-superieur/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Image_Apres-bac-208x300.png",
-      "publishedAt": "2026-12-18T04:29:46.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "enseignement"
-      ],
-      "relevance": 77,
-      "relevanceLevel": "haute",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "aqcgrm2",
@@ -544,8 +542,76 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "al0u7ee",
+      "title": "Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État »",
+      "summary": "Neuf semaines de mobilisation, que disent les jeunes ? Le Café pédagogique leur donne la parole à la veille des vacances. « Il y a toujours des personnes qui ont besoin L’article Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État » est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/18/mobilisation-lyceenne-parole-de-lyceen-en-terminale-on-paie-notre-affront-a-letat/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/Manifestation-Marseille-10-novembre-2026-Cafe-pedagogique-225x300.jpg",
+      "publishedAt": "2026-12-18T05:05:51.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 37,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "ajcd68h",
+      "title": "Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protestations »",
+      "summary": "Presque 8 000 interpellations entre le 25 septembre et le 8 octobre, une vingtaine d’amputations et d’éborgnements, des grenades explosives et des LBD toujours en service : pour le politologue L’article Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protes",
+      "link": "https://www.cafepedagogique.net/2026/12/18/entretien-avec-sebastian-roche-ce-nest-plus-du-maintien-de-lordre-cest-une-tentative-detouffement-des-protestations/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/sebastian-roche-270x300.jpeg",
+      "publishedAt": "2026-12-18T05:00:12.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 37,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "aq4kfjq",
+      "title": "Philosopher au musée pour briser les inégalités culturelles par Prunelle Angenard",
+      "summary": "Et si une journée au musée changeait le rapport des élèves à la philosophie ? Depuis six ans, Prunelle Angenard, enseignante de philosophie emmène ses classes de terminale au musée L’article Philosopher au musée pour briser les inégalités culturelles par Prunelle Angenard est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/18/philosopher-au-musee-pour-briser-les-inegalites-culturelles-par-prunelle-angenard/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Prunelle-Angenard-e1797527510477-293x300.jpg",
+      "publishedAt": "2026-12-18T04:30:24.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "inclusion",
+      "keywords": [
+        "égalité"
+      ],
+      "relevance": 77,
+      "relevanceLevel": "haute",
+      "urgency": 36,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "a4t3rm",
+      "title": "« APRES BAC » : le guide de l’Onisep pour préparer son orientation dans l’enseignement supérieur",
+      "summary": "À l’occasion du Salon de l’éducation à Paris, l’Onisep a publié la nouvelle édition de son guide « Après bac ». Un outil complet et pratique pour aider les lycéens à construire leur L’article « APRES BAC » : le guide de l’Onisep pour préparer son orientation dans l’enseignement supérieur est apparu en premier sur Le Ca",
+      "link": "https://www.cafepedagogique.net/2026/12/18/apres-bac-le-guide-de-lonisep-pour-preparer-son-orientation-dans-lenseignement-superieur/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/Image_Apres-bac-208x300.png",
+      "publishedAt": "2026-12-18T04:29:46.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "enseignement"
+      ],
+      "relevance": 77,
+      "relevanceLevel": "haute",
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "am1xdzv",
@@ -562,40 +628,8 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "al0u7ee",
-      "title": "Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État »",
-      "summary": "Neuf semaines de mobilisation, que disent les jeunes ? Le Café pédagogique leur donne la parole à la veille des vacances. « Il y a toujours des personnes qui ont besoin L’article Mobilisation lycéenne : Parole de lycéen en Terminale : « on paie notre affront à l’État » est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/18/mobilisation-lyceenne-parole-de-lyceen-en-terminale-on-paie-notre-affront-a-letat/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/11/Manifestation-Marseille-10-novembre-2026-Cafe-pedagogique-225x300.jpg",
-      "publishedAt": "2026-12-18T05:05:51.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ajcd68h",
-      "title": "Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protestations »",
-      "summary": "Presque 8 000 interpellations entre le 25 septembre et le 8 octobre, une vingtaine d’amputations et d’éborgnements, des grenades explosives et des LBD toujours en service : pour le politologue L’article Entretien avec Sébastian Roché : « Ce n’est plus du maintien de l’ordre, c’est une tentative d’étouffement des protes",
-      "link": "https://www.cafepedagogique.net/2026/12/18/entretien-avec-sebastian-roche-ce-nest-plus-du-maintien-de-lordre-cest-une-tentative-detouffement-des-protestations/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/sebastian-roche-270x300.jpeg",
-      "publishedAt": "2026-12-18T05:00:12.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "axpsn7k",
@@ -612,25 +646,7 @@
       ],
       "relevance": 83,
       "relevanceLevel": "haute",
-      "urgency": 34,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "atz8o7n",
-      "title": "De déchet toxique à ressource nouvelle : comment TchaoMegot réinvente le business model circulaire",
-      "summary": "L’ESSENTIEL Que faire des mégots qui envahissent les trottoirs ? Une fois la collecte terminée, la tentation peut être grande de les brûler. Une autre solution est de les recycler, notamment pour faire du rembourrage, par exemple, pour les doudounes. Mais c’est alors un casse-tête économique : la matière issue du recyc",
-      "link": "https://theconversation.com/de-dechet-toxique-a-ressource-nouvelle-comment-tchaomegot-reinvente-le-business-model-circulaire-294190",
-      "image": "https://counter.theconversation.com/content/294190/count.gif",
-      "publishedAt": "2026-12-17T15:41:20.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "source"
-      ],
-      "relevance": 73,
-      "relevanceLevel": "haute",
-      "urgency": 34,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -648,7 +664,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 34,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -664,7 +680,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 34,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -680,7 +696,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 34,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -696,23 +712,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 34,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "ab2nnde",
-      "title": "« Emily in Paris », la série qui nous fait voir le monde comme une pub",
-      "summary": "Dans *Emily in Paris*, tout semble pouvoir se vendre. Netflix L’ESSENTIEL Le 24 décembre 2026, Emily in Paris fera ses adieux aux spectateurs avec une sixième et dernière saison. Produit par Darren Star, l’univers imaginé dans cette série Netflix, dont l’héroïne travaille dans la publicité, mêle le charme des destinati",
-      "link": "https://theconversation.com/emily-in-paris-la-serie-qui-nous-fait-voir-le-monde-comme-une-pub-295679",
-      "image": "https://images.theconversation.com/files/777697/original/file-20261210-76-xhp398.jpg?ixlib=rb-4.1.1&amp;rect=312%2C0%2C959%2C639&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-17T15:40:27.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 34,
+      "urgency": 30,
       "urgencyLevel": "basse"
     }
   ]
