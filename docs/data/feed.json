@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:04:07.631Z",
+  "generatedAt": "2026-12-22T13:30:39.348Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,24 @@
   "count": 35,
   "items": [
     {
+      "id": "agia15c",
+      "title": "Quiz Santé – Jouez avec The Conversation pour vous informer sur le poivre et le piment, ces épices tendance",
+      "summary": "Expositions, concours télévisés, monographies… poivre et piment sont à la mode. Mais saviez-vous que leur popularité s’est en fait installée en Europe depuis des siècles ? On vous explique pourquoi l’humain apprécie tant ces épices dont la diversité se donne à voir tous azimuts. Nous vous proposons ce Quiz Santé The Co",
+      "link": "https://theconversation.com/quiz-sante-jouez-avec-the-conversation-pour-vous-informer-sur-le-poivre-et-le-piment-ces-epices-tendance-299526",
+      "image": "https://images.theconversation.com/files/641191/original/file-20250108-15-cmvupq.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
+      "publishedAt": "2026-12-22T11:02:23.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "inclusion",
+      "keywords": [
+        "diversité"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 77,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "a3rqia4",
       "title": "Stéréotype à caractère raciste en entreprise : ce que vingt ans de jurisprudence changent pour les employeurs",
       "summary": "L’ESSENTIEL Près de 88 % des victimes de racisme en entreprise ne font aucune démarche. Une étude des décisions de la chambre sociale de la Cour de cassation, menée entre 2004 et 2024, montre que les juges demandent de plus en plus à l’entreprise de prévenir la stigmatisation, au titre de son obligation de sécurité et ",
@@ -133,8 +151,8 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 80,
-      "urgencyLevel": "haute"
+      "urgency": 68,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aebqfbe",
@@ -149,8 +167,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 80,
-      "urgencyLevel": "haute"
+      "urgency": 68,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "anub1y4",
@@ -165,8 +183,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 80,
-      "urgencyLevel": "haute"
+      "urgency": 68,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "almuusb",
@@ -181,8 +199,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 80,
-      "urgencyLevel": "haute"
+      "urgency": 68,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "adl1nzw",
@@ -197,26 +215,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 76,
-      "urgencyLevel": "haute"
-    },
-    {
-      "id": "ac24ku3",
-      "title": "2026, une École à chaud – Relire la sélection d’articles du Café pédagogique",
-      "summary": "Nos expressos sont servis chauds pour suivre l’actualité au quotidien. Mais cette année encore, nous vous avons aussi proposé de la traiter à froid dans nos articles. Nous publions chaque L’article 2026, une École à chaud – Relire la sélection d’articles du Café pédagogique est apparu en premier sur Le Café pédagogique",
-      "link": "https://www.cafepedagogique.net/2026/12/21/2026-une-ecole-a-chaud-relire-la-selection-darticles-du-cafe-pedagogique/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/08/Djehanne-Gani-Cafe-pedagogique-225x300.jpeg",
-      "publishedAt": "2026-12-21T14:18:59.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [
-        "école"
-      ],
-      "relevance": 77,
-      "relevanceLevel": "haute",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a2ttttk",
@@ -233,8 +233,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 58,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a2jt3pp",
@@ -249,8 +249,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 58,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "acsztqf",
@@ -265,8 +265,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 58,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "acxc61r",
@@ -281,8 +281,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 58,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a6mb2io",
@@ -297,8 +297,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 58,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ann4k0u",
@@ -313,8 +313,26 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 70,
-      "urgencyLevel": "haute"
+      "urgency": 58,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ac24ku3",
+      "title": "2026, une École à chaud – Relire la sélection d’articles du Café pédagogique",
+      "summary": "Nos expressos sont servis chauds pour suivre l’actualité au quotidien. Mais cette année encore, nous vous avons aussi proposé de la traiter à froid dans nos articles. Nous publions chaque L’article 2026, une École à chaud – Relire la sélection d’articles du Café pédagogique est apparu en premier sur Le Café pédagogique",
+      "link": "https://www.cafepedagogique.net/2026/12/21/2026-une-ecole-a-chaud-relire-la-selection-darticles-du-cafe-pedagogique/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/08/Djehanne-Gani-Cafe-pedagogique-225x300.jpeg",
+      "publishedAt": "2026-12-21T14:18:59.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "école"
+      ],
+      "relevance": 77,
+      "relevanceLevel": "haute",
+      "urgency": 57,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "as2w5o4",
@@ -329,7 +347,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -347,39 +365,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 63,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aahznsf",
-      "title": "Sélection de 5 films à voir durant ces vacances",
-      "summary": "Découvrez les conseils de Samra Bonvoisin, notre spécialiste cinéma, pour vos vacances de fin d’année. Si vous appréciez nos articles, vous pouvez nous aider à poursuivre l’aventure du Café pédagogique. L’article Sélection de 5 films à voir durant ces vacances est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/21/selection-de-5-films-a-voir-durant-ces-vacances/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/affiche-carmen-220x300.jpeg",
-      "publishedAt": "2026-12-21T05:00:13.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 61,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aetzko5",
-      "title": "5 expos à voir pendant ces vacances de Noël",
-      "summary": "Découvrez les conseils de Béatrice Flammang, notre spécialiste culture pour ces vacances de fin d’année Quatre siècles d’histoire et de gastronomie à Chambord, jusqu’au 24 janvier 2027 Le château L’article 5 expos à voir pendant ces vacances de Noël est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/21/5-expos-a-voir-pendant-ces-vacances-de-noel/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/09/Les-festins-de-Chambord-300x169.png.webp",
-      "publishedAt": "2026-12-21T04:35:49.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 52,
       "urgencyLevel": "moyenne"
     },
     {
@@ -395,7 +381,39 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 52,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aahznsf",
+      "title": "Sélection de 5 films à voir durant ces vacances",
+      "summary": "Découvrez les conseils de Samra Bonvoisin, notre spécialiste cinéma, pour vos vacances de fin d’année. Si vous appréciez nos articles, vous pouvez nous aider à poursuivre l’aventure du Café pédagogique. L’article Sélection de 5 films à voir durant ces vacances est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/21/selection-de-5-films-a-voir-durant-ces-vacances/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/affiche-carmen-220x300.jpeg",
+      "publishedAt": "2026-12-21T05:00:13.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 50,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aetzko5",
+      "title": "5 expos à voir pendant ces vacances de Noël",
+      "summary": "Découvrez les conseils de Béatrice Flammang, notre spécialiste culture pour ces vacances de fin d’année Quatre siècles d’histoire et de gastronomie à Chambord, jusqu’au 24 janvier 2027 Le château L’article 5 expos à voir pendant ces vacances de Noël est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/21/5-expos-a-voir-pendant-ces-vacances-de-noel/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/09/Les-festins-de-Chambord-300x169.png.webp",
+      "publishedAt": "2026-12-21T04:35:49.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -411,7 +429,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 60,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -427,7 +445,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 60,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -443,26 +461,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 55,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aqjsgyy",
-      "title": "Pourquoi les publicités de Noël générées par l’IA laissent généralement le public de marbre",
-      "summary": "En gommant ou en déformant certains détails, l’IA risque d’appauvrir le plaisir esthétique que nous procurent les publicités qu’elle génère. Alliance Images/Shutterstock L’ESSENTIEL Aux Pays-Bas, McDonald’s a retiré sa publicité de Noël générée par l’intelligence artificielle au bout de trois jours, face au tollé des s",
-      "link": "https://theconversation.com/pourquoi-les-publicites-de-noel-generees-par-lia-laissent-generalement-le-public-de-marbre-299021",
-      "image": "https://images.theconversation.com/files/777988/original/file-20261112-64-ipqg6c.jpg?ixlib=rb-4.1.1&amp;rect=0%2C487%2C6632%2C4421&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-20T07:35:45.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "intelligence artificielle",
-        "image"
-      ],
-      "relevance": 66,
-      "relevanceLevel": "moyenne",
-      "urgency": 45,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -480,23 +479,26 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
-      "id": "arve1uw",
-      "title": "Les jeunes plébiscitent LFI : clash familial en vue ?",
-      "summary": "À quelques mois de la présidentielle de 2027, plus de 40 % des 18-24 ans comptent voter pour Jean-Luc Mélenchon. La France insoumise mise sur la jeunesse pour convaincre parents et grands-parents pendant les fêtes. Un conflit de générations – on pense à Mai 68 – aura-t-il lieu ? Entretien avec la politiste Anne Muxel. ",
-      "link": "https://theconversation.com/les-jeunes-plebiscitent-lfi-clash-familial-en-vue-299212",
-      "image": "https://images.theconversation.com/files/779452/original/file-20261217-62-s29v7e.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
-      "publishedAt": "2026-12-18T13:09:21.000Z",
+      "id": "aqjsgyy",
+      "title": "Pourquoi les publicités de Noël générées par l’IA laissent généralement le public de marbre",
+      "summary": "En gommant ou en déformant certains détails, l’IA risque d’appauvrir le plaisir esthétique que nous procurent les publicités qu’elle génère. Alliance Images/Shutterstock L’ESSENTIEL Aux Pays-Bas, McDonald’s a retiré sa publicité de Noël générée par l’intelligence artificielle au bout de trois jours, face au tollé des s",
+      "link": "https://theconversation.com/pourquoi-les-publicites-de-noel-generees-par-lia-laissent-generalement-le-public-de-marbre-299021",
+      "image": "https://images.theconversation.com/files/777988/original/file-20261112-64-ipqg6c.jpg?ixlib=rb-4.1.1&amp;rect=0%2C487%2C6632%2C4421&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-20T07:35:45.000Z",
       "source": "The Conversation (FR)",
       "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
+      "themeId": "education-medias",
+      "keywords": [
+        "intelligence artificielle",
+        "image"
+      ],
+      "relevance": 66,
       "relevanceLevel": "moyenne",
-      "urgency": 34,
+      "urgency": 37,
       "urgencyLevel": "basse"
     },
     {
@@ -514,7 +516,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 27,
       "urgencyLevel": "basse"
     },
     {
@@ -530,7 +532,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 27,
       "urgencyLevel": "basse"
     },
     {
@@ -546,7 +548,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 27,
       "urgencyLevel": "basse"
     },
     {
@@ -562,7 +564,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 27,
       "urgencyLevel": "basse"
     },
     {
@@ -578,7 +580,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 27,
       "urgencyLevel": "basse"
     },
     {
@@ -597,23 +599,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 32,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a7zg1g",
-      "title": "Invités, bruit, routines bousculées : pourquoi Noël stresse les chiens",
-      "summary": "Faites très attention au chocolat, qui traîne partout à Noël, particulièrement dangereux pour les chiens. Olga Ilina/Shutterstock L’ESSENTIEL Près de 50 % des chiens seraient sensibles au bruit, un trouble qui les rend aussi plus anxieux face aux foules. Les chiens ont des rythmes circadiens bien réglés : changer leurs",
-      "link": "https://theconversation.com/invites-bruit-routines-bousculees-pourquoi-noel-stresse-les-chiens-299406",
-      "image": "https://images.theconversation.com/files/779422/original/file-20261214-62-pnngvt.jpg?ixlib=rb-4.1.1&amp;rect=2121%2C1520%2C5250%2C3500&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-18T13:35:38.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 25,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -631,7 +617,23 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 24,
+      "urgency": 20,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "a7zg1g",
+      "title": "Invités, bruit, routines bousculées : pourquoi Noël stresse les chiens",
+      "summary": "Faites très attention au chocolat, qui traîne partout à Noël, particulièrement dangereux pour les chiens. Olga Ilina/Shutterstock L’ESSENTIEL Près de 50 % des chiens seraient sensibles au bruit, un trouble qui les rend aussi plus anxieux face aux foules. Les chiens ont des rythmes circadiens bien réglés : changer leurs",
+      "link": "https://theconversation.com/invites-bruit-routines-bousculees-pourquoi-noel-stresse-les-chiens-299406",
+      "image": "https://images.theconversation.com/files/779422/original/file-20261214-62-pnngvt.jpg?ixlib=rb-4.1.1&amp;rect=2121%2C1520%2C5250%2C3500&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-18T13:35:38.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 20,
       "urgencyLevel": "basse"
     },
     {
@@ -647,7 +649,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 24,
+      "urgency": 20,
       "urgencyLevel": "basse"
     },
     {
@@ -663,7 +665,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 24,
+      "urgency": 20,
       "urgencyLevel": "basse"
     },
     {
@@ -679,7 +681,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 24,
+      "urgency": 20,
       "urgencyLevel": "basse"
     },
     {
@@ -695,7 +697,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 22,
+      "urgency": 18,
       "urgencyLevel": "basse"
     }
   ]
