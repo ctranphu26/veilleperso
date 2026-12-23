@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:08:17.811Z",
+  "generatedAt": "2026-12-23T22:35:33.796Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,38 @@
   "count": 35,
   "items": [
     {
+      "id": "asj193h",
+      "title": "Des compagnies pétrolières aux marques de biscuits : comment les publicitaires investissent les livres pour enfants depuis un siècle",
+      "summary": "La porosité entre livres pour enfants et publicités pour les parents ne date pas d’hier. AbeBooks L’ESSENTIEL Jusque dans les années 1960, les annonceurs voyaient dans les livres pour enfants le moyen idéal d’implanter leurs produits dans les foyers. En 1919, à des fins promotionnelles, la société australienne de fruit",
+      "link": "https://theconversation.com/des-compagnies-petrolieres-aux-marques-de-biscuits-comment-les-publicitaires-investissent-les-livres-pour-enfants-depuis-un-siecle-298556",
+      "image": "https://images.theconversation.com/files/776705/original/file-20261125-62-nfbx2s.jpg?ixlib=rb-4.1.1&amp;rect=21%2C0%2C1337%2C891&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-23T13:49:04.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 81,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aevlhzz",
+      "title": "Comment la loi d’urgence agricole déstabilise la gouvernance participative de l’eau en France",
+      "summary": "L’ESSENTIEL Promulguée en août 2026, la loi d’urgence pour la protection et la souveraineté agricole (UPSA) facilite notamment les retenues d’eau pour l’irrigation agricole. Sur le plan de la gouvernance de l’eau, cette loi introduit des modifications notables. Celles-ci risquent de modifier en profondeur les rapports ",
+      "link": "https://theconversation.com/comment-la-loi-durgence-agricole-destabilise-la-gouvernance-participative-de-leau-en-france-297697",
+      "image": "https://counter.theconversation.com/content/297697/count.gif",
+      "publishedAt": "2026-12-23T13:47:56.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 81,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "ai4pnmz",
       "title": "Comment les mathématiciens vérifient-ils une preuve ? L’IA bouleverse un processus vieux de plusieurs siècles",
       "summary": "Le cas de Riemann diffère du processus habituel suivi par les mathématiciens quand ils pensent avoir une preuve. Affiné au fil des siècles, ce processus est intrinsèquement collaboratif. Vitaly Gariev/Pexels, CC BY L’ESSENTIEL Le 20 novembre 2026, le mathématicien Levent Alpöge a annoncé avoir prouvé une généralisation",
@@ -131,7 +163,105 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 87,
+      "urgency": 77,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "axa1ibz",
+      "title": "Immigration politics in Europe are entering a new era",
+      "summary": "KEY TAKEAWAYS European public opinion on immigration has not become significantly more hostile. Immigration is becoming a more prominent electoral issue for parties across Europe. Immigration remains a test for governance, but political debate is shifting from who can enter a country to who may remain, under what condi",
+      "link": "https://theconversation.com/immigration-politics-in-europe-are-entering-a-new-era-298902",
+      "image": "https://counter.theconversation.com/content/298902/count.gif",
+      "publishedAt": "2026-12-23T13:50:45.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "inclusion",
+      "keywords": [
+        "migration"
+      ],
+      "relevance": 87,
+      "relevanceLevel": "haute",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a8x7s2m",
+      "title": "La gastronomie chromatique : adopter la stratégie de l’« assiette arc-en-ciel » pour une alimentation saine tout en se régalant",
+      "summary": "Bien manger ne doit pas forcément être terne, ennuyeux ou compliqué : parfois, cela peut commencer par regarder son assiette et se demander quelle couleur manque. Master1305/Shutterstock L’ESSENTIEL La stratégie de l’« assiette arc-en-ciel » est une invitation à diversifier son alimentation de manière attrayante. Dans ",
+      "link": "https://theconversation.com/la-gastronomie-chromatique-adopter-la-strategie-de-l-assiette-arc-en-ciel-pour-une-alimentation-saine-tout-en-se-regalant-298390",
+      "image": "https://images.theconversation.com/files/776213/original/file-20261117-78-73nxdd.jpg?ixlib=rb-4.1.1&amp;rect=1745%2C0%2C6092%2C4061&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-23T13:50:13.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "awr3eu3",
+      "title": "L’hospitalité, une valeur à réaffirmer face aux « entrepreneurs de la peur »",
+      "summary": "Alors que les politiques migratoires sont au cœur de l’actualité et que montent les réactions de peur et de rejet, le philosophe Souleymane Bachir Diagne propose avec L’hospitalité – Affirmer l’humanité, publié en octobre 2026 aux éditions Autrement, de revenir sur l’une des notions les plus universelles. En croisant m",
+      "link": "https://theconversation.com/lhospitalite-une-valeur-a-reaffirmer-face-aux-entrepreneurs-de-la-peur-299478",
+      "image": "https://images.theconversation.com/files/780021/original/file-20261222-62-5l3gdt.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
+      "publishedAt": "2026-12-23T13:49:57.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a8ah8sk",
+      "title": "Catholicisme : ces métissages qui transforment l’Église de France",
+      "summary": "L’ESSENTIEL Moins de trois personnes sur dix se disent catholiques en France, mais la pratique se recompose plus qu’elle ne s’éteint. Prêtres africains, fidèles d’Outre-mer et emprunts aux évangéliques transforment les façons de croire et de pratiquer. Ces circulations brouillent les frontières entre confessions et red",
+      "link": "https://theconversation.com/catholicisme-ces-metissages-qui-transforment-leglise-de-france-297247",
+      "image": "https://counter.theconversation.com/content/297247/count.gif",
+      "publishedAt": "2026-12-23T13:49:38.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "az8yps3",
+      "title": "De Nigel Farage à David Lisnard, l’écologie au cœur des guerres culturelles",
+      "summary": "David Lisnard, pendant son discours de Lyon, quelques instants avant d’arracher le bouchon de sa bouteille d’eau pour signifier sa défiance à l’égard des règles environnementales édictées par l’Union européenne. Compte YouTube de David Lisnard L’ESSENTIEL En France, le discours de David Lisnard, maire de Cannes et cand",
+      "link": "https://theconversation.com/de-nigel-farage-a-david-lisnard-lecologie-au-coeur-des-guerres-culturelles-299495",
+      "image": "https://images.theconversation.com/files/780037/original/file-20261222-62-swwu7.png?ixlib=rb-4.1.1&amp;rect=66%2C0%2C3034%2C2022&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-23T13:49:19.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "am1ywli",
+      "title": "Que reste-t-il du paysage du « Lion », le roman de Joseph Kessel, au pied du Kilimandjaro ?",
+      "summary": "Lionne d’Amboseli, au matin, repue de sa chasse nocturne. Christopher Carcaillet, Fourni par l'auteur L’ESSENTIEL Depuis la parution en 1958 du Lion, de Joseph Kessel, le paysage d’Amboseli, au Kenya, a subi de profonds bouleversements. Le changement climatique et les sécheresses plus fréquentes affectent durablement l",
+      "link": "https://theconversation.com/que-reste-t-il-du-paysage-du-lion-le-roman-de-joseph-kessel-au-pied-du-kilimandjaro-299303",
+      "image": "https://images.theconversation.com/files/779013/original/file-20261216-62-fcdfbp.jpeg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C2428%2C1618&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-23T13:48:15.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 71,
       "urgencyLevel": "haute"
     },
     {
@@ -149,8 +279,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 76,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "audjp93",
@@ -165,8 +295,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 76,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "an41e34",
@@ -181,7 +311,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 68,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -197,7 +327,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 68,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -213,7 +343,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 68,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -229,7 +359,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -245,7 +375,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -261,7 +391,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -277,7 +407,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -293,7 +423,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -311,25 +441,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 55,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a3rqia4",
-      "title": "Stéréotype à caractère raciste en entreprise : ce que vingt ans de jurisprudence changent pour les employeurs",
-      "summary": "L’ESSENTIEL Près de 88 % des victimes de racisme en entreprise ne font aucune démarche. Une étude des décisions de la chambre sociale de la Cour de cassation, menée entre 2004 et 2024, montre que les juges demandent de plus en plus à l’entreprise de prévenir la stigmatisation, au titre de son obligation de sécurité et ",
-      "link": "https://theconversation.com/stereotype-a-caractere-raciste-en-entreprise-ce-que-vingt-ans-de-jurisprudence-changent-pour-les-employeurs-295672",
-      "image": "https://counter.theconversation.com/content/295672/count.gif",
-      "publishedAt": "2026-12-21T14:50:35.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "stéréotype"
-      ],
-      "relevance": 73,
-      "relevanceLevel": "haute",
-      "urgency": 51,
+      "urgency": 48,
       "urgencyLevel": "moyenne"
     },
     {
@@ -345,7 +457,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -361,39 +473,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "almuusb",
-      "title": "Le moteur solaire inventé à Bombay par William Adams, trop subversif pour l’Empire britannique",
-      "summary": "Le port de Bombay, en 1893, dans un guide de la compagnie P&O. Anonyme/Wikimedia Commons, domaine public (guide P&O, 1893), CC BY L’ESSENTIEL En 1876, à Bombay (aujourd’hui Mumbay), en Inde, le physicien William Grylls Adams fit fonctionner le premier moteur solaire britannique conçu pour l’industrie. Les autorités col",
-      "link": "https://theconversation.com/le-moteur-solaire-invente-a-bombay-par-william-adams-trop-subversif-pour-lempire-britannique-298027",
-      "image": "https://images.theconversation.com/files/775275/original/file-20261201-76-pdcd6j.jpg?ixlib=rb-4.1.1&amp;rect=39%2C90%2C1333%2C889&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-21T14:51:33.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "adl1nzw",
-      "title": "Génération Z au travail : les malentendus viennent des codes appris, pas des valeurs",
-      "summary": "Ce qui se joue entre générations au travail, c’est la façon dont différents groupes ont appris à communiquer dans des mondes fondamentalement différents. Sebastian Herrmann/Unsplash, CC BY L’ESSENTIEL Cinq générations se côtoient au travail, et les plus âgés de la génération Z approchent de la trentaine. Beaucoup de je",
-      "link": "https://theconversation.com/generation-z-au-travail-les-malentendus-viennent-des-codes-appris-pas-des-valeurs-298945",
-      "image": "https://images.theconversation.com/files/777774/original/file-20260924-72-xnnd8i.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C5184%2C3456&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-21T10:21:16.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 49,
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -411,26 +491,8 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a2ttttk",
-      "title": "La Lituanie, un carrefour stratégique sous tension",
-      "summary": "L’ESSENTIEL Malgré son image de pays enclavé, la Lituanie dispose d’un accès stratégique à la mer Baltique grâce au port de Klaipėda. Depuis l’invasion de l’Ukraine, en 2022, Vilnius réoriente ses échanges vers l’Ouest et le Nord, tout en réduisant sa dépendance énergétique à la Russie. Situé entre l‘enclave russe de K",
-      "link": "https://theconversation.com/la-lituanie-un-carrefour-strategique-sous-tension-298669",
-      "image": "https://counter.theconversation.com/content/298669/count.gif",
-      "publishedAt": "2026-12-21T14:51:52.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "image"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a2jt3pp",
@@ -445,8 +507,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "acsztqf",
@@ -461,8 +523,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "acxc61r",
@@ -477,40 +539,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a6mb2io",
-      "title": "Neige industrielle, neige de pollution, neige de culture… Quand les mots racontent un monde qui change",
-      "summary": "L’ESSENTIEL En hiver, la forte présence de particules fines dans l’air peut provoquer des chutes de neige, notamment aux abords de sites industriels ou d’axes routiers. Pour évoquer ce phénomène, on parle tantôt de « neige industrielle », de « neige urbaine » ou bien de « neige de pollution ». Dans les stations de ski,",
-      "link": "https://theconversation.com/neige-industrielle-neige-de-pollution-neige-de-culture-quand-les-mots-racontent-un-monde-qui-change-299204",
-      "image": "https://counter.theconversation.com/content/299204/count.gif",
-      "publishedAt": "2026-12-21T14:51:14.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ann4k0u",
-      "title": "Cinq détails qui font de l’« Orgueil et Préjugés » de Netflix une excellente adaptation",
-      "summary": "Emma Corrin dans le rôle de Lizzy Bennet. Netflix L’ESSENTIEL Cinq détails d’époque distinguent la nouvelle adaptation du roman de Jane Austen, Orgueil et Préjugés, par Dolly Alderton pour Netflix. L’histoire se glisse dans les objets du quotidien, comme la bague turquoise de Lydia ou l’éventail qui servait d’aide-mémo",
-      "link": "https://theconversation.com/cinq-details-qui-font-de-l-orgueil-et-prejuges-de-netflix-une-excellente-adaptation-298932",
-      "image": "https://images.theconversation.com/files/777729/original/file-20261202-62-3cjqq3.jpg?ixlib=rb-4.1.1&amp;rect=635%2C0%2C6867%2C4578&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-21T14:49:00.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "aq1kf5a",
@@ -525,23 +555,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "as2w5o4",
-      "title": "Crise du sens au travail : ce que les salariés défendent en désobéissant",
-      "summary": "L’ESSENTIEL S’appuyant sur 60 entretiens, une recherche met en lumière ce que certains salariés cherchent à préserver en désobéissant à une consigne. Certaines contestations au travail peuvent exprimer un attachement à la qualité de l’activité ou aux personnes. Cette même recherche révèle aussi les limites de ces compo",
-      "link": "https://theconversation.com/crise-du-sens-au-travail-ce-que-les-salaries-defendent-en-desobeissant-295889",
-      "image": "https://images.theconversation.com/files/769967/original/file-20261104-64-n93n16.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-21T10:21:04.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 39,
+      "urgency": 36,
       "urgencyLevel": "basse"
     },
     {
@@ -559,7 +573,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 32,
       "urgencyLevel": "basse"
     },
     {
@@ -575,7 +589,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 36,
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -591,7 +605,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 36,
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -607,7 +621,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 36,
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -623,7 +637,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 35,
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -641,26 +655,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 29,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "aqjsgyy",
-      "title": "Pourquoi les publicités de Noël générées par l’IA laissent généralement le public de marbre",
-      "summary": "En gommant ou en déformant certains détails, l’IA risque d’appauvrir le plaisir esthétique que nous procurent les publicités qu’elle génère. Alliance Images/Shutterstock L’ESSENTIEL Aux Pays-Bas, McDonald’s a retiré sa publicité de Noël générée par l’intelligence artificielle au bout de trois jours, face au tollé des s",
-      "link": "https://theconversation.com/pourquoi-les-publicites-de-noel-generees-par-lia-laissent-generalement-le-public-de-marbre-299021",
-      "image": "https://images.theconversation.com/files/777988/original/file-20261112-64-ipqg6c.jpg?ixlib=rb-4.1.1&amp;rect=0%2C487%2C6632%2C4421&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-20T07:35:45.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "intelligence artificielle",
-        "image"
-      ],
-      "relevance": 66,
-      "relevanceLevel": "moyenne",
-      "urgency": 26,
+      "urgency": 27,
       "urgencyLevel": "basse"
     },
     {
@@ -679,7 +674,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 19,
+      "urgency": 17,
       "urgencyLevel": "basse"
     },
     {
@@ -695,7 +690,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 13,
+      "urgency": 11,
       "urgencyLevel": "basse"
     }
   ]
