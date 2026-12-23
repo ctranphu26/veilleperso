@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:45:05.666Z",
+  "generatedAt": "2026-12-23T04:52:15.757Z",
   "themes": [
     {
       "id": "education-medias",
@@ -131,7 +131,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 81,
+      "urgency": 75,
       "urgencyLevel": "haute"
     },
     {
@@ -147,7 +147,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 81,
+      "urgency": 75,
       "urgencyLevel": "haute"
     },
     {
@@ -163,7 +163,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 81,
+      "urgency": 75,
       "urgencyLevel": "haute"
     },
     {
@@ -179,8 +179,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a1wp1s",
@@ -195,8 +195,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a5vxzo9",
@@ -211,8 +211,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "apfr8bf",
@@ -227,8 +227,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ada8ky6",
@@ -243,8 +243,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 65,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "agia15c",
@@ -261,7 +261,23 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 68,
+      "urgency": 62,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aebqfbe",
+      "title": "Des géologues découvrent les traces d’une ancienne chaîne de montagnes, plus imposante que tout ce qui existe aujourd’hui sur Terre",
+      "summary": "Vue du glacier du Khumbu, de l’Ama Dablam et d’autres sommets de la zone de l’Everest, au Népal, dans l’Himalaya. Vyacheslav Argenberg/Wikimedia Commons, CC BY, CC BY L’ESSENTIEL Il y a environ 600 millions d’années, l’orogène est-africain s’étendait sur plus de 6 000 kilomètres et culminait à sept ou huit kilomètres d",
+      "link": "https://theconversation.com/des-geologues-decouvrent-les-traces-dune-ancienne-chaine-de-montagnes-plus-imposante-que-tout-ce-qui-existe-aujourdhui-sur-terre-298818",
+      "image": "https://images.theconversation.com/files/777438/original/file-20261209-62-hw2jn4.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C4032%2C2688&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-21T14:53:49.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 57,
       "urgencyLevel": "moyenne"
     },
     {
@@ -279,23 +295,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 61,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aebqfbe",
-      "title": "Des géologues découvrent les traces d’une ancienne chaîne de montagnes, plus imposante que tout ce qui existe aujourd’hui sur Terre",
-      "summary": "Vue du glacier du Khumbu, de l’Ama Dablam et d’autres sommets de la zone de l’Everest, au Népal, dans l’Himalaya. Vyacheslav Argenberg/Wikimedia Commons, CC BY, CC BY L’ESSENTIEL Il y a environ 600 millions d’années, l’orogène est-africain s’étendait sur plus de 6 000 kilomètres et culminait à sept ou huit kilomètres d",
-      "link": "https://theconversation.com/des-geologues-decouvrent-les-traces-dune-ancienne-chaine-de-montagnes-plus-imposante-que-tout-ce-qui-existe-aujourdhui-sur-terre-298818",
-      "image": "https://images.theconversation.com/files/777438/original/file-20261209-62-hw2jn4.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C4032%2C2688&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-21T14:53:49.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -311,7 +311,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -327,7 +327,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -343,25 +343,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a2ttttk",
-      "title": "La Lituanie, un carrefour stratégique sous tension",
-      "summary": "L’ESSENTIEL Malgré son image de pays enclavé, la Lituanie dispose d’un accès stratégique à la mer Baltique grâce au port de Klaipėda. Depuis l’invasion de l’Ukraine, en 2022, Vilnius réoriente ses échanges vers l’Ouest et le Nord, tout en réduisant sa dépendance énergétique à la Russie. Situé entre l‘enclave russe de K",
-      "link": "https://theconversation.com/la-lituanie-un-carrefour-strategique-sous-tension-298669",
-      "image": "https://counter.theconversation.com/content/298669/count.gif",
-      "publishedAt": "2026-12-21T14:51:52.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "image"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -377,71 +359,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "acsztqf",
-      "title": "Le libéralisme économique et autoritaire, ciment des électorats de droite et du RN",
-      "summary": "L’ESSENTIEL À l’approche de la présidentielle de 2027, un enjeu fort pour les candidats du centre et de la droite consiste à se distinguer du Rassemblement national, dont le soutien a doublé chez les sympathisants Les Républicains depuis 2017. Les électeurs de droite et d’extrême droite, déjà réunis par la recherche d’",
-      "link": "https://theconversation.com/le-liberalisme-economique-et-autoritaire-ciment-des-electorats-de-droite-et-du-rn-298294",
-      "image": "https://images.theconversation.com/files/776293/original/file-20261204-76-qo85wn.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-21T14:52:30.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "acxc61r",
-      "title": "La route maritime du Nord dans la stratégie chinoise de diversification",
-      "summary": "L’ESSENTIEL La Chine développe le corridor arctique pour exporter ses produits plus aisément vers l’Europe et pour acheminer plus facilement le gaz naturel liquéfié qu’elle achète à la Russie. En l’espèce, Pékin et Moscou ont des intérêts convergents, mais des priorités stratégiques différentes. La route du Nord n’est ",
-      "link": "https://theconversation.com/la-route-maritime-du-nord-dans-la-strategie-chinoise-de-diversification-298014",
-      "image": "https://images.theconversation.com/files/778837/original/file-20261215-62-vdlmx1.jpeg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-21T14:52:09.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a6mb2io",
-      "title": "Neige industrielle, neige de pollution, neige de culture… Quand les mots racontent un monde qui change",
-      "summary": "L’ESSENTIEL En hiver, la forte présence de particules fines dans l’air peut provoquer des chutes de neige, notamment aux abords de sites industriels ou d’axes routiers. Pour évoquer ce phénomène, on parle tantôt de « neige industrielle », de « neige urbaine » ou bien de « neige de pollution ». Dans les stations de ski,",
-      "link": "https://theconversation.com/neige-industrielle-neige-de-pollution-neige-de-culture-quand-les-mots-racontent-un-monde-qui-change-299204",
-      "image": "https://counter.theconversation.com/content/299204/count.gif",
-      "publishedAt": "2026-12-21T14:51:14.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ann4k0u",
-      "title": "Cinq détails qui font de l’« Orgueil et Préjugés » de Netflix une excellente adaptation",
-      "summary": "Emma Corrin dans le rôle de Lizzy Bennet. Netflix L’ESSENTIEL Cinq détails d’époque distinguent la nouvelle adaptation du roman de Jane Austen, Orgueil et Préjugés, par Dolly Alderton pour Netflix. L’histoire se glisse dans les objets du quotidien, comme la bague turquoise de Lydia ou l’éventail qui servait d’aide-mémo",
-      "link": "https://theconversation.com/cinq-details-qui-font-de-l-orgueil-et-prejuges-de-netflix-une-excellente-adaptation-298932",
-      "image": "https://images.theconversation.com/files/777729/original/file-20261202-62-3cjqq3.jpg?ixlib=rb-4.1.1&amp;rect=635%2C0%2C6867%2C4578&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-21T14:49:00.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -459,7 +377,89 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 50,
+      "urgency": 46,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a2ttttk",
+      "title": "La Lituanie, un carrefour stratégique sous tension",
+      "summary": "L’ESSENTIEL Malgré son image de pays enclavé, la Lituanie dispose d’un accès stratégique à la mer Baltique grâce au port de Klaipėda. Depuis l’invasion de l’Ukraine, en 2022, Vilnius réoriente ses échanges vers l’Ouest et le Nord, tout en réduisant sa dépendance énergétique à la Russie. Situé entre l‘enclave russe de K",
+      "link": "https://theconversation.com/la-lituanie-un-carrefour-strategique-sous-tension-298669",
+      "image": "https://counter.theconversation.com/content/298669/count.gif",
+      "publishedAt": "2026-12-21T14:51:52.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "image"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 46,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "acsztqf",
+      "title": "Le libéralisme économique et autoritaire, ciment des électorats de droite et du RN",
+      "summary": "L’ESSENTIEL À l’approche de la présidentielle de 2027, un enjeu fort pour les candidats du centre et de la droite consiste à se distinguer du Rassemblement national, dont le soutien a doublé chez les sympathisants Les Républicains depuis 2017. Les électeurs de droite et d’extrême droite, déjà réunis par la recherche d’",
+      "link": "https://theconversation.com/le-liberalisme-economique-et-autoritaire-ciment-des-electorats-de-droite-et-du-rn-298294",
+      "image": "https://images.theconversation.com/files/776293/original/file-20261204-76-qo85wn.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-21T14:52:30.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 46,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "acxc61r",
+      "title": "La route maritime du Nord dans la stratégie chinoise de diversification",
+      "summary": "L’ESSENTIEL La Chine développe le corridor arctique pour exporter ses produits plus aisément vers l’Europe et pour acheminer plus facilement le gaz naturel liquéfié qu’elle achète à la Russie. En l’espèce, Pékin et Moscou ont des intérêts convergents, mais des priorités stratégiques différentes. La route du Nord n’est ",
+      "link": "https://theconversation.com/la-route-maritime-du-nord-dans-la-strategie-chinoise-de-diversification-298014",
+      "image": "https://images.theconversation.com/files/778837/original/file-20261215-62-vdlmx1.jpeg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-21T14:52:09.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 46,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a6mb2io",
+      "title": "Neige industrielle, neige de pollution, neige de culture… Quand les mots racontent un monde qui change",
+      "summary": "L’ESSENTIEL En hiver, la forte présence de particules fines dans l’air peut provoquer des chutes de neige, notamment aux abords de sites industriels ou d’axes routiers. Pour évoquer ce phénomène, on parle tantôt de « neige industrielle », de « neige urbaine » ou bien de « neige de pollution ». Dans les stations de ski,",
+      "link": "https://theconversation.com/neige-industrielle-neige-de-pollution-neige-de-culture-quand-les-mots-racontent-un-monde-qui-change-299204",
+      "image": "https://counter.theconversation.com/content/299204/count.gif",
+      "publishedAt": "2026-12-21T14:51:14.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 46,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "ann4k0u",
+      "title": "Cinq détails qui font de l’« Orgueil et Préjugés » de Netflix une excellente adaptation",
+      "summary": "Emma Corrin dans le rôle de Lizzy Bennet. Netflix L’ESSENTIEL Cinq détails d’époque distinguent la nouvelle adaptation du roman de Jane Austen, Orgueil et Préjugés, par Dolly Alderton pour Netflix. L’histoire se glisse dans les objets du quotidien, comme la bague turquoise de Lydia ou l’éventail qui servait d’aide-mémo",
+      "link": "https://theconversation.com/cinq-details-qui-font-de-l-orgueil-et-prejuges-de-netflix-une-excellente-adaptation-298932",
+      "image": "https://images.theconversation.com/files/777729/original/file-20261202-62-3cjqq3.jpg?ixlib=rb-4.1.1&amp;rect=635%2C0%2C6867%2C4578&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-21T14:49:00.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 46,
       "urgencyLevel": "moyenne"
     },
     {
@@ -475,7 +475,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 48,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -491,7 +491,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 44,
       "urgencyLevel": "moyenne"
     },
     {
@@ -509,71 +509,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aahznsf",
-      "title": "Sélection de 5 films à voir durant ces vacances",
-      "summary": "Découvrez les conseils de Samra Bonvoisin, notre spécialiste cinéma, pour vos vacances de fin d’année. Si vous appréciez nos articles, vous pouvez nous aider à poursuivre l’aventure du Café pédagogique. L’article Sélection de 5 films à voir durant ces vacances est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/21/selection-de-5-films-a-voir-durant-ces-vacances/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/affiche-carmen-220x300.jpeg",
-      "publishedAt": "2026-12-21T05:00:13.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 44,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aetzko5",
-      "title": "5 expos à voir pendant ces vacances de Noël",
-      "summary": "Découvrez les conseils de Béatrice Flammang, notre spécialiste culture pour ces vacances de fin d’année Quatre siècles d’histoire et de gastronomie à Chambord, jusqu’au 24 janvier 2027 Le château L’article 5 expos à voir pendant ces vacances de Noël est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/21/5-expos-a-voir-pendant-ces-vacances-de-noel/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/09/Les-festins-de-Chambord-300x169.png.webp",
-      "publishedAt": "2026-12-21T04:35:49.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 44,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "anmor61",
-      "title": "Thouraya Abdellatif : déléguée régionale académique à la jeunesse, à l’engagement et aux sports en Île-de-France",
-      "summary": "Les cabinets ministériels se videraient-ils avant 2027 ? Par un arrêté du 15 décembre 2026, publié au Journal officiel du 20 décembre, Thouraya Abdellatif est nommée déléguée régionale académique à L’article Thouraya Abdellatif : déléguée régionale académique à la jeunesse, à l’engagement et aux sports en Île-de-France",
-      "link": "https://www.cafepedagogique.net/2026/12/21/thouraya-abdellatif-deleguee-regionale-academique-a-la-jeunesse-a-lengagement-et-aux-sports-en-ile-de-france/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2024/10/Journal-Officiel-Cafe-pedagogique-4-300x122.gif",
-      "publishedAt": "2026-12-21T04:26:34.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 44,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "agzes1p",
-      "title": "Votre Expresso est en vacances",
-      "summary": "L’équipe du Café pédagogique prend des vacances et vous donne rendez-vous le 4 janvier 2027. Nous continuons néanmoins à suivre l’actualité et restons actifs quotidiennement sur notre fil Bluesky. Retrouvez-nous L’article Votre Expresso est en vacances est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/21/votre-expresso-est-en-vacances-4/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/10/joyeusesfetes-300x200.jpg",
-      "publishedAt": "2026-12-21T04:00:21.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 43,
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
@@ -589,7 +525,71 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
+      "urgency": 40,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aahznsf",
+      "title": "Sélection de 5 films à voir durant ces vacances",
+      "summary": "Découvrez les conseils de Samra Bonvoisin, notre spécialiste cinéma, pour vos vacances de fin d’année. Si vous appréciez nos articles, vous pouvez nous aider à poursuivre l’aventure du Café pédagogique. L’article Sélection de 5 films à voir durant ces vacances est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/21/selection-de-5-films-a-voir-durant-ces-vacances/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/affiche-carmen-220x300.jpeg",
+      "publishedAt": "2026-12-21T05:00:13.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 40,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aetzko5",
+      "title": "5 expos à voir pendant ces vacances de Noël",
+      "summary": "Découvrez les conseils de Béatrice Flammang, notre spécialiste culture pour ces vacances de fin d’année Quatre siècles d’histoire et de gastronomie à Chambord, jusqu’au 24 janvier 2027 Le château L’article 5 expos à voir pendant ces vacances de Noël est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/21/5-expos-a-voir-pendant-ces-vacances-de-noel/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/09/Les-festins-de-Chambord-300x169.png.webp",
+      "publishedAt": "2026-12-21T04:35:49.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 40,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "anmor61",
+      "title": "Thouraya Abdellatif : déléguée régionale académique à la jeunesse, à l’engagement et aux sports en Île-de-France",
+      "summary": "Les cabinets ministériels se videraient-ils avant 2027 ? Par un arrêté du 15 décembre 2026, publié au Journal officiel du 20 décembre, Thouraya Abdellatif est nommée déléguée régionale académique à L’article Thouraya Abdellatif : déléguée régionale académique à la jeunesse, à l’engagement et aux sports en Île-de-France",
+      "link": "https://www.cafepedagogique.net/2026/12/21/thouraya-abdellatif-deleguee-regionale-academique-a-la-jeunesse-a-lengagement-et-aux-sports-en-ile-de-france/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2024/10/Journal-Officiel-Cafe-pedagogique-4-300x122.gif",
+      "publishedAt": "2026-12-21T04:26:34.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 40,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "agzes1p",
+      "title": "Votre Expresso est en vacances",
+      "summary": "L’équipe du Café pédagogique prend des vacances et vous donne rendez-vous le 4 janvier 2027. Nous continuons néanmoins à suivre l’actualité et restons actifs quotidiennement sur notre fil Bluesky. Retrouvez-nous L’article Votre Expresso est en vacances est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/21/votre-expresso-est-en-vacances-4/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/10/joyeusesfetes-300x200.jpg",
+      "publishedAt": "2026-12-21T04:00:21.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -607,7 +607,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 33,
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -626,7 +626,7 @@
       ],
       "relevance": 66,
       "relevanceLevel": "moyenne",
-      "urgency": 32,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -642,7 +642,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 24,
+      "urgency": 22,
       "urgencyLevel": "basse"
     },
     {
@@ -658,7 +658,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 24,
+      "urgency": 22,
       "urgencyLevel": "basse"
     },
     {
@@ -677,7 +677,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 23,
+      "urgency": 21,
       "urgencyLevel": "basse"
     },
     {
@@ -693,7 +693,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 16,
+      "urgency": 14,
       "urgencyLevel": "basse"
     }
   ]
