@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:52:15.757Z",
+  "generatedAt": "2026-12-23T13:08:17.811Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,56 @@
   "count": 35,
   "items": [
     {
+      "id": "ai4pnmz",
+      "title": "Comment les mathématiciens vérifient-ils une preuve ? L’IA bouleverse un processus vieux de plusieurs siècles",
+      "summary": "Le cas de Riemann diffère du processus habituel suivi par les mathématiciens quand ils pensent avoir une preuve. Affiné au fil des siècles, ce processus est intrinsèquement collaboratif. Vitaly Gariev/Pexels, CC BY L’ESSENTIEL Le 20 novembre 2026, le mathématicien Levent Alpöge a annoncé avoir prouvé une généralisation",
+      "link": "https://theconversation.com/comment-les-mathematiciens-verifient-ils-une-preuve-lia-bouleverse-un-processus-vieux-de-plusieurs-siecles-299010",
+      "image": "https://images.theconversation.com/files/777960/original/file-20261211-62-9k101j.jpg?ixlib=rb-4.1.1&amp;rect=300%2C0%2C3240%2C2160&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-23T10:05:25.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 87,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a55lmrf",
+      "title": "« Dune » : le passé, le présent et le futur d’Arrakis selon la science",
+      "summary": "La planète Arrakis, dans *Dune*, est hostile mais habitable. AlloCiné L’ESSENTIEL Franck Herbert, auteur de Dune, a décrit très en détail la planète Arrakis où se situe l’action de son roman. Ces informations ont permis aux scientifiques de déterminer la cohérence entre la fiction et nos connaissances actuelles. Arraki",
+      "link": "https://theconversation.com/dune-le-passe-le-present-et-le-futur-darrakis-selon-la-science-299334",
+      "image": "https://images.theconversation.com/files/779103/original/file-20261216-62-pk8zva.png?ixlib=rb-4.1.1&amp;rect=0%2C5%2C2398%2C1598&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-23T10:00:10.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [
+        "formation"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 76,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "audjp93",
+      "title": "Comme les animaux, les plantes peuvent générer et propager des signaux électriques",
+      "summary": "Un courant électrique circule au moment précis où le piège de la dionée attrape-mouche se referme sur une proie. Andi Superkern/Unsplash, CC BY L’ESSENTIEL Les plantes peuvent capter des agressions de leur environnement et les faire circuler dans leur organisme grâce à des signaux électriques. Contrairement aux animaux",
+      "link": "https://theconversation.com/comme-les-animaux-les-plantes-peuvent-generer-et-propager-des-signaux-electriques-290887",
+      "image": "https://images.theconversation.com/files/777768/original/file-20261210-62-dx8pl7.jpg?ixlib=rb-4.1.1&amp;rect=708%2C0%2C5660%2C3773&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-23T10:00:01.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 76,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "an41e34",
       "title": "Les papes et le capitalisme : une critique plus ancienne qu’on ne le croit",
       "summary": "L’ESSENTIEL De Léon XIII (1870-1903) à Léon XIV aujourd’hui, les papes n’ont cessé de se méfier du capitalisme. Longtemps, cette condamnation est restée discrète : les papes évitaient d’employer le terme « capitalisme », probablement par crainte de faire le jeu du marxisme. Depuis, la position de l’Église s’est clarifi",
@@ -131,8 +181,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 68,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "awyixz1",
@@ -147,8 +197,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 68,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aifh18a",
@@ -163,8 +213,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 68,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a9gfar7",
@@ -179,7 +229,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 65,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -195,7 +245,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 65,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -211,7 +261,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 65,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -227,7 +277,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 65,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -243,7 +293,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 65,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -261,23 +311,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 62,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aebqfbe",
-      "title": "Des géologues découvrent les traces d’une ancienne chaîne de montagnes, plus imposante que tout ce qui existe aujourd’hui sur Terre",
-      "summary": "Vue du glacier du Khumbu, de l’Ama Dablam et d’autres sommets de la zone de l’Everest, au Népal, dans l’Himalaya. Vyacheslav Argenberg/Wikimedia Commons, CC BY, CC BY L’ESSENTIEL Il y a environ 600 millions d’années, l’orogène est-africain s’étendait sur plus de 6 000 kilomètres et culminait à sept ou huit kilomètres d",
-      "link": "https://theconversation.com/des-geologues-decouvrent-les-traces-dune-ancienne-chaine-de-montagnes-plus-imposante-que-tout-ce-qui-existe-aujourdhui-sur-terre-298818",
-      "image": "https://images.theconversation.com/files/777438/original/file-20261209-62-hw2jn4.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C4032%2C2688&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-21T14:53:49.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 57,
+      "urgency": 55,
       "urgencyLevel": "moyenne"
     },
     {
@@ -295,7 +329,23 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 56,
+      "urgency": 51,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aebqfbe",
+      "title": "Des géologues découvrent les traces d’une ancienne chaîne de montagnes, plus imposante que tout ce qui existe aujourd’hui sur Terre",
+      "summary": "Vue du glacier du Khumbu, de l’Ama Dablam et d’autres sommets de la zone de l’Everest, au Népal, dans l’Himalaya. Vyacheslav Argenberg/Wikimedia Commons, CC BY, CC BY L’ESSENTIEL Il y a environ 600 millions d’années, l’orogène est-africain s’étendait sur plus de 6 000 kilomètres et culminait à sept ou huit kilomètres d",
+      "link": "https://theconversation.com/des-geologues-decouvrent-les-traces-dune-ancienne-chaine-de-montagnes-plus-imposante-que-tout-ce-qui-existe-aujourdhui-sur-terre-298818",
+      "image": "https://images.theconversation.com/files/777438/original/file-20261209-62-hw2jn4.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C4032%2C2688&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-21T14:53:49.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -311,7 +361,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -327,7 +377,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -343,23 +393,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 54,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a2jt3pp",
-      "title": "Comment les robots peuvent nous aider à réapprendre les gestes du quotidien",
-      "summary": "Bras sur le robot, regard sur l’écran : le robot permet au participant d’apprendre un nouveau geste. Lola Charbonnier, Fourni par l'auteur Ouvrir une porte, boire, s’asseoir : ces gestes du quotidien peuvent devenir difficiles avec l’avancée en âge, d’autant plus si elle s’accompagne de pathologies. La rééducation motr",
-      "link": "https://theconversation.com/comment-les-robots-peuvent-nous-aider-a-reapprendre-les-gestes-du-quotidien-298779",
-      "image": "https://images.theconversation.com/files/778438/original/file-20261214-62-nzlxh5.png?ixlib=rb-4.1.1&amp;rect=51%2C0%2C1692%2C1128&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-21T14:53:29.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 49,
       "urgencyLevel": "moyenne"
     },
     {
@@ -377,7 +411,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -395,7 +429,23 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a2jt3pp",
+      "title": "Comment les robots peuvent nous aider à réapprendre les gestes du quotidien",
+      "summary": "Bras sur le robot, regard sur l’écran : le robot permet au participant d’apprendre un nouveau geste. Lola Charbonnier, Fourni par l'auteur Ouvrir une porte, boire, s’asseoir : ces gestes du quotidien peuvent devenir difficiles avec l’avancée en âge, d’autant plus si elle s’accompagne de pathologies. La rééducation motr",
+      "link": "https://theconversation.com/comment-les-robots-peuvent-nous-aider-a-reapprendre-les-gestes-du-quotidien-298779",
+      "image": "https://images.theconversation.com/files/778438/original/file-20261214-62-nzlxh5.png?ixlib=rb-4.1.1&amp;rect=51%2C0%2C1692%2C1128&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-21T14:53:29.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -411,7 +461,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -427,7 +477,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -443,7 +493,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -459,23 +509,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "as2w5o4",
-      "title": "Crise du sens au travail : ce que les salariés défendent en désobéissant",
-      "summary": "L’ESSENTIEL S’appuyant sur 60 entretiens, une recherche met en lumière ce que certains salariés cherchent à préserver en désobéissant à une consigne. Certaines contestations au travail peuvent exprimer un attachement à la qualité de l’activité ou aux personnes. Cette même recherche révèle aussi les limites de ces compo",
-      "link": "https://theconversation.com/crise-du-sens-au-travail-ce-que-les-salaries-defendent-en-desobeissant-295889",
-      "image": "https://images.theconversation.com/files/769967/original/file-20261104-64-n93n16.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-21T10:21:04.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 44,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -491,8 +525,24 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 44,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "as2w5o4",
+      "title": "Crise du sens au travail : ce que les salariés défendent en désobéissant",
+      "summary": "L’ESSENTIEL S’appuyant sur 60 entretiens, une recherche met en lumière ce que certains salariés cherchent à préserver en désobéissant à une consigne. Certaines contestations au travail peuvent exprimer un attachement à la qualité de l’activité ou aux personnes. Cette même recherche révèle aussi les limites de ces compo",
+      "link": "https://theconversation.com/crise-du-sens-au-travail-ce-que-les-salaries-defendent-en-desobeissant-295889",
+      "image": "https://images.theconversation.com/files/769967/original/file-20261104-64-n93n16.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-21T10:21:04.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 39,
+      "urgencyLevel": "basse"
     },
     {
       "id": "amd1b0i",
@@ -509,24 +559,8 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aj03679",
-      "title": "Comment les gains de Trump en cryptomonnaies ont sapé la campagne du secteur pour une réglementation plus souple",
-      "summary": "L’ESSENTIEL Donald Trump a déclaré plus de 1,4 milliard de dollars (environ 1,3 milliard d’euros) de revenus en cryptomonnaies pour 2025. Les démocrates du Sénat ont retiré leur soutien au projet de loi Clarity, de peur de passer pour ceux qui veulent enrichir le président. Le secteur mise désormais sur la réglementati",
-      "link": "https://theconversation.com/comment-les-gains-de-trump-en-cryptomonnaies-ont-sape-la-campagne-du-secteur-pour-une-reglementation-plus-souple-298947",
-      "image": "https://counter.theconversation.com/content/298947/count.gif",
-      "publishedAt": "2026-12-20T07:34:39.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "aahznsf",
@@ -541,8 +575,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "aetzko5",
@@ -557,8 +591,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "anmor61",
@@ -573,8 +607,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "agzes1p",
@@ -589,8 +623,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 35,
+      "urgencyLevel": "basse"
     },
     {
       "id": "alirfy7",
@@ -607,7 +641,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 31,
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -626,39 +660,7 @@
       ],
       "relevance": 66,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "av3c3ru",
-      "title": "Au XVIIᵉ siècle, les puritains ont supprimé Noël en Angleterre pendant treize ans",
-      "summary": "*La Fête du roi de la fève*, Jacob Jordaens (vers 1645). En Angleterre, Noël a été interdit pendant treize ans. Jacob Jordaens/Museum of Fine Arts, Vienne, domaine public L’ESSENTIEL Noël a été supprimé en Écosse en 1640, puis aboli en Angleterre par le Parlement en juin 1647. Les puritains jugeaient ces festins sans f",
-      "link": "https://theconversation.com/au-xvii-siecle-les-puritains-ont-supprime-noel-en-angleterre-pendant-treize-ans-299405",
-      "image": "https://images.theconversation.com/files/779417/original/file-20261130-62-2lnq2x.jpg?ixlib=rb-4.1.1&amp;rect=0%2C217%2C1920%2C1280&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-19T10:28:21.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 22,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "axs6son",
-      "title": "Pourquoi Noël est-il célébré le 25 décembre ?",
-      "summary": "L’ESSENTIEL Aucun Évangile ne date la naissance de Jésus. La fête du 25 décembre n’apparaît qu’au IVᵉ siècle, à Rome. Deux explications s’affrontent : remplacer les Saturnales et la fête du Soleil invaincu ou calculer neuf mois après une conception le 25 mars. L’origine reste débattue, mais la date s’est imposée presqu",
-      "link": "https://theconversation.com/pourquoi-noel-est-il-celebre-le-25-decembre-299408",
-      "image": "https://images.theconversation.com/files/776795/original/file-20261207-62-ba50go.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
-      "publishedAt": "2026-12-19T10:27:53.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 22,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -677,7 +679,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 21,
+      "urgency": 19,
       "urgencyLevel": "basse"
     },
     {
@@ -693,7 +695,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 14,
+      "urgency": 13,
       "urgencyLevel": "basse"
     }
   ]
