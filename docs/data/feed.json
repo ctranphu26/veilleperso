@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:16:37.712Z",
+  "generatedAt": "2026-12-24T22:29:57.740Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,189 @@
   "count": 35,
   "items": [
     {
+      "id": "ao69ypr",
+      "title": "Femmes d’Iran : l’inégalité dans la vie… et devant la peine de mort",
+      "summary": "Marzieh Nayeri a été pendue le 8 août 2026 à la prison centrale de Qazvin en Iran, à l’âge de 24 ans, pour le meurtre de son mari, à qui elle avait été mariée de force à 17 ans. Elle affirmait avoir agi en état de légitime défense. Des dizaines de femmes sont exécutées chaque année en Iran pour des crimes de droit comm",
+      "link": "https://theconversation.com/femmes-diran-linegalite-dans-la-vie-et-devant-la-peine-de-mort-299202",
+      "image": "https://images.theconversation.com/files/780125/original/file-20261222-62-8yagpw.png?ixlib=rb-4.1.1&amp;rect=0%2C0%2C1441%2C960&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-24T15:04:29.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "inclusion",
+      "keywords": [
+        "égalité"
+      ],
+      "relevance": 73,
+      "relevanceLevel": "haute",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "ax0oiu7",
+      "title": "Former le patient partenaire et professionnaliser son rôle pour établir des ponts entre soignés et soignants",
+      "summary": "L’ESSENTIEL Le « patient partenaire » est une des formes de représentation des usagers et des patients, qui coexistent dans le système de santé en France. Des formations participent à asseoir ses compétences aux côtés des professionnels de santé. Mais il lui manque un statut clair pour légitimer sa place en tant qu’act",
+      "link": "https://theconversation.com/former-le-patient-partenaire-et-professionnaliser-son-role-pour-etablir-des-ponts-entre-soignes-et-soignants-298174",
+      "image": "https://counter.theconversation.com/content/298174/count.gif",
+      "publishedAt": "2026-12-24T15:03:53.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [
+        "formation",
+        "compétence"
+      ],
+      "relevance": 66,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "asbt16d",
+      "title": "GTA VI et l’influence croissante du marketing de la malbouffe dans le jeu vidéo",
+      "summary": "Les promotions de restauration rapide liées aux grandes sorties de jeux vidéo renforcent l’association entre le jeu et l’alimentation. Dragon Images/Shutterstock L’ESSENTIEL Le jeu vidéo Grand Theft Auto VI s’est vendu à plus de 52 millions d’exemplaires en 24 heures, dès sa sortie, le 19 novembre. Les marques de resta",
+      "link": "https://theconversation.com/gta-vi-et-linfluence-croissante-du-marketing-de-la-malbouffe-dans-le-jeu-video-298937",
+      "image": "https://images.theconversation.com/files/777736/original/file-20261125-62-txgkxz.jpg?ixlib=rb-4.1.1&amp;rect=0%2C1%2C6720%2C4480&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-24T15:02:34.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "image"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aq5frw0",
+      "title": "Des matériaux plus légers, mais des émissions de CO₂ qui augmentent : le paradoxe au cœur du transport routier et aérien",
+      "summary": "L’ESSENTIEL Dans les industries automobile comme aéronautique, les matériaux de fabrication s’allègent, alors que les émissions de ces secteurs explosent. Derrière ce paradoxe apparent, on retrouve des explications différentes. Pour le secteur automobile, les progrès ont été grignotés par l’augmentation du poids des vo",
+      "link": "https://theconversation.com/des-materiaux-plus-legers-mais-des-emissions-de-co-qui-augmentent-le-paradoxe-au-coeur-du-transport-routier-et-aerien-295094",
+      "image": "https://images.theconversation.com/files/768547/original/file-20261027-63-5b7su8.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-24T15:05:31.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "atvrpv4",
+      "title": "Petites erreurs, grandes excuses : présenter ses excuses peut-il être une stratégie marketing efficace ?",
+      "summary": "L’ESSENTIEL « Faute avouée, à demi pardonnée », dit-on. Est-ce pour cela que de plus en plus de marques présentent leurs excuses, y compris pour des motifs parfois mineurs ? La pratique de l’excuse comme outil marketing, en les assortissant par exemple d’une remise, est un outil à double tranchant. La multiplication de",
+      "link": "https://theconversation.com/petites-erreurs-grandes-excuses-presenter-ses-excuses-peut-il-etre-une-strategie-marketing-efficace-290367",
+      "image": "https://counter.theconversation.com/content/290367/count.gif",
+      "publishedAt": "2026-12-24T15:02:08.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "an88ui6",
+      "title": "Pourquoi les consommateurs états-uniens continuent de dépenser et de faire tourner l’économie",
+      "summary": "La longue file d’attente aux caisses d’un Costco, une enseigne américaine. Kurt Kaiser, CC0, via Wikimedia Commons, CC BY L’ESSENTIEL Un travailleur sur trois, aux États-Unis, a eu un petit boulot d’appoint en 2026 afin de compenser la baisse de son pouvoir d’achat. Face à la hausse des prix, les Américains multiplient",
+      "link": "https://theconversation.com/pourquoi-les-consommateurs-etats-uniens-continuent-de-depenser-et-de-faire-tourner-leconomie-299017",
+      "image": "https://images.theconversation.com/files/777985/original/file-20261211-62-rx5ykx.jpg?ixlib=rb-4.1.1&amp;rect=0%2C192%2C4608%2C3072&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-24T15:01:43.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aybtb0c",
+      "title": "Développement de l’enfant : le temps passé avec la mère, le père ou les deux parents ensemble a-t-il le même effet ?",
+      "summary": "Pour le développement cognitif et socio-émotionnel de l’enfant, le temps passé avec ses deux parents est-il parfois plus bénéfique que celui passé avec un seul d’entre eux ? Brooke Balentine/Unsplash, CC BY L’ESSENTIEL Le temps passé avec les parents joue sur le développement de l’enfant, mais on ne sait pas si celui p",
+      "link": "https://theconversation.com/developpement-de-lenfant-le-temps-passe-avec-la-mere-le-pere-ou-les-deux-parents-ensemble-a-t-il-le-meme-effet-297863",
+      "image": "https://images.theconversation.com/files/778662/original/file-20261215-62-8pvj44.jpg?ixlib=rb-4.1.1&amp;rect=0%2C1%2C8192%2C5461&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-24T15:01:01.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "am5hld8",
+      "title": "Wallabies en Indonésie : pourquoi des humains les ont-ils transportés par mer il y a 42 000 ans ?",
+      "summary": "Wallabies agiles (*Notamacropus agilis*), l’une des deux espèces identifiées à Elivavan. Charles J. Sharp/Wikimedia Commons, CC BY-SA, CC BY L’ESSENTIEL Il y a environ 42 000 ans, des humains ont transporté par mer des wallabies, vivants, jusqu’aux îles Tanimbar, dans l’est de l’Indonésie. Les populations naturelles le",
+      "link": "https://theconversation.com/wallabies-en-indonesie-pourquoi-des-humains-les-ont-ils-transportes-par-mer-il-y-a-42-000-ans-298758",
+      "image": "https://images.theconversation.com/files/777263/original/file-20261209-62-xm32qv.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C3154%2C2102&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-24T14:41:09.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "ar9d24i",
+      "title": "Avoir des amis et se connaître soi-même : les clés d’une vie épanouie selon la philosophie d’Aristote",
+      "summary": "L’ESSENTIEL Il existe un lien très fort entre l’amitié et la connaissance de soi. Il y a deux mille ans, le philosophe grec Aristote soulignait déjà que la connaissance de soi n’était pas une quête solitaire. Les vrais amis nous aident à prendre du recul sur nos objectifs et enrichissent notre regard sur la vie. Les am",
+      "link": "https://theconversation.com/avoir-des-amis-et-se-connaitre-soi-meme-les-cles-dune-vie-epanouie-selon-la-philosophie-daristote-298021",
+      "image": "https://counter.theconversation.com/content/298021/count.gif",
+      "publishedAt": "2026-12-24T14:40:39.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a9vrhfy",
+      "title": "Pourquoi un même parfum sent-il différemment d’une personne à l’autre ?",
+      "summary": "Flacons de parfum exposés dans une boutique d’Hyderabad, capitale du Telangana, en Inde. Dev Jadiya/Wikimedia Commons, CC BY-SA, CC BY L’ESSENTIEL La peau humaine est légèrement acide, et chacun d’entre nous a un microbiote et une hydratation différents, ce qui peut modifier l’odeur d’un parfum. Une peau sèche absorbe ",
+      "link": "https://theconversation.com/pourquoi-un-meme-parfum-sent-il-differemment-dune-personne-a-lautre-298798",
+      "image": "https://images.theconversation.com/files/777405/original/file-20261209-76-5r8ocq.jpg?ixlib=rb-4.1.1&amp;rect=0%2C2718%2C8160%2C5440&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-24T14:26:28.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 71,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "axx53f6",
+      "title": "Des contaminants ont été retrouvés dans du gin, du rhum et d’autres spiritueux : faut-il s’en inquiéter ?",
+      "summary": "L’ESSENTIEL Des pesticides dans du rhum vieilli, un PFAS dans du gin… des traces de contaminants ont été retrouvés dans des spiritueux, à la suite d’analyses menées par l’Agence nationale de sécurité sanitaire (Anses). Pour les contaminants qui peuvent être évalués, comme les pesticides, l’exposition estimée restait la",
+      "link": "https://theconversation.com/des-contaminants-ont-ete-retrouves-dans-du-gin-du-rhum-et-dautres-spiritueux-faut-il-sen-inquieter-299214",
+      "image": "https://images.theconversation.com/files/778731/original/file-20261215-62-tyl5x1.png",
+      "publishedAt": "2026-12-24T13:25:04.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 70,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "asj193h",
       "title": "Des compagnies pétrolières aux marques de biscuits : comment les publicitaires investissent les livres pour enfants depuis un siècle",
       "summary": "La porosité entre livres pour enfants et publicités pour les parents ne date pas d’hier. AbeBooks L’ESSENTIEL Jusque dans les années 1960, les annonceurs voyaient dans les livres pour enfants le moyen idéal d’implanter leurs produits dans les foyers. En 1919, à des fins promotionnelles, la société australienne de fruit",
@@ -131,7 +314,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 67,
+      "urgency": 60,
       "urgencyLevel": "moyenne"
     },
     {
@@ -147,7 +330,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 67,
+      "urgency": 60,
       "urgencyLevel": "moyenne"
     },
     {
@@ -163,7 +346,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 64,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -181,7 +364,7 @@
       ],
       "relevance": 87,
       "relevanceLevel": "haute",
-      "urgency": 57,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -197,7 +380,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 57,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -213,7 +396,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 57,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -229,7 +412,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 57,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -245,7 +428,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 57,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -261,7 +444,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 57,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -279,7 +462,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 54,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -295,55 +478,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 54,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "an41e34",
-      "title": "Les papes et le capitalisme : une critique plus ancienne qu’on ne le croit",
-      "summary": "L’ESSENTIEL De Léon XIII (1870-1903) à Léon XIV aujourd’hui, les papes n’ont cessé de se méfier du capitalisme. Longtemps, cette condamnation est restée discrète : les papes évitaient d’employer le terme « capitalisme », probablement par crainte de faire le jeu du marxisme. Depuis, la position de l’Église s’est clarifi",
-      "link": "https://theconversation.com/les-papes-et-le-capitalisme-une-critique-plus-ancienne-quon-ne-le-croit-299039",
-      "image": "https://counter.theconversation.com/content/299039/count.gif",
-      "publishedAt": "2026-12-22T14:42:43.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "awyixz1",
-      "title": "Armes dans l’espace : le tabou est-il en train de tomber ?",
-      "summary": "L’ESSENTIEL L’arsenalisation de l’espace semble franchir un nouveau cap avec les récentes révélations concernant les États-Unis, la Russie et la Chine. Le droit spatial interdit le placement d’armes nucléaires en orbite, mais demeure lacunaire concernant les autres systèmes d’armes. Le déploiement d’armes spatiales pou",
-      "link": "https://theconversation.com/armes-dans-lespace-le-tabou-est-il-en-train-de-tomber-299116",
-      "image": "https://counter.theconversation.com/content/299116/count.gif",
-      "publishedAt": "2026-12-22T14:42:29.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aifh18a",
-      "title": "La série controversée de Netflix, « The Body », mêle nostalgie des années 2000, satire du catholicisme et désir queer",
-      "summary": "Sara Boustany incarne Elise, et Kristina Bogic Anya dans la série *The Body*, créée par Quinn Shephard, diffusée depuis novembre 2026. Netflix L’ESSENTIEL Plus de 200 000 personnes ont signé une pétition réclamant l’annulation de la série The Body, accusée de blasphème. La série, diffusée sur Netflix, met en scène l’am",
-      "link": "https://theconversation.com/la-serie-controversee-de-netflix-the-body-mele-nostalgie-des-annees-2000-satire-du-catholicisme-et-desir-queer-298935",
-      "image": "https://images.theconversation.com/files/777733/original/file-20261125-62-c49xg0.jpg?ixlib=rb-4.1.1&amp;rect=165%2C0%2C3269%2C2178&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-22T14:40:35.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -359,8 +494,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a1wp1s",
@@ -375,8 +510,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a5vxzo9",
@@ -391,89 +526,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "apfr8bf",
-      "title": "Le mystérieux meurtre à l’origine des premières enquêtes policières dans le Londres du début du XIXᵉ siècle",
-      "summary": "Un détail de la couverture de *Blood on the Thames*, de Thomas Morris, publié en novembre 2026. Harvill L’ESSENTIEL En 1805, à Londres, la culpabilité du seul auteur vraisemblable du meurtre d’Isaac Blight a été quasiment impossible à prouver. Après un procès d’une journée, Richard Patch fut exécuté sans preuve directe",
-      "link": "https://theconversation.com/le-mysterieux-meurtre-a-lorigine-des-premieres-enquetes-policieres-dans-le-londres-du-debut-du-xix-siecle-298555",
-      "image": "https://images.theconversation.com/files/776702/original/file-20261130-62-2x9gaf.png?ixlib=rb-4.1.1&amp;rect=100%2C0%2C1798%2C1199&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-22T14:42:14.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ada8ky6",
-      "title": "Le télétravail réduit les déplacements, mais n’améliore pas toujours la qualité de l’air",
-      "summary": "L’ESSENTIEL On imagine que la pratique du télétravail, qui a bondi depuis la pandémie de Covid-19, est bénéfique sur le plan environnemental parce qu’elle diminue le nombre de voitures sur la route. En réalité, ses effets sur les émissions de particules polluantes sont plus complexes. Certes, le télétravail atténue la ",
-      "link": "https://theconversation.com/le-teletravail-reduit-les-deplacements-mais-nameliore-pas-toujours-la-qualite-de-lair-296959",
-      "image": "https://counter.theconversation.com/content/296959/count.gif",
-      "publishedAt": "2026-12-22T14:41:54.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "agia15c",
-      "title": "Quiz Santé – Jouez avec The Conversation pour vous informer sur le poivre et le piment, ces épices tendance",
-      "summary": "Expositions, concours télévisés, monographies… poivre et piment sont à la mode. Mais saviez-vous que leur popularité s’est en fait installée en Europe depuis des siècles ? On vous explique pourquoi l’humain apprécie tant ces épices dont la diversité se donne à voir tous azimuts. Nous vous proposons ce Quiz Santé The Co",
-      "link": "https://theconversation.com/quiz-sante-jouez-avec-the-conversation-pour-vous-informer-sur-le-poivre-et-le-piment-ces-epices-tendance-299526",
-      "image": "https://images.theconversation.com/files/641191/original/file-20250108-15-cmvupq.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
-      "publishedAt": "2026-12-22T11:02:23.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "inclusion",
-      "keywords": [
-        "diversité"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 39,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "aebqfbe",
-      "title": "Des géologues découvrent les traces d’une ancienne chaîne de montagnes, plus imposante que tout ce qui existe aujourd’hui sur Terre",
-      "summary": "Vue du glacier du Khumbu, de l’Ama Dablam et d’autres sommets de la zone de l’Everest, au Népal, dans l’Himalaya. Vyacheslav Argenberg/Wikimedia Commons, CC BY, CC BY L’ESSENTIEL Il y a environ 600 millions d’années, l’orogène est-africain s’étendait sur plus de 6 000 kilomètres et culminait à sept ou huit kilomètres d",
-      "link": "https://theconversation.com/des-geologues-decouvrent-les-traces-dune-ancienne-chaine-de-montagnes-plus-imposante-que-tout-ce-qui-existe-aujourdhui-sur-terre-298818",
-      "image": "https://images.theconversation.com/files/777438/original/file-20261209-62-hw2jn4.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C4032%2C2688&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-21T14:53:49.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 39,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "anub1y4",
-      "title": "Moins d’administration, plus de marché : la réforme de l’État-providence selon David Lisnard",
-      "summary": "L’ESSENTIEL David Lisnard a précisé son projet anti-bureaucratique et normatif. Il s’agit d’une refonte lourde de l’État-providence hérité de l’histoire française. Pour celui qui revendique sa proximité avec l’Argentin Javier Milei, le RN de Marine Le Pen est « social-étatiste » et presque « de gauche ». Son programme ",
-      "link": "https://theconversation.com/moins-dadministration-plus-de-marche-la-reforme-de-letat-providence-selon-david-lisnard-299103",
-      "image": "https://counter.theconversation.com/content/299103/count.gif",
-      "publishedAt": "2026-12-21T14:52:54.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 39,
+      "urgency": 36,
       "urgencyLevel": "basse"
     },
     {
@@ -489,7 +542,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 31,
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -507,55 +560,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 29,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a2jt3pp",
-      "title": "Comment les robots peuvent nous aider à réapprendre les gestes du quotidien",
-      "summary": "Bras sur le robot, regard sur l’écran : le robot permet au participant d’apprendre un nouveau geste. Lola Charbonnier, Fourni par l'auteur Ouvrir une porte, boire, s’asseoir : ces gestes du quotidien peuvent devenir difficiles avec l’avancée en âge, d’autant plus si elle s’accompagne de pathologies. La rééducation motr",
-      "link": "https://theconversation.com/comment-les-robots-peuvent-nous-aider-a-reapprendre-les-gestes-du-quotidien-298779",
-      "image": "https://images.theconversation.com/files/778438/original/file-20261214-62-nzlxh5.png?ixlib=rb-4.1.1&amp;rect=51%2C0%2C1692%2C1128&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-21T14:53:29.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 29,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "acsztqf",
-      "title": "Le libéralisme économique et autoritaire, ciment des électorats de droite et du RN",
-      "summary": "L’ESSENTIEL À l’approche de la présidentielle de 2027, un enjeu fort pour les candidats du centre et de la droite consiste à se distinguer du Rassemblement national, dont le soutien a doublé chez les sympathisants Les Républicains depuis 2017. Les électeurs de droite et d’extrême droite, déjà réunis par la recherche d’",
-      "link": "https://theconversation.com/le-liberalisme-economique-et-autoritaire-ciment-des-electorats-de-droite-et-du-rn-298294",
-      "image": "https://images.theconversation.com/files/776293/original/file-20261204-76-qo85wn.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-21T14:52:30.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 29,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "acxc61r",
-      "title": "La route maritime du Nord dans la stratégie chinoise de diversification",
-      "summary": "L’ESSENTIEL La Chine développe le corridor arctique pour exporter ses produits plus aisément vers l’Europe et pour acheminer plus facilement le gaz naturel liquéfié qu’elle achète à la Russie. En l’espèce, Pékin et Moscou ont des intérêts convergents, mais des priorités stratégiques différentes. La route du Nord n’est ",
-      "link": "https://theconversation.com/la-route-maritime-du-nord-dans-la-strategie-chinoise-de-diversification-298014",
-      "image": "https://images.theconversation.com/files/778837/original/file-20261215-62-vdlmx1.jpeg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-21T14:52:09.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 25,
       "urgencyLevel": "basse"
     },
     {
@@ -573,71 +578,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 26,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "aahznsf",
-      "title": "Sélection de 5 films à voir durant ces vacances",
-      "summary": "Découvrez les conseils de Samra Bonvoisin, notre spécialiste cinéma, pour vos vacances de fin d’année. Si vous appréciez nos articles, vous pouvez nous aider à poursuivre l’aventure du Café pédagogique. L’article Sélection de 5 films à voir durant ces vacances est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/21/selection-de-5-films-a-voir-durant-ces-vacances/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/affiche-carmen-220x300.jpeg",
-      "publishedAt": "2026-12-21T05:00:13.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 25,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "aetzko5",
-      "title": "5 expos à voir pendant ces vacances de Noël",
-      "summary": "Découvrez les conseils de Béatrice Flammang, notre spécialiste culture pour ces vacances de fin d’année Quatre siècles d’histoire et de gastronomie à Chambord, jusqu’au 24 janvier 2027 Le château L’article 5 expos à voir pendant ces vacances de Noël est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/21/5-expos-a-voir-pendant-ces-vacances-de-noel/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/09/Les-festins-de-Chambord-300x169.png.webp",
-      "publishedAt": "2026-12-21T04:35:49.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 25,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "anmor61",
-      "title": "Thouraya Abdellatif : déléguée régionale académique à la jeunesse, à l’engagement et aux sports en Île-de-France",
-      "summary": "Les cabinets ministériels se videraient-ils avant 2027 ? Par un arrêté du 15 décembre 2026, publié au Journal officiel du 20 décembre, Thouraya Abdellatif est nommée déléguée régionale académique à L’article Thouraya Abdellatif : déléguée régionale académique à la jeunesse, à l’engagement et aux sports en Île-de-France",
-      "link": "https://www.cafepedagogique.net/2026/12/21/thouraya-abdellatif-deleguee-regionale-academique-a-la-jeunesse-a-lengagement-et-aux-sports-en-ile-de-france/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2024/10/Journal-Officiel-Cafe-pedagogique-4-300x122.gif",
-      "publishedAt": "2026-12-21T04:26:34.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 25,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "agzes1p",
-      "title": "Votre Expresso est en vacances",
-      "summary": "L’équipe du Café pédagogique prend des vacances et vous donne rendez-vous le 4 janvier 2027. Nous continuons néanmoins à suivre l’actualité et restons actifs quotidiennement sur notre fil Bluesky. Retrouvez-nous L’article Votre Expresso est en vacances est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/21/votre-expresso-est-en-vacances-4/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/10/joyeusesfetes-300x200.jpg",
-      "publishedAt": "2026-12-21T04:00:21.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 25,
+      "urgency": 23,
       "urgencyLevel": "basse"
     },
     {
@@ -655,7 +596,71 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 23,
+      "urgency": 22,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "aahznsf",
+      "title": "Sélection de 5 films à voir durant ces vacances",
+      "summary": "Découvrez les conseils de Samra Bonvoisin, notre spécialiste cinéma, pour vos vacances de fin d’année. Si vous appréciez nos articles, vous pouvez nous aider à poursuivre l’aventure du Café pédagogique. L’article Sélection de 5 films à voir durant ces vacances est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/21/selection-de-5-films-a-voir-durant-ces-vacances/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/affiche-carmen-220x300.jpeg",
+      "publishedAt": "2026-12-21T05:00:13.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 22,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "aetzko5",
+      "title": "5 expos à voir pendant ces vacances de Noël",
+      "summary": "Découvrez les conseils de Béatrice Flammang, notre spécialiste culture pour ces vacances de fin d’année Quatre siècles d’histoire et de gastronomie à Chambord, jusqu’au 24 janvier 2027 Le château L’article 5 expos à voir pendant ces vacances de Noël est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/21/5-expos-a-voir-pendant-ces-vacances-de-noel/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/09/Les-festins-de-Chambord-300x169.png.webp",
+      "publishedAt": "2026-12-21T04:35:49.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 22,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "anmor61",
+      "title": "Thouraya Abdellatif : déléguée régionale académique à la jeunesse, à l’engagement et aux sports en Île-de-France",
+      "summary": "Les cabinets ministériels se videraient-ils avant 2027 ? Par un arrêté du 15 décembre 2026, publié au Journal officiel du 20 décembre, Thouraya Abdellatif est nommée déléguée régionale académique à L’article Thouraya Abdellatif : déléguée régionale académique à la jeunesse, à l’engagement et aux sports en Île-de-France",
+      "link": "https://www.cafepedagogique.net/2026/12/21/thouraya-abdellatif-deleguee-regionale-academique-a-la-jeunesse-a-lengagement-et-aux-sports-en-ile-de-france/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2024/10/Journal-Officiel-Cafe-pedagogique-4-300x122.gif",
+      "publishedAt": "2026-12-21T04:26:34.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 22,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "agzes1p",
+      "title": "Votre Expresso est en vacances",
+      "summary": "L’équipe du Café pédagogique prend des vacances et vous donne rendez-vous le 4 janvier 2027. Nous continuons néanmoins à suivre l’actualité et restons actifs quotidiennement sur notre fil Bluesky. Retrouvez-nous L’article Votre Expresso est en vacances est apparu en premier sur Le Café pédagogique.",
+      "link": "https://www.cafepedagogique.net/2026/12/21/votre-expresso-est-en-vacances-4/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/10/joyeusesfetes-300x200.jpg",
+      "publishedAt": "2026-12-21T04:00:21.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 22,
       "urgencyLevel": "basse"
     },
     {
@@ -674,7 +679,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 13,
+      "urgency": 12,
       "urgencyLevel": "basse"
     },
     {
@@ -690,7 +695,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 9,
+      "urgency": 8,
       "urgencyLevel": "basse"
     }
   ]
