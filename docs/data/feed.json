@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:28:09.139Z",
+  "generatedAt": "2026-12-26T21:24:30.226Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,59 @@
   "count": 35,
   "items": [
     {
+      "id": "aqw03fp",
+      "title": "Journalisme et défiance : comment la presse locale peut regagner la confiance des communautés noires aux États-Unis",
+      "summary": "À Minneapolis, le 31 mai 2020, des habitants se recueillent au mémorial érigé après le meurtre de George Floyd. Lorie Shaull via Wikimedia Commons, CC BY L’ESSENTIEL Aux États-Unis, les communautés noires, dont les médias généralistes ont fréquemment donné une image déformée, manifestent une méfiance à l'endroit du jou",
+      "link": "https://theconversation.com/journalisme-et-defiance-comment-la-presse-locale-peut-regagner-la-confiance-des-communautes-noires-aux-etats-unis-297663",
+      "image": "https://images.theconversation.com/files/774501/original/file-20261126-62-g2p5d2.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C3554%2C2369&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-26T14:56:23.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "image",
+        "journalisme"
+      ],
+      "relevance": 79,
+      "relevanceLevel": "haute",
+      "urgency": 73,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "agu38e9",
+      "title": "Coraux : certaines espèces peuvent évoluer rapidement face au réchauffement de l’océan, mais pas toutes",
+      "summary": "L’ESSENTIEL Une étude apporte la preuve génétique que certaines espèces de coraux peuvent changer à l’échelle de temps qu’exige la crise climatique. L’étude de 905 échantillons prélevés en 16 ans montre des changements génétiques nets chez une espèce répandue, aucun chez une apparentée. Compter sur l’adaptation seule e",
+      "link": "https://theconversation.com/coraux-certaines-especes-peuvent-evoluer-rapidement-face-au-rechauffement-de-locean-mais-pas-toutes-298789",
+      "image": "https://counter.theconversation.com/content/298789/count.gif",
+      "publishedAt": "2026-12-26T14:57:21.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [
+        "élève"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 73,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aa2z37w",
+      "title": "Forêts du bassin du Congo : comment leur éviter le sort que les incendies ont réservé à l’Amazonie",
+      "summary": "L’ESSENTIEL En Afrique centrale, le bassin du Congo reste pour l’instant le puits de carbone tropical le plus important qui subsiste. La Cuvette centrale stocke environ 30 milliards de tonnes de carbone, l’équivalent de près de trois ans d’émissions humaines. L’Appel de Belém, en 2025, fixe l’objectif de mettre fin à l",
+      "link": "https://theconversation.com/forets-du-bassin-du-congo-comment-leur-eviter-le-sort-que-les-incendies-ont-reserve-a-lamazonie-298792",
+      "image": "https://images.theconversation.com/files/775130/original/file-20261130-62-rlm7jz.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-26T14:58:55.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 73,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "ao69ypr",
       "title": "Femmes d’Iran : l’inégalité dans la vie… et devant la peine de mort",
       "summary": "Marzieh Nayeri a été pendue le 8 août 2026 à la prison centrale de Qazvin en Iran, à l’âge de 24 ans, pour le meurtre de son mari, à qui elle avait été mariée de force à 17 ans. Elle affirmait avoir agi en état de légitime défense. Des dizaines de femmes sont exécutées chaque année en Iran pour des crimes de droit comm",
@@ -133,8 +186,8 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "ax0oiu7",
@@ -152,8 +205,8 @@
       ],
       "relevance": 66,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "asbt16d",
@@ -170,8 +223,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "aq5frw0",
@@ -186,8 +239,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "atvrpv4",
@@ -202,8 +255,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "an88ui6",
@@ -218,8 +271,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "aybtb0c",
@@ -234,8 +287,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "am5hld8",
@@ -250,8 +303,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "ar9d24i",
@@ -266,8 +319,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a9vrhfy",
@@ -282,8 +335,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "axx53f6",
@@ -298,8 +351,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "asj193h",
@@ -314,7 +367,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 39,
+      "urgency": 36,
       "urgencyLevel": "basse"
     },
     {
@@ -330,7 +383,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 39,
+      "urgency": 36,
       "urgencyLevel": "basse"
     },
     {
@@ -346,7 +399,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 34,
       "urgencyLevel": "basse"
     },
     {
@@ -364,7 +417,7 @@
       ],
       "relevance": 87,
       "relevanceLevel": "haute",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -380,7 +433,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -396,7 +449,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -412,7 +465,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -428,7 +481,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -444,7 +497,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -462,7 +515,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 28,
+      "urgency": 24,
       "urgencyLevel": "basse"
     },
     {
@@ -478,55 +531,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 28,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a9gfar7",
-      "title": "Europe’s love-hate relationship with foie gras and why it’s still on the Christmas menu",
-      "summary": "KEY TAKEAWAYS Despite its importance to French culinary heritage, force-feeding ducks and geese continues to raise ethical concerns. Transparency and quality labels are key to maintaining consumer confidence. Research indicates that shoppers respond most positively to quality labels and certifications, favouring produc",
-      "link": "https://theconversation.com/europes-love-hate-relationship-with-foie-gras-and-why-its-still-on-the-christmas-menu-298083",
-      "image": "https://counter.theconversation.com/content/298083/count.gif",
-      "publishedAt": "2026-12-22T14:44:19.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 21,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a1wp1s",
-      "title": "Selon que vous êtes de gauche ou de droite, vous n’avez pas (toujours) le même regard sur les sciences",
-      "summary": "Sociologie, économie, physique : ce que les Français jugent comme étant scientifique varie selon leur bord politique. Vitaly Gariev/Unsplash, CC BY L’ESSENTIEL En France, la confiance dans la science reste majoritaire, quelle que soit l’orientation politique. Les opinions politiques pèsent toutefois sur certains sujets",
-      "link": "https://theconversation.com/selon-que-vous-etes-de-gauche-ou-de-droite-vous-navez-pas-toujours-le-meme-regard-sur-les-sciences-298776",
-      "image": "https://images.theconversation.com/files/778338/original/file-20261214-62-19nvfd.jpg?ixlib=rb-4.1.1&amp;rect=300%2C0%2C3240%2C2160&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-22T14:44:03.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 21,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a5vxzo9",
-      "title": "Lunettes connectées : vers une judiciarisation du quotidien ?",
-      "summary": "L’ESSENTIEL Avec les lunettes connectées, chacun peut archiver le quotidien de son entourage ou de parfaits anonymes, souvent à leur insu. La discrétion de ces dispositifs alimente suspicions et tensions, notamment dans le monde professionnel. Leur acceptabilité sociale est de plus en plus contrastée à mesure que leurs",
-      "link": "https://theconversation.com/lunettes-connectees-vers-une-judiciarisation-du-quotidien-298648",
-      "image": "https://counter.theconversation.com/content/298648/count.gif",
-      "publishedAt": "2026-12-22T14:43:00.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 21,
+      "urgency": 24,
       "urgencyLevel": "basse"
     },
     {
@@ -542,7 +547,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 21,
+      "urgency": 20,
       "urgencyLevel": "basse"
     },
     {
@@ -560,7 +565,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 17,
+      "urgency": 16,
       "urgencyLevel": "basse"
     },
     {
@@ -578,7 +583,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 15,
+      "urgency": 13,
       "urgencyLevel": "basse"
     },
     {
@@ -596,7 +601,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 13,
+      "urgency": 12,
       "urgencyLevel": "basse"
     },
     {
@@ -612,7 +617,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 13,
+      "urgency": 11,
       "urgencyLevel": "basse"
     },
     {
@@ -628,7 +633,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 13,
+      "urgency": 11,
       "urgencyLevel": "basse"
     },
     {
@@ -644,7 +649,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 13,
+      "urgency": 11,
       "urgencyLevel": "basse"
     },
     {
@@ -660,7 +665,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 13,
+      "urgency": 11,
       "urgencyLevel": "basse"
     },
     {
@@ -679,7 +684,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 7,
+      "urgency": 6,
       "urgencyLevel": "basse"
     },
     {
@@ -695,7 +700,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 5,
+      "urgency": 4,
       "urgencyLevel": "basse"
     }
   ]
