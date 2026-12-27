@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:42:02.231Z",
+  "generatedAt": "2026-12-27T21:53:40.029Z",
   "themes": [
     {
       "id": "education-medias",
@@ -131,8 +131,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 77,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "amnm78a",
@@ -147,8 +147,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 76,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aqw03fp",
@@ -166,7 +166,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 59,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -184,7 +184,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 59,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -200,7 +200,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 59,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -216,7 +216,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 31,
+      "urgency": 28,
       "urgencyLevel": "basse"
     },
     {
@@ -232,7 +232,23 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 31,
+      "urgency": 28,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "ai4pnmz",
+      "title": "Comment les mathématiciens vérifient-ils une preuve ? L’IA bouleverse un processus vieux de plusieurs siècles",
+      "summary": "Le cas de Riemann diffère du processus habituel suivi par les mathématiciens quand ils pensent avoir une preuve. Affiné au fil des siècles, ce processus est intrinsèquement collaboratif. Vitaly Gariev/Pexels, CC BY L’ESSENTIEL Le 20 novembre 2026, le mathématicien Levent Alpöge a annoncé avoir prouvé une généralisation",
+      "link": "https://theconversation.com/comment-les-mathematiciens-verifient-ils-une-preuve-lia-bouleverse-un-processus-vieux-de-plusieurs-siecles-299010",
+      "image": "https://images.theconversation.com/files/777960/original/file-20261211-62-9k101j.jpg?ixlib=rb-4.1.1&amp;rect=300%2C0%2C3240%2C2160&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-23T10:05:25.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 27,
       "urgencyLevel": "basse"
     },
     {
@@ -250,7 +266,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 30,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -269,7 +285,7 @@
       ],
       "relevance": 66,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -287,7 +303,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -303,7 +319,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -319,7 +335,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -335,7 +351,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -351,23 +367,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "ai4pnmz",
-      "title": "Comment les mathématiciens vérifient-ils une preuve ? L’IA bouleverse un processus vieux de plusieurs siècles",
-      "summary": "Le cas de Riemann diffère du processus habituel suivi par les mathématiciens quand ils pensent avoir une preuve. Affiné au fil des siècles, ce processus est intrinsèquement collaboratif. Vitaly Gariev/Pexels, CC BY L’ESSENTIEL Le 20 novembre 2026, le mathématicien Levent Alpöge a annoncé avoir prouvé une généralisation",
-      "link": "https://theconversation.com/comment-les-mathematiciens-verifient-ils-une-preuve-lia-bouleverse-un-processus-vieux-de-plusieurs-siecles-299010",
-      "image": "https://images.theconversation.com/files/777960/original/file-20261211-62-9k101j.jpg?ixlib=rb-4.1.1&amp;rect=300%2C0%2C3240%2C2160&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-23T10:05:25.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -383,7 +383,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -399,7 +399,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -415,7 +415,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -431,7 +431,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 25,
       "urgencyLevel": "basse"
     },
     {
@@ -449,7 +449,7 @@
       ],
       "relevance": 87,
       "relevanceLevel": "haute",
-      "urgency": 21,
+      "urgency": 18,
       "urgencyLevel": "basse"
     },
     {
@@ -465,7 +465,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 21,
+      "urgency": 18,
       "urgencyLevel": "basse"
     },
     {
@@ -481,7 +481,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 21,
+      "urgency": 18,
       "urgencyLevel": "basse"
     },
     {
@@ -497,7 +497,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 21,
+      "urgency": 18,
       "urgencyLevel": "basse"
     },
     {
@@ -513,7 +513,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 21,
+      "urgency": 18,
       "urgencyLevel": "basse"
     },
     {
@@ -529,7 +529,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 21,
+      "urgency": 18,
       "urgencyLevel": "basse"
     },
     {
@@ -545,7 +545,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 18,
+      "urgency": 17,
       "urgencyLevel": "basse"
     },
     {
@@ -563,7 +563,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 15,
+      "urgency": 14,
       "urgencyLevel": "basse"
     },
     {
@@ -581,7 +581,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 10,
+      "urgency": 9,
       "urgencyLevel": "basse"
     },
     {
@@ -599,7 +599,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 9,
+      "urgency": 8,
       "urgencyLevel": "basse"
     },
     {
@@ -615,7 +615,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 9,
+      "urgency": 8,
       "urgencyLevel": "basse"
     },
     {
@@ -631,7 +631,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 9,
+      "urgency": 8,
       "urgencyLevel": "basse"
     },
     {
@@ -647,7 +647,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 9,
+      "urgency": 8,
       "urgencyLevel": "basse"
     },
     {
@@ -663,7 +663,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 9,
+      "urgency": 8,
       "urgencyLevel": "basse"
     },
     {
@@ -682,7 +682,7 @@
       ],
       "relevance": 81,
       "relevanceLevel": "haute",
-      "urgency": 5,
+      "urgency": 4,
       "urgencyLevel": "basse"
     },
     {
