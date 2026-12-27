@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T04:27:40.023Z",
+  "generatedAt": "2026-12-27T12:42:02.231Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,38 @@
   "count": 35,
   "items": [
     {
+      "id": "ap7cxkx",
+      "title": "Pendant que le monde regarde l’Ukraine et l’Iran, ces trois conflits frontaliers pourraient éclater en 2027",
+      "summary": "L’ESSENTIEL Le retour des guerres entre États rend les escarmouches frontalières plus dangereuses : trois zones peu médiatisées pourraient basculer en 2027. Thaïlande-Cambodge et Arménie-Azerbaïdjan restent bloqués sur des frontières héritées et des accords de paix fragiles. Au Sahel, l’expansion djihadiste au Burkina ",
+      "link": "https://theconversation.com/pendant-que-le-monde-regarde-lukraine-et-liran-ces-trois-conflits-frontaliers-pourraient-eclater-en-2027-299634",
+      "image": "https://counter.theconversation.com/content/299634/count.gif",
+      "publishedAt": "2026-12-27T09:35:33.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 77,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "amnm78a",
+      "title": "Une femme enterrée en France il y a 23 000 ans portait de l’ADN sibérien, signe de contacts à longue distance pendant la période glaciaire",
+      "summary": "Aurochs, chevaux et cerfs peints sur une paroi de la grotte de Lascaux, en Dordogne. EU/Wikimedia Commons, domaine public, CC BY L’ESSENTIEL L’ADN d’une femme morte il y a 23 000 ans dans le sud-ouest de la France révèle des origines en partie sibériennes, à 6 900 km de là. Au plus fort de la glaciation, les population",
+      "link": "https://theconversation.com/une-femme-enterree-en-france-il-y-a-23-000-ans-portait-de-ladn-siberien-signe-de-contacts-a-longue-distance-pendant-la-periode-glaciaire-299633",
+      "image": "https://images.theconversation.com/files/780246/original/file-20261227-62-ymaklk.jpg?ixlib=rb-4.1.1&amp;rect=6%2C0%2C707%2C471&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-27T09:25:22.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 76,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "aqw03fp",
       "title": "Journalisme et défiance : comment la presse locale peut regagner la confiance des communautés noires aux États-Unis",
       "summary": "À Minneapolis, le 31 mai 2020, des habitants se recueillent au mémorial érigé après le meurtre de George Floyd. Lorie Shaull via Wikimedia Commons, CC BY L’ESSENTIEL Aux États-Unis, les communautés noires, dont les médias généralistes ont fréquemment donné une image déformée, manifestent une méfiance à l'endroit du jou",
@@ -134,7 +166,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 66,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -152,7 +184,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -168,8 +200,40 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "asj193h",
+      "title": "Des compagnies pétrolières aux marques de biscuits : comment les publicitaires investissent les livres pour enfants depuis un siècle",
+      "summary": "La porosité entre livres pour enfants et publicités pour les parents ne date pas d’hier. AbeBooks L’ESSENTIEL Jusque dans les années 1960, les annonceurs voyaient dans les livres pour enfants le moyen idéal d’implanter leurs produits dans les foyers. En 1919, à des fins promotionnelles, la société australienne de fruit",
+      "link": "https://theconversation.com/des-compagnies-petrolieres-aux-marques-de-biscuits-comment-les-publicitaires-investissent-les-livres-pour-enfants-depuis-un-siecle-298556",
+      "image": "https://images.theconversation.com/files/776705/original/file-20261125-62-nfbx2s.jpg?ixlib=rb-4.1.1&amp;rect=21%2C0%2C1337%2C891&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-23T13:49:04.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 31,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "aevlhzz",
+      "title": "Comment la loi d’urgence agricole déstabilise la gouvernance participative de l’eau en France",
+      "summary": "L’ESSENTIEL Promulguée en août 2026, la loi d’urgence pour la protection et la souveraineté agricole (UPSA) facilite notamment les retenues d’eau pour l’irrigation agricole. Sur le plan de la gouvernance de l’eau, cette loi introduit des modifications notables. Celles-ci risquent de modifier en profondeur les rapports ",
+      "link": "https://theconversation.com/comment-la-loi-durgence-agricole-destabilise-la-gouvernance-participative-de-leau-en-france-297697",
+      "image": "https://counter.theconversation.com/content/297697/count.gif",
+      "publishedAt": "2026-12-23T13:47:56.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 31,
+      "urgencyLevel": "basse"
     },
     {
       "id": "ao69ypr",
@@ -186,7 +250,7 @@
       ],
       "relevance": 73,
       "relevanceLevel": "haute",
-      "urgency": 33,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -205,7 +269,7 @@
       ],
       "relevance": 66,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -223,7 +287,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -239,7 +303,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -255,7 +319,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -271,7 +335,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -287,103 +351,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "am5hld8",
-      "title": "Wallabies en Indonésie : pourquoi des humains les ont-ils transportés par mer il y a 42 000 ans ?",
-      "summary": "Wallabies agiles (*Notamacropus agilis*), l’une des deux espèces identifiées à Elivavan. Charles J. Sharp/Wikimedia Commons, CC BY-SA, CC BY L’ESSENTIEL Il y a environ 42 000 ans, des humains ont transporté par mer des wallabies, vivants, jusqu’aux îles Tanimbar, dans l’est de l’Indonésie. Les populations naturelles le",
-      "link": "https://theconversation.com/wallabies-en-indonesie-pourquoi-des-humains-les-ont-ils-transportes-par-mer-il-y-a-42-000-ans-298758",
-      "image": "https://images.theconversation.com/files/777263/original/file-20261209-62-xm32qv.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C3154%2C2102&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-24T14:41:09.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 33,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "ar9d24i",
-      "title": "Avoir des amis et se connaître soi-même : les clés d’une vie épanouie selon la philosophie d’Aristote",
-      "summary": "L’ESSENTIEL Il existe un lien très fort entre l’amitié et la connaissance de soi. Il y a deux mille ans, le philosophe grec Aristote soulignait déjà que la connaissance de soi n’était pas une quête solitaire. Les vrais amis nous aident à prendre du recul sur nos objectifs et enrichissent notre regard sur la vie. Les am",
-      "link": "https://theconversation.com/avoir-des-amis-et-se-connaitre-soi-meme-les-cles-dune-vie-epanouie-selon-la-philosophie-daristote-298021",
-      "image": "https://counter.theconversation.com/content/298021/count.gif",
-      "publishedAt": "2026-12-24T14:40:39.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 33,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a9vrhfy",
-      "title": "Pourquoi un même parfum sent-il différemment d’une personne à l’autre ?",
-      "summary": "Flacons de parfum exposés dans une boutique d’Hyderabad, capitale du Telangana, en Inde. Dev Jadiya/Wikimedia Commons, CC BY-SA, CC BY L’ESSENTIEL La peau humaine est légèrement acide, et chacun d’entre nous a un microbiote et une hydratation différents, ce qui peut modifier l’odeur d’un parfum. Une peau sèche absorbe ",
-      "link": "https://theconversation.com/pourquoi-un-meme-parfum-sent-il-differemment-dune-personne-a-lautre-298798",
-      "image": "https://images.theconversation.com/files/777405/original/file-20261209-76-5r8ocq.jpg?ixlib=rb-4.1.1&amp;rect=0%2C2718%2C8160%2C5440&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-24T14:26:28.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 33,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "axx53f6",
-      "title": "Des contaminants ont été retrouvés dans du gin, du rhum et d’autres spiritueux : faut-il s’en inquiéter ?",
-      "summary": "L’ESSENTIEL Des pesticides dans du rhum vieilli, un PFAS dans du gin… des traces de contaminants ont été retrouvés dans des spiritueux, à la suite d’analyses menées par l’Agence nationale de sécurité sanitaire (Anses). Pour les contaminants qui peuvent être évalués, comme les pesticides, l’exposition estimée restait la",
-      "link": "https://theconversation.com/des-contaminants-ont-ete-retrouves-dans-du-gin-du-rhum-et-dautres-spiritueux-faut-il-sen-inquieter-299214",
-      "image": "https://images.theconversation.com/files/778731/original/file-20261215-62-tyl5x1.png",
-      "publishedAt": "2026-12-24T13:25:04.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 33,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "asj193h",
-      "title": "Des compagnies pétrolières aux marques de biscuits : comment les publicitaires investissent les livres pour enfants depuis un siècle",
-      "summary": "La porosité entre livres pour enfants et publicités pour les parents ne date pas d’hier. AbeBooks L’ESSENTIEL Jusque dans les années 1960, les annonceurs voyaient dans les livres pour enfants le moyen idéal d’implanter leurs produits dans les foyers. En 1919, à des fins promotionnelles, la société australienne de fruit",
-      "link": "https://theconversation.com/des-compagnies-petrolieres-aux-marques-de-biscuits-comment-les-publicitaires-investissent-les-livres-pour-enfants-depuis-un-siecle-298556",
-      "image": "https://images.theconversation.com/files/776705/original/file-20261125-62-nfbx2s.jpg?ixlib=rb-4.1.1&amp;rect=21%2C0%2C1337%2C891&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-23T13:49:04.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 33,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "aevlhzz",
-      "title": "Comment la loi d’urgence agricole déstabilise la gouvernance participative de l’eau en France",
-      "summary": "L’ESSENTIEL Promulguée en août 2026, la loi d’urgence pour la protection et la souveraineté agricole (UPSA) facilite notamment les retenues d’eau pour l’irrigation agricole. Sur le plan de la gouvernance de l’eau, cette loi introduit des modifications notables. Celles-ci risquent de modifier en profondeur les rapports ",
-      "link": "https://theconversation.com/comment-la-loi-durgence-agricole-destabilise-la-gouvernance-participative-de-leau-en-france-297697",
-      "image": "https://counter.theconversation.com/content/297697/count.gif",
-      "publishedAt": "2026-12-23T13:47:56.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -399,7 +367,71 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 32,
+      "urgency": 30,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "am5hld8",
+      "title": "Wallabies en Indonésie : pourquoi des humains les ont-ils transportés par mer il y a 42 000 ans ?",
+      "summary": "Wallabies agiles (*Notamacropus agilis*), l’une des deux espèces identifiées à Elivavan. Charles J. Sharp/Wikimedia Commons, CC BY-SA, CC BY L’ESSENTIEL Il y a environ 42 000 ans, des humains ont transporté par mer des wallabies, vivants, jusqu’aux îles Tanimbar, dans l’est de l’Indonésie. Les populations naturelles le",
+      "link": "https://theconversation.com/wallabies-en-indonesie-pourquoi-des-humains-les-ont-ils-transportes-par-mer-il-y-a-42-000-ans-298758",
+      "image": "https://images.theconversation.com/files/777263/original/file-20261209-62-xm32qv.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C3154%2C2102&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-24T14:41:09.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 29,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "ar9d24i",
+      "title": "Avoir des amis et se connaître soi-même : les clés d’une vie épanouie selon la philosophie d’Aristote",
+      "summary": "L’ESSENTIEL Il existe un lien très fort entre l’amitié et la connaissance de soi. Il y a deux mille ans, le philosophe grec Aristote soulignait déjà que la connaissance de soi n’était pas une quête solitaire. Les vrais amis nous aident à prendre du recul sur nos objectifs et enrichissent notre regard sur la vie. Les am",
+      "link": "https://theconversation.com/avoir-des-amis-et-se-connaitre-soi-meme-les-cles-dune-vie-epanouie-selon-la-philosophie-daristote-298021",
+      "image": "https://counter.theconversation.com/content/298021/count.gif",
+      "publishedAt": "2026-12-24T14:40:39.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 29,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "a9vrhfy",
+      "title": "Pourquoi un même parfum sent-il différemment d’une personne à l’autre ?",
+      "summary": "Flacons de parfum exposés dans une boutique d’Hyderabad, capitale du Telangana, en Inde. Dev Jadiya/Wikimedia Commons, CC BY-SA, CC BY L’ESSENTIEL La peau humaine est légèrement acide, et chacun d’entre nous a un microbiote et une hydratation différents, ce qui peut modifier l’odeur d’un parfum. Une peau sèche absorbe ",
+      "link": "https://theconversation.com/pourquoi-un-meme-parfum-sent-il-differemment-dune-personne-a-lautre-298798",
+      "image": "https://images.theconversation.com/files/777405/original/file-20261209-76-5r8ocq.jpg?ixlib=rb-4.1.1&amp;rect=0%2C2718%2C8160%2C5440&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-24T14:26:28.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 29,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "axx53f6",
+      "title": "Des contaminants ont été retrouvés dans du gin, du rhum et d’autres spiritueux : faut-il s’en inquiéter ?",
+      "summary": "L’ESSENTIEL Des pesticides dans du rhum vieilli, un PFAS dans du gin… des traces de contaminants ont été retrouvés dans des spiritueux, à la suite d’analyses menées par l’Agence nationale de sécurité sanitaire (Anses). Pour les contaminants qui peuvent être évalués, comme les pesticides, l’exposition estimée restait la",
+      "link": "https://theconversation.com/des-contaminants-ont-ete-retrouves-dans-du-gin-du-rhum-et-dautres-spiritueux-faut-il-sen-inquieter-299214",
+      "image": "https://images.theconversation.com/files/778731/original/file-20261215-62-tyl5x1.png",
+      "publishedAt": "2026-12-24T13:25:04.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -417,7 +449,7 @@
       ],
       "relevance": 87,
       "relevanceLevel": "haute",
-      "urgency": 23,
+      "urgency": 21,
       "urgencyLevel": "basse"
     },
     {
@@ -433,7 +465,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 23,
+      "urgency": 21,
       "urgencyLevel": "basse"
     },
     {
@@ -449,7 +481,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 23,
+      "urgency": 21,
       "urgencyLevel": "basse"
     },
     {
@@ -465,7 +497,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 23,
+      "urgency": 21,
       "urgencyLevel": "basse"
     },
     {
@@ -481,7 +513,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 23,
+      "urgency": 21,
       "urgencyLevel": "basse"
     },
     {
@@ -497,41 +529,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 23,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a55lmrf",
-      "title": "« Dune » : le passé, le présent et le futur d’Arrakis selon la science",
-      "summary": "La planète Arrakis, dans *Dune*, est hostile mais habitable. AlloCiné L’ESSENTIEL Franck Herbert, auteur de Dune, a décrit très en détail la planète Arrakis où se situe l’action de son roman. Ces informations ont permis aux scientifiques de déterminer la cohérence entre la fiction et nos connaissances actuelles. Arraki",
-      "link": "https://theconversation.com/dune-le-passe-le-present-et-le-futur-darrakis-selon-la-science-299334",
-      "image": "https://images.theconversation.com/files/779103/original/file-20261216-62-pk8zva.png?ixlib=rb-4.1.1&amp;rect=0%2C5%2C2398%2C1598&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-23T10:00:10.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [
-        "formation"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 22,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "audjp93",
-      "title": "Comme les animaux, les plantes peuvent générer et propager des signaux électriques",
-      "summary": "Un courant électrique circule au moment précis où le piège de la dionée attrape-mouche se referme sur une proie. Andi Superkern/Unsplash, CC BY L’ESSENTIEL Les plantes peuvent capter des agressions de leur environnement et les faire circuler dans leur organisme grâce à des signaux électriques. Contrairement aux animaux",
-      "link": "https://theconversation.com/comme-les-animaux-les-plantes-peuvent-generer-et-propager-des-signaux-electriques-290887",
-      "image": "https://images.theconversation.com/files/777768/original/file-20261210-62-dx8pl7.jpg?ixlib=rb-4.1.1&amp;rect=708%2C0%2C5660%2C3773&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-23T10:00:01.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 22,
+      "urgency": 21,
       "urgencyLevel": "basse"
     },
     {
@@ -547,7 +545,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 19,
+      "urgency": 18,
       "urgencyLevel": "basse"
     },
     {
@@ -583,7 +581,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 12,
+      "urgency": 10,
       "urgencyLevel": "basse"
     },
     {
@@ -601,7 +599,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 11,
+      "urgency": 9,
       "urgencyLevel": "basse"
     },
     {
@@ -617,7 +615,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 10,
+      "urgency": 9,
       "urgencyLevel": "basse"
     },
     {
@@ -633,7 +631,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 10,
+      "urgency": 9,
       "urgencyLevel": "basse"
     },
     {
@@ -649,7 +647,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 10,
+      "urgency": 9,
       "urgencyLevel": "basse"
     },
     {
@@ -665,7 +663,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 10,
+      "urgency": 9,
       "urgencyLevel": "basse"
     },
     {
@@ -700,7 +698,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 4,
+      "urgency": 3,
       "urgencyLevel": "basse"
     }
   ]
