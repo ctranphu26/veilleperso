@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:35:26.695Z",
+  "generatedAt": "2026-12-29T23:06:44.200Z",
   "themes": [
     {
       "id": "education-medias",
@@ -131,7 +131,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 85,
+      "urgency": 76,
       "urgencyLevel": "haute"
     },
     {
@@ -149,7 +149,105 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 82,
+      "urgency": 74,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "amburha",
+      "title": "Chagall et le cirque : derrière les couleurs vives,  une histoire de deuil et d'exil",
+      "summary": "__ L’ESSENTIEL Classé « artiste dégénéré » par les nazis en 1935, Chagall, originaire de l’ex-Empire russe, obtient la nationalité française mais est finalement contraint à l’exil aux États-Unis en 1941 lorsque la France est occupée. Dans l’œuvre du peintre, le thème du cirque est omniprésent : enfant, Chagall était fa",
+      "link": "https://theconversation.com/chagall-et-le-cirque-derriere-les-couleurs-vives-une-histoire-de-deuil-et-dexil-298918",
+      "image": "https://images.theconversation.com/files/773914/original/file-20261124-62-dmibi4.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=237&amp;fit=clip",
+      "publishedAt": "2026-12-29T15:19:31.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [
+        "classe"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aeye8eh",
+      "title": "Notre cerveau ne mesure pas le temps avec une seule horloge interne, mais grâce à l’activité collective de milliers de neurones",
+      "summary": "Le cerveau peut-il coder le temps ? Daniele Levis Pelusi/unsplash, CC BY L’ESSENTIEL Les chercheurs ont observé chez des souris des neurones dont l’activité augmentait ou diminuait après chaque stimulus, avant de revenir progressivement à leur niveau de base. Ces neurones retrouvaient leur activité initiale à des vites",
+      "link": "https://theconversation.com/notre-cerveau-ne-mesure-pas-le-temps-avec-une-seule-horloge-interne-mais-grace-a-lactivite-collective-de-milliers-de-neurones-298810",
+      "image": "https://images.theconversation.com/files/777427/original/file-20261209-90-7z3etn.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C4000%2C2666&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-29T15:24:10.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "ax9eg7m",
+      "title": "Ventes d’œufs, de rouge à lèvres, de caleçons : ces indicateurs loufoques qui décrivent l’état du monde",
+      "summary": "Un économiste a expliqué les récessions en étudiant les ventes de sous-vêtements masculins car les premiers éléments impactés par une baisse de pouvoir d’achat sont les éléments invisibles. Plusieurs indicateurs basés sur les objets du quotidien permettent de décoder l'état du monde avant les statistiques officielles. ",
+      "link": "https://theconversation.com/ventes-doeufs-de-rouge-a-levres-de-calecons-ces-indicateurs-loufoques-qui-decrivent-letat-du-monde-290355",
+      "image": "https://images.theconversation.com/files/757016/original/file-20260831-50-aco9ku.jpg?ixlib=rb-4.1.1&amp;rect=0%2C249%2C4500%2C3000&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-29T15:23:23.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a3ct8t2",
+      "title": "Poutine pourrait-il frapper un pays de l’OTAN d’ici à 2030 ?",
+      "summary": "L’ESSENTIEL Même si Vladimir Poutine écarte l’idée d’une attaque contre tout pays européen, les inquiétudes vont bon train dans les pays de l’Alliance, où l’on se souvient encore que le dirigeant russe promettait de ne pas envahir l’Ukraine juste avant de le faire. Le contexte pourrait être propice dans les prochaines ",
+      "link": "https://theconversation.com/poutine-pourrait-il-frapper-un-pays-de-lotan-dici-a-2030-299458",
+      "image": "https://counter.theconversation.com/content/299458/count.gif",
+      "publishedAt": "2026-12-29T15:22:47.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a6j1a69",
+      "title": "L’ONU prépare une convention historique pour une fiscalité mondiale plus juste",
+      "summary": "L’ESSENTIEL Les règles fiscales mondiales favorisent l’évasion fiscale des multinationales et des grandes fortunes. L’ONU prépare un traité pour instaurer une coopération fiscale plus démocratique et mieux répartir l’imposition des bénéfices des multinationales. Les négociations doivent aboutir en 2027 ou 2028, malgré ",
+      "link": "https://theconversation.com/lonu-prepare-une-convention-historique-pour-une-fiscalite-mondiale-plus-juste-298177",
+      "image": "https://counter.theconversation.com/content/298177/count.gif",
+      "publishedAt": "2026-12-29T15:22:20.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "akuoyw",
+      "title": "Pourquoi est-il si difficile de prévoir le futur des océans ?",
+      "summary": "L’ESSENTIEL Les océans subissent des changements profonds et rapides sous l’effet du réchauffement climatique. Pour prédire leur trajectoire, il faut d’abord comprendre le fonctionnement actuel des écosystèmes marins. Les modèles numériques, en tant que petits laboratoires virtuels, ont un rôle précieux à jouer, pour l",
+      "link": "https://theconversation.com/pourquoi-est-il-si-difficile-de-prevoir-le-futur-des-oceans-294827",
+      "image": "https://images.theconversation.com/files/775963/original/file-20261203-76-92k028.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-29T15:21:34.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 72,
       "urgencyLevel": "haute"
     },
     {
@@ -167,8 +265,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a4ykfhf",
@@ -185,8 +283,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "afx6w27",
@@ -201,8 +299,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a1igr4a",
@@ -217,8 +315,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ajar3c",
@@ -233,8 +331,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "as1cmei",
@@ -249,8 +347,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a29x44u",
@@ -265,8 +363,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a1hbz45",
@@ -283,7 +381,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 69,
+      "urgency": 62,
       "urgencyLevel": "moyenne"
     },
     {
@@ -299,7 +397,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 69,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -317,7 +415,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 65,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -333,23 +431,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 65,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aekjd2c",
-      "title": "Plus de 90 ans après sa publication, que reste-t-il de la « Théorie générale » de Keynes ?",
-      "summary": "L’ESSENTIEL En février 1936, John Maynard Keynes (1883-1946) publie la Théorie générale de l’emploi, de l’intérêt et de la monnaie. L’économiste britannique y promeut notamment l’intervention active de l’État afin de relancer la consommation et l’investissement. Au moment où le chef de l’État a affiché sa volonté d’ins",
-      "link": "https://theconversation.com/plus-de-90-ans-apres-sa-publication-que-reste-t-il-de-la-theorie-generale-de-keynes-297539",
-      "image": "https://counter.theconversation.com/content/297539/count.gif",
-      "publishedAt": "2026-12-28T10:04:50.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 63,
+      "urgency": 59,
       "urgencyLevel": "moyenne"
     },
     {
@@ -365,7 +447,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 59,
+      "urgency": 52,
       "urgencyLevel": "moyenne"
     },
     {
@@ -381,7 +463,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -397,7 +479,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -415,7 +497,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 55,
+      "urgency": 49,
       "urgencyLevel": "moyenne"
     },
     {
@@ -431,7 +513,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 55,
+      "urgency": 49,
       "urgencyLevel": "moyenne"
     },
     {
@@ -447,7 +529,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 55,
+      "urgency": 49,
       "urgencyLevel": "moyenne"
     },
     {
@@ -463,7 +545,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 55,
+      "urgency": 49,
       "urgencyLevel": "moyenne"
     },
     {
@@ -479,7 +561,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 55,
+      "urgency": 49,
       "urgencyLevel": "moyenne"
     },
     {
@@ -495,7 +577,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 55,
+      "urgency": 49,
       "urgencyLevel": "moyenne"
     },
     {
@@ -511,88 +593,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 55,
+      "urgency": 49,
       "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "acazp0r",
-      "title": "Et si l'industrie française apprenait de l'armée à se protéger des pénuries ?",
-      "summary": "L’ESSENTIEL Pour protéger une usine de pénurie sans tout stocker, il faut trier ce qui compte le plus. Une recherche menée avec une PME iséroise et un officier de l’Armée de terre rappelle l’importance de garder le matériel disponible à tout moment. Après la logique du « juste-à-temps », bienvenue dans l’ère du « juste",
-      "link": "https://theconversation.com/et-si-lindustrie-francaise-apprenait-de-larmee-a-se-proteger-des-penuries-293731",
-      "image": "https://images.theconversation.com/files/767686/original/file-20261022-50-nwy8m4.png?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-28T12:27:57.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 55,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aklgpyx",
-      "title": "Quatre idées reçues sur les requins dont le cinéma n’arrive pas à se débarrasser",
-      "summary": "L’ESSENTIEL Les films, des Dents de la mer au Monde de Nemo, façonnent notre perception des requins et entretiennent des idées fausses sur leur comportement. Les requins ne chassent pas les humains. Les morsures, très rares, peuvent notamment résulter d’une confusion avec leurs proies habituelles. Présentés comme des p",
-      "link": "https://theconversation.com/quatre-idees-recues-sur-les-requins-dont-le-cinema-narrive-pas-a-se-debarrasser-298796",
-      "image": "https://counter.theconversation.com/content/298796/count.gif",
-      "publishedAt": "2026-12-28T12:26:19.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 55,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ap7cxkx",
-      "title": "Pendant que le monde regarde l’Ukraine et l’Iran, ces trois conflits frontaliers pourraient éclater en 2027",
-      "summary": "L’ESSENTIEL Le retour des guerres entre États rend les escarmouches frontalières plus dangereuses : trois zones peu médiatisées pourraient basculer en 2027. Thaïlande-Cambodge et Arménie-Azerbaïdjan restent bloqués sur des frontières héritées et des accords de paix fragiles. Au Sahel, l’expansion djihadiste au Burkina ",
-      "link": "https://theconversation.com/pendant-que-le-monde-regarde-lukraine-et-liran-ces-trois-conflits-frontaliers-pourraient-eclater-en-2027-299634",
-      "image": "https://counter.theconversation.com/content/299634/count.gif",
-      "publishedAt": "2026-12-27T09:35:33.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 38,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "amnm78a",
-      "title": "Une femme enterrée en France il y a 23 000 ans portait de l’ADN sibérien, signe de contacts à longue distance pendant la période glaciaire",
-      "summary": "Aurochs, chevaux et cerfs peints sur une paroi de la grotte de Lascaux, en Dordogne. EU/Wikimedia Commons, domaine public, CC BY L’ESSENTIEL L’ADN d’une femme morte il y a 23 000 ans dans le sud-ouest de la France révèle des origines en partie sibériennes, à 6 900 km de là. Au plus fort de la glaciation, les population",
-      "link": "https://theconversation.com/une-femme-enterree-en-france-il-y-a-23-000-ans-portait-de-ladn-siberien-signe-de-contacts-a-longue-distance-pendant-la-periode-glaciaire-299633",
-      "image": "https://images.theconversation.com/files/780246/original/file-20261227-62-ymaklk.jpg?ixlib=rb-4.1.1&amp;rect=6%2C0%2C707%2C471&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-27T09:25:22.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 37,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "aa2z37w",
-      "title": "Forêts du bassin du Congo : comment leur éviter le sort que les incendies ont réservé à l’Amazonie",
-      "summary": "L’ESSENTIEL En Afrique centrale, le bassin du Congo reste pour l’instant le puits de carbone tropical le plus important qui subsiste. La Cuvette centrale stocke environ 30 milliards de tonnes de carbone, l’équivalent de près de trois ans d’émissions humaines. L’Appel de Belém, en 2025, fixe l’objectif de mettre fin à l",
-      "link": "https://theconversation.com/forets-du-bassin-du-congo-comment-leur-eviter-le-sort-que-les-incendies-ont-reserve-a-lamazonie-298792",
-      "image": "https://images.theconversation.com/files/775130/original/file-20261130-62-rlm7jz.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-26T14:58:55.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 29,
-      "urgencyLevel": "basse"
     },
     {
       "id": "ac24ku3",
@@ -627,7 +629,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 5,
+      "urgency": 4,
       "urgencyLevel": "basse"
     },
     {
