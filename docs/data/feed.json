@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:01:15.725Z",
+  "generatedAt": "2026-12-30T13:42:04.357Z",
   "themes": [
     {
       "id": "education-medias",
@@ -131,8 +131,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ampwm7x",
@@ -149,7 +149,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 69,
+      "urgency": 62,
       "urgencyLevel": "moyenne"
     },
     {
@@ -167,7 +167,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -183,7 +183,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -199,7 +199,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -215,7 +215,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -231,7 +231,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -247,7 +247,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 66,
+      "urgency": 58,
       "urgencyLevel": "moyenne"
     },
     {
@@ -265,7 +265,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -283,7 +283,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -299,7 +299,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -315,7 +315,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -331,7 +331,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -347,7 +347,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -363,7 +363,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 54,
       "urgencyLevel": "moyenne"
     },
     {
@@ -381,23 +381,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aytc2ro",
-      "title": "Cybersécurité : plusieurs académies suspendent leurs services numériques pendant les vacances",
-      "summary": "Messageries professionnelles inaccessibles, démarches administratives bloquées, applications pédagogiques indisponibles… Plusieurs académies connaissent des perturbations informatiques depuis le début des vacances de Noël, révèle le site spécialisé FrenchBreaches. Des services numériques L’article Cybersécurité : plusi",
-      "link": "https://www.cafepedagogique.net/2026/12/29/cybersecurite-plusieurs-academies-suspendent-leurs-services-numeriques-pendant-les-vacances/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/08/attaque-cybersecurite-300x240.png",
-      "publishedAt": "2026-12-29T04:38:42.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 56,
+      "urgency": 53,
       "urgencyLevel": "moyenne"
     },
     {
@@ -415,7 +399,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 55,
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -431,7 +415,23 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 55,
+      "urgency": 50,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "aytc2ro",
+      "title": "Cybersécurité : plusieurs académies suspendent leurs services numériques pendant les vacances",
+      "summary": "Messageries professionnelles inaccessibles, démarches administratives bloquées, applications pédagogiques indisponibles… Plusieurs académies connaissent des perturbations informatiques depuis le début des vacances de Noël, révèle le site spécialisé FrenchBreaches. Des services numériques L’article Cybersécurité : plusi",
+      "link": "https://www.cafepedagogique.net/2026/12/29/cybersecurite-plusieurs-academies-suspendent-leurs-services-numeriques-pendant-les-vacances/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/08/attaque-cybersecurite-300x240.png",
+      "publishedAt": "2026-12-29T04:38:42.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 48,
+      "relevanceLevel": "moyenne",
+      "urgency": 50,
       "urgencyLevel": "moyenne"
     },
     {
@@ -447,39 +447,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 48,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a49mc5l",
-      "title": "Cuba : l’attaque de Trump n’est pas une surprise après des mois de pression économique et politique",
-      "summary": "L’ESSENTIEL L’attaque états-unienne contre Cuba n’est pas une surprise, car Washington estime depuis environ un an que le gouvernement de l’île doit changer. Depuis le début de 2026, le blocus pétrolier a entraîné une baisse de 12 % du produit intérieur brut cubain, alors que l’inflation dépasse 30 %. L’attaque rend le",
-      "link": "https://theconversation.com/cuba-lattaque-de-trump-nest-pas-une-surprise-apres-des-mois-de-pression-economique-et-politique-299650",
-      "image": "https://counter.theconversation.com/content/299650/count.gif",
-      "publishedAt": "2026-12-28T14:01:03.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 46,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a4y3shg",
-      "title": "Quiz - Prendre de « bonnes résolutions », une tradition vieille de 4000 ans",
-      "summary": "Enluminure représentant le banquet du paon, milieu du XVe siècle. Le Livre des conquêtes et faits d’Alexandre, Paris, musée du Petit-Palais, folio 86 recto Les bonnes résolutions sont-elles une tradition récente ou remontent-elles à plusieurs millénaires ? À travers les siècles, les sociétés ont imaginé différentes faç",
-      "link": "https://theconversation.com/quiz-prendre-de-bonnes-resolutions-une-tradition-vieille-de-4000-ans-299649",
-      "image": "https://images.theconversation.com/files/780305/original/file-20261228-62-g0a1mx.jpg?ixlib=rb-4.1.1&amp;rect=0%2C45%2C1920%2C1279&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-28T13:49:53.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -497,7 +465,39 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 45,
+      "urgency": 40,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a49mc5l",
+      "title": "Cuba : l’attaque de Trump n’est pas une surprise après des mois de pression économique et politique",
+      "summary": "L’ESSENTIEL L’attaque états-unienne contre Cuba n’est pas une surprise, car Washington estime depuis environ un an que le gouvernement de l’île doit changer. Depuis le début de 2026, le blocus pétrolier a entraîné une baisse de 12 % du produit intérieur brut cubain, alors que l’inflation dépasse 30 %. L’attaque rend le",
+      "link": "https://theconversation.com/cuba-lattaque-de-trump-nest-pas-une-surprise-apres-des-mois-de-pression-economique-et-politique-299650",
+      "image": "https://counter.theconversation.com/content/299650/count.gif",
+      "publishedAt": "2026-12-28T14:01:03.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 40,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a4y3shg",
+      "title": "Quiz - Prendre de « bonnes résolutions », une tradition vieille de 4000 ans",
+      "summary": "Enluminure représentant le banquet du paon, milieu du XVe siècle. Le Livre des conquêtes et faits d’Alexandre, Paris, musée du Petit-Palais, folio 86 recto Les bonnes résolutions sont-elles une tradition récente ou remontent-elles à plusieurs millénaires ? À travers les siècles, les sociétés ont imaginé différentes faç",
+      "link": "https://theconversation.com/quiz-prendre-de-bonnes-resolutions-une-tradition-vieille-de-4000-ans-299649",
+      "image": "https://images.theconversation.com/files/780305/original/file-20261228-62-g0a1mx.jpg?ixlib=rb-4.1.1&amp;rect=0%2C45%2C1920%2C1279&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-28T13:49:53.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -513,7 +513,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 45,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -529,7 +529,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 45,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -545,7 +545,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 45,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -561,7 +561,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 45,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -577,7 +577,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 45,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -593,7 +593,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 45,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -629,7 +629,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 4,
+      "urgency": 3,
       "urgencyLevel": "basse"
     },
     {
@@ -645,7 +645,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 4,
+      "urgency": 3,
       "urgencyLevel": "basse"
     },
     {
@@ -661,7 +661,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 4,
+      "urgency": 3,
       "urgencyLevel": "basse"
     },
     {
@@ -677,7 +677,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 4,
+      "urgency": 3,
       "urgencyLevel": "basse"
     },
     {
@@ -693,7 +693,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 4,
+      "urgency": 3,
       "urgencyLevel": "basse"
     }
   ]
