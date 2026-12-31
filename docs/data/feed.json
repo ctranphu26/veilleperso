@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:55:19.441Z",
+  "generatedAt": "2026-12-31T23:10:22.838Z",
   "themes": [
     {
       "id": "education-medias",
@@ -131,7 +131,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 86,
+      "urgency": 77,
       "urgencyLevel": "haute"
     },
     {
@@ -147,8 +147,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 76,
-      "urgencyLevel": "haute"
+      "urgency": 67,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a2m9l96",
@@ -163,8 +163,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 75,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aj5cu1d",
@@ -182,8 +182,8 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 73,
-      "urgencyLevel": "haute"
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "af20mlf",
@@ -200,7 +200,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 68,
+      "urgency": 61,
       "urgencyLevel": "moyenne"
     },
     {
@@ -218,7 +218,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -234,7 +234,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -250,7 +250,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -266,7 +266,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -282,7 +282,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -298,7 +298,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -314,7 +314,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 48,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -332,7 +332,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 42,
       "urgencyLevel": "moyenne"
     },
     {
@@ -350,88 +350,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "aeye8eh",
-      "title": "Notre cerveau ne mesure pas le temps avec une seule horloge interne, mais grâce à l’activité collective de milliers de neurones",
-      "summary": "Le cerveau peut-il coder le temps ? Daniele Levis Pelusi/unsplash, CC BY L’ESSENTIEL Les chercheurs ont observé chez des souris des neurones dont l’activité augmentait ou diminuait après chaque stimulus, avant de revenir progressivement à leur niveau de base. Ces neurones retrouvaient leur activité initiale à des vites",
-      "link": "https://theconversation.com/notre-cerveau-ne-mesure-pas-le-temps-avec-une-seule-horloge-interne-mais-grace-a-lactivite-collective-de-milliers-de-neurones-298810",
-      "image": "https://images.theconversation.com/files/777427/original/file-20261209-90-7z3etn.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C4000%2C2666&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-29T15:24:10.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "ax9eg7m",
-      "title": "Ventes d’œufs, de rouge à lèvres, de caleçons : ces indicateurs loufoques qui décrivent l’état du monde",
-      "summary": "Un économiste a expliqué les récessions en étudiant les ventes de sous-vêtements masculins car les premiers éléments impactés par une baisse de pouvoir d’achat sont les éléments invisibles. Plusieurs indicateurs basés sur les objets du quotidien permettent de décoder l'état du monde avant les statistiques officielles. ",
-      "link": "https://theconversation.com/ventes-doeufs-de-rouge-a-levres-de-calecons-ces-indicateurs-loufoques-qui-decrivent-letat-du-monde-290355",
-      "image": "https://images.theconversation.com/files/757016/original/file-20260831-50-aco9ku.jpg?ixlib=rb-4.1.1&amp;rect=0%2C249%2C4500%2C3000&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-29T15:23:23.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a3ct8t2",
-      "title": "Poutine pourrait-il frapper un pays de l’OTAN d’ici à 2030 ?",
-      "summary": "L’ESSENTIEL Même si Vladimir Poutine écarte l’idée d’une attaque contre tout pays européen, les inquiétudes vont bon train dans les pays de l’Alliance, où l’on se souvient encore que le dirigeant russe promettait de ne pas envahir l’Ukraine juste avant de le faire. Le contexte pourrait être propice dans les prochaines ",
-      "link": "https://theconversation.com/poutine-pourrait-il-frapper-un-pays-de-lotan-dici-a-2030-299458",
-      "image": "https://counter.theconversation.com/content/299458/count.gif",
-      "publishedAt": "2026-12-29T15:22:47.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a6j1a69",
-      "title": "L’ONU prépare une convention historique pour une fiscalité mondiale plus juste",
-      "summary": "L’ESSENTIEL Les règles fiscales mondiales favorisent l’évasion fiscale des multinationales et des grandes fortunes. L’ONU prépare un traité pour instaurer une coopération fiscale plus démocratique et mieux répartir l’imposition des bénéfices des multinationales. Les négociations doivent aboutir en 2027 ou 2028, malgré ",
-      "link": "https://theconversation.com/lonu-prepare-une-convention-historique-pour-une-fiscalite-mondiale-plus-juste-298177",
-      "image": "https://counter.theconversation.com/content/298177/count.gif",
-      "publishedAt": "2026-12-29T15:22:20.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "akuoyw",
-      "title": "Pourquoi est-il si difficile de prévoir le futur des océans ?",
-      "summary": "L’ESSENTIEL Les océans subissent des changements profonds et rapides sous l’effet du réchauffement climatique. Pour prédire leur trajectoire, il faut d’abord comprendre le fonctionnement actuel des écosystèmes marins. Les modèles numériques, en tant que petits laboratoires virtuels, ont un rôle précieux à jouer, pour l",
-      "link": "https://theconversation.com/pourquoi-est-il-si-difficile-de-prevoir-le-futur-des-oceans-294827",
-      "image": "https://images.theconversation.com/files/775963/original/file-20261203-76-92k028.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
-      "publishedAt": "2026-12-29T15:21:34.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 41,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a1hbz45",
@@ -448,8 +368,88 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 36,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "aeye8eh",
+      "title": "Notre cerveau ne mesure pas le temps avec une seule horloge interne, mais grâce à l’activité collective de milliers de neurones",
+      "summary": "Le cerveau peut-il coder le temps ? Daniele Levis Pelusi/unsplash, CC BY L’ESSENTIEL Les chercheurs ont observé chez des souris des neurones dont l’activité augmentait ou diminuait après chaque stimulus, avant de revenir progressivement à leur niveau de base. Ces neurones retrouvaient leur activité initiale à des vites",
+      "link": "https://theconversation.com/notre-cerveau-ne-mesure-pas-le-temps-avec-une-seule-horloge-interne-mais-grace-a-lactivite-collective-de-milliers-de-neurones-298810",
+      "image": "https://images.theconversation.com/files/777427/original/file-20261209-90-7z3etn.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C4000%2C2666&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-29T15:24:10.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 36,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "ax9eg7m",
+      "title": "Ventes d’œufs, de rouge à lèvres, de caleçons : ces indicateurs loufoques qui décrivent l’état du monde",
+      "summary": "Un économiste a expliqué les récessions en étudiant les ventes de sous-vêtements masculins car les premiers éléments impactés par une baisse de pouvoir d’achat sont les éléments invisibles. Plusieurs indicateurs basés sur les objets du quotidien permettent de décoder l'état du monde avant les statistiques officielles. ",
+      "link": "https://theconversation.com/ventes-doeufs-de-rouge-a-levres-de-calecons-ces-indicateurs-loufoques-qui-decrivent-letat-du-monde-290355",
+      "image": "https://images.theconversation.com/files/757016/original/file-20260831-50-aco9ku.jpg?ixlib=rb-4.1.1&amp;rect=0%2C249%2C4500%2C3000&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-29T15:23:23.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 36,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "a3ct8t2",
+      "title": "Poutine pourrait-il frapper un pays de l’OTAN d’ici à 2030 ?",
+      "summary": "L’ESSENTIEL Même si Vladimir Poutine écarte l’idée d’une attaque contre tout pays européen, les inquiétudes vont bon train dans les pays de l’Alliance, où l’on se souvient encore que le dirigeant russe promettait de ne pas envahir l’Ukraine juste avant de le faire. Le contexte pourrait être propice dans les prochaines ",
+      "link": "https://theconversation.com/poutine-pourrait-il-frapper-un-pays-de-lotan-dici-a-2030-299458",
+      "image": "https://counter.theconversation.com/content/299458/count.gif",
+      "publishedAt": "2026-12-29T15:22:47.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 36,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "a6j1a69",
+      "title": "L’ONU prépare une convention historique pour une fiscalité mondiale plus juste",
+      "summary": "L’ESSENTIEL Les règles fiscales mondiales favorisent l’évasion fiscale des multinationales et des grandes fortunes. L’ONU prépare un traité pour instaurer une coopération fiscale plus démocratique et mieux répartir l’imposition des bénéfices des multinationales. Les négociations doivent aboutir en 2027 ou 2028, malgré ",
+      "link": "https://theconversation.com/lonu-prepare-une-convention-historique-pour-une-fiscalite-mondiale-plus-juste-298177",
+      "image": "https://counter.theconversation.com/content/298177/count.gif",
+      "publishedAt": "2026-12-29T15:22:20.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 36,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "akuoyw",
+      "title": "Pourquoi est-il si difficile de prévoir le futur des océans ?",
+      "summary": "L’ESSENTIEL Les océans subissent des changements profonds et rapides sous l’effet du réchauffement climatique. Pour prédire leur trajectoire, il faut d’abord comprendre le fonctionnement actuel des écosystèmes marins. Les modèles numériques, en tant que petits laboratoires virtuels, ont un rôle précieux à jouer, pour l",
+      "link": "https://theconversation.com/pourquoi-est-il-si-difficile-de-prevoir-le-futur-des-oceans-294827",
+      "image": "https://images.theconversation.com/files/775963/original/file-20261203-76-92k028.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip",
+      "publishedAt": "2026-12-29T15:21:34.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 36,
+      "urgencyLevel": "basse"
     },
     {
       "id": "apx3rga",
@@ -466,7 +466,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -484,7 +484,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -500,7 +500,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -516,7 +516,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -532,7 +532,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -548,7 +548,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -564,7 +564,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 38,
+      "urgency": 33,
       "urgencyLevel": "basse"
     },
     {
@@ -580,7 +580,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 35,
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -596,7 +596,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 26,
       "urgencyLevel": "basse"
     },
     {
@@ -612,7 +612,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 25,
       "urgencyLevel": "basse"
     },
     {
@@ -628,7 +628,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 29,
+      "urgency": 25,
       "urgencyLevel": "basse"
     },
     {
@@ -646,7 +646,7 @@
       ],
       "relevance": 77,
       "relevanceLevel": "haute",
-      "urgency": 3,
+      "urgency": 2,
       "urgencyLevel": "basse"
     },
     {
