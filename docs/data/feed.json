@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:17:17.165Z",
+  "generatedAt": "2026-12-31T05:05:38.504Z",
   "themes": [
     {
       "id": "education-medias",
@@ -133,7 +133,7 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 81,
+      "urgency": 76,
       "urgencyLevel": "haute"
     },
     {
@@ -151,8 +151,8 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "ahnkx6v",
@@ -167,8 +167,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "amg88cb",
@@ -183,8 +183,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "a6qp1ai",
@@ -199,8 +199,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "anc7co3",
@@ -215,8 +215,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "anrigjd",
@@ -231,8 +231,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 66,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "aqjdt21",
@@ -247,7 +247,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 57,
+      "urgency": 53,
       "urgencyLevel": "moyenne"
     },
     {
@@ -265,7 +265,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 55,
+      "urgency": 52,
       "urgencyLevel": "moyenne"
     },
     {
@@ -283,7 +283,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -299,7 +299,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -315,7 +315,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -331,7 +331,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -347,7 +347,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 51,
+      "urgency": 47,
       "urgencyLevel": "moyenne"
     },
     {
@@ -362,42 +362,6 @@
       "themeId": "enseignement",
       "keywords": [],
       "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 51,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "apx3rga",
-      "title": "Lu You, le lettré chinois du XIIe siècle qui interrogeait la vie intérieure de son chat",
-      "summary": "Détail d’une peinture sur soie de 1124 de l’empereur Huizong des Song, Représentation de chats et de papillons en vol. National Palace Museum, Taipei, CC BY-SA, CC BY L’ESSENTIEL Au XIIe siècle, le poète chinois Lu You a composé plus de 9 000 poèmes, dont trois adressés à son chat. À la différence d’autres lettrés de s",
-      "link": "https://theconversation.com/lu-you-le-lettre-chinois-du-xiie-siecle-qui-interrogeait-la-vie-interieure-de-son-chat-297921",
-      "image": "https://images.theconversation.com/files/775067/original/file-20261110-78-hgeau4.png?ixlib=rb-4.1.1&amp;rect=0%2C0%2C1964%2C1309&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-29T09:47:20.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "représentation"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 47,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "a4ykfhf",
-      "title": "Comment la démonologie médiévale a inventé les pratiques de conversion",
-      "summary": "Une représentation de l’homosexualité tirée de la Bible moralisée de Vienne, du XIIIᵉ siècle. Bibliothèque nationale d’Autriche, Vienne / Wikimedia Commons, domaine public, CC BY L’ESSENTIEL Au XIᵉ siècle, le cardinal Pierre Damien attribuait le désir entre hommes aux démons et prescrivait de l’étouffer par le dégoût, ",
-      "link": "https://theconversation.com/comment-la-demonologie-medievale-a-invente-les-pratiques-de-conversion-298941",
-      "image": "https://images.theconversation.com/files/777743/original/file-20261118-64-62a1om.jpg?ixlib=rb-4.1.1&amp;rect=617%2C0%2C1245%2C830&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-29T09:46:06.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "représentation"
-      ],
-      "relevance": 56,
       "relevanceLevel": "moyenne",
       "urgency": 47,
       "urgencyLevel": "moyenne"
@@ -417,7 +381,43 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 44,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "apx3rga",
+      "title": "Lu You, le lettré chinois du XIIe siècle qui interrogeait la vie intérieure de son chat",
+      "summary": "Détail d’une peinture sur soie de 1124 de l’empereur Huizong des Song, Représentation de chats et de papillons en vol. National Palace Museum, Taipei, CC BY-SA, CC BY L’ESSENTIEL Au XIIe siècle, le poète chinois Lu You a composé plus de 9 000 poèmes, dont trois adressés à son chat. À la différence d’autres lettrés de s",
+      "link": "https://theconversation.com/lu-you-le-lettre-chinois-du-xiie-siecle-qui-interrogeait-la-vie-interieure-de-son-chat-297921",
+      "image": "https://images.theconversation.com/files/775067/original/file-20261110-78-hgeau4.png?ixlib=rb-4.1.1&amp;rect=0%2C0%2C1964%2C1309&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-29T09:47:20.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "représentation"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 43,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "a4ykfhf",
+      "title": "Comment la démonologie médiévale a inventé les pratiques de conversion",
+      "summary": "Une représentation de l’homosexualité tirée de la Bible moralisée de Vienne, du XIIIᵉ siècle. Bibliothèque nationale d’Autriche, Vienne / Wikimedia Commons, domaine public, CC BY L’ESSENTIEL Au XIᵉ siècle, le cardinal Pierre Damien attribuait le désir entre hommes aux démons et prescrivait de l’étouffer par le dégoût, ",
+      "link": "https://theconversation.com/comment-la-demonologie-medievale-a-invente-les-pratiques-de-conversion-298941",
+      "image": "https://images.theconversation.com/files/777743/original/file-20261118-64-62a1om.jpg?ixlib=rb-4.1.1&amp;rect=617%2C0%2C1245%2C830&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-29T09:46:06.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "représentation"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -433,7 +433,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -449,7 +449,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -465,7 +465,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -481,7 +481,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -497,7 +497,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 47,
+      "urgency": 43,
       "urgencyLevel": "moyenne"
     },
     {
@@ -513,7 +513,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 44,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
     },
     {
@@ -529,7 +529,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 37,
+      "urgency": 34,
       "urgencyLevel": "basse"
     },
     {
@@ -545,7 +545,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 35,
+      "urgency": 32,
       "urgencyLevel": "basse"
     },
     {
@@ -561,7 +561,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 35,
+      "urgency": 32,
       "urgencyLevel": "basse"
     },
     {
@@ -577,7 +577,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 35,
+      "urgency": 32,
       "urgencyLevel": "basse"
     },
     {
@@ -593,7 +593,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 35,
+      "urgency": 32,
       "urgencyLevel": "basse"
     },
     {
