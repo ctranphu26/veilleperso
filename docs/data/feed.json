@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:29:25.034Z",
+  "generatedAt": "2027-01-01T14:31:37.027Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,72 @@
   "count": 35,
   "items": [
     {
+      "id": "avay1m7",
+      "title": "Il y a 100 000 ans, des humains gagnaient l’Arabie, avant de s’y éteindre",
+      "summary": "Le plateau du Nejd dans le Dhofar, au sud d’Oman. J. I. Rose, ARDUQ project., Fourni par l'auteur L’ESSENTIEL Des outils de pierre découverts dans le sud d’Oman montrent que des groupes d'Homo sapiens ont quitté l’Afrique il y a 110 000 à 95 000 ans, bien avant la grande migration qui a donné naissance aux populations ",
+      "link": "https://theconversation.com/il-y-a-100-000-ans-des-humains-gagnaient-larabie-avant-de-sy-eteindre-299642",
+      "image": "https://images.theconversation.com/files/780278/original/file-20261119-64-vnhc9d.jpg?ixlib=rb-4.1.1&amp;rect=310%2C0%2C3350%2C2233&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2027-01-01T12:38:58.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "inclusion",
+      "keywords": [
+        "migration"
+      ],
+      "relevance": 56,
+      "relevanceLevel": "moyenne",
+      "urgency": 78,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "ajkz7rv",
+      "title": "Un des requins les plus rares du monde redécouvert sur YouTube après 100 ans de mystère",
+      "summary": "L’auteur a repéré pour la première fois l’espèce perdue dans cette vidéo. Genie Fishing Channel/YouTube , CC BY-SA L’ESSENTIEL Connu par un seul spécimen de 1902, ce requin a été filmé vivant à Oman et au Koweït. Les vidéos de pêcheurs et de plongeurs révèlent ses regroupements, ses plages en eau peu profonde et ses ré",
+      "link": "https://theconversation.com/un-des-requins-les-plus-rares-du-monde-redecouvert-sur-youtube-apres-100-ans-de-mystere-299703",
+      "image": "https://images.theconversation.com/files/780495/original/file-20261216-62-wkjt86.jpeg?ixlib=rb-4.1.1&amp;rect=543%2C152%2C2533%2C1688&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2027-01-01T12:40:32.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 78,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "aujwgv6",
+      "title": "L’histoire méconnue de la guerre bactériologique contre les lapins d’Australie, qui s’est retournée contre la France",
+      "summary": "Des chasseurs de lapins en 1947 Mitchell Library, State Library of New South Wales. Courtesy ACP Magazines Ltd. L’ESSENTIEL En 1950, le virus de la myxomatose échappé d’un essai australien a tué environ 90 % des 600 millions de lapins du pays. Relâché en France en 1952, il a ravagé les lapins d’Europe et fait disparaît",
+      "link": "https://theconversation.com/lhistoire-meconnue-de-la-guerre-bacteriologique-contre-les-lapins-daustralie-qui-sest-retournee-contre-la-france-299685",
+      "image": "https://images.theconversation.com/files/780441/original/file-20261215-62-x4tfv6.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C3863%2C2575&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2027-01-01T12:39:59.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 78,
+      "urgencyLevel": "haute"
+    },
+    {
+      "id": "a18qplr",
+      "title": "10 000 mercenaires grecs perdus au cœur de l’Empire perse : le récit de Xénophon cartographié",
+      "summary": "La retraite des Dix Mille à la bataille de Cunaxa, par Jean-Adrien Guignet (1843). Jean-Adrien Guignet / Wikimedia Commons, domaine public, CC BY L’ESSENTIEL En 401 av. J.-C., 10 000 mercenaires grecs se retrouvent perdus au cœur de l’Empire perse après la mort de Cyrus le Jeune à Cunaxa. Xénophon raconte leur retraite",
+      "link": "https://theconversation.com/10-000-mercenaires-grecs-perdus-au-coeur-de-lempire-perse-le-recit-de-xenophon-cartographie-299640",
+      "image": "https://images.theconversation.com/files/780269/original/file-20261216-62-7m962i.jpg?ixlib=rb-4.1.1&amp;rect=154%2C0%2C1566%2C1044&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2027-01-01T12:39:29.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 78,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "a7ms2l5",
       "title": "Parcoursup : une cyberattaque revendiquée, plus de 2 millions d’enregistrements en fuite",
       "summary": "À moins de trois semaines de l’ouverture des inscriptions sur Parcoursup, la plateforme est visée par une revendication de cyberattaque. Ce jeudi 31 décembre 2026, le site spécialisé Cyberattaque.org révèle L’article Parcoursup : une cyberattaque revendiquée, plus de 2 millions d’enregistrements en fuite est apparu en ",
@@ -131,8 +197,8 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 71,
-      "urgencyLevel": "haute"
+      "urgency": 64,
+      "urgencyLevel": "moyenne"
     },
     {
       "id": "amwnj7y",
@@ -147,7 +213,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 61,
+      "urgency": 53,
       "urgencyLevel": "moyenne"
     },
     {
@@ -163,7 +229,25 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 60,
+      "urgency": 53,
+      "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "af20mlf",
+      "title": "Maroc : les stéréotypes sexistes, un obstacle aux droits des femmes à l’heure de la réforme du Code de la famille",
+      "summary": "L’ESSENTIEL Malgré des progrès, les Marocaines restent confrontées à des inégalités persistantes sur le marché du travail et dans l’accès aux postes à responsabilité. Les stéréotypes sexistes demeurent prégnants, comme le montre une récente enquête. La réforme du Code de la famille pourrait favoriser l’égalité entre le",
+      "link": "https://theconversation.com/maroc-les-stereotypes-sexistes-un-obstacle-aux-droits-des-femmes-a-lheure-de-la-reforme-du-code-de-la-famille-297861",
+      "image": "https://counter.theconversation.com/content/297861/count.gif",
+      "publishedAt": "2026-12-30T15:15:34.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "education-medias",
+      "keywords": [
+        "stéréotype"
+      ],
+      "relevance": 79,
+      "relevanceLevel": "haute",
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -182,25 +266,7 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 58,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "af20mlf",
-      "title": "Maroc : les stéréotypes sexistes, un obstacle aux droits des femmes à l’heure de la réforme du Code de la famille",
-      "summary": "L’ESSENTIEL Malgré des progrès, les Marocaines restent confrontées à des inégalités persistantes sur le marché du travail et dans l’accès aux postes à responsabilité. Les stéréotypes sexistes demeurent prégnants, comme le montre une récente enquête. La réforme du Code de la famille pourrait favoriser l’égalité entre le",
-      "link": "https://theconversation.com/maroc-les-stereotypes-sexistes-un-obstacle-aux-droits-des-femmes-a-lheure-de-la-reforme-du-code-de-la-famille-297861",
-      "image": "https://counter.theconversation.com/content/297861/count.gif",
-      "publishedAt": "2026-12-30T15:15:34.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "stéréotype"
-      ],
-      "relevance": 79,
-      "relevanceLevel": "haute",
-      "urgency": 56,
+      "urgency": 51,
       "urgencyLevel": "moyenne"
     },
     {
@@ -218,7 +284,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -234,7 +300,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -250,7 +316,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -266,7 +332,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -282,7 +348,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -298,7 +364,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 46,
+      "urgency": 41,
       "urgencyLevel": "moyenne"
     },
     {
@@ -314,8 +380,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 40,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "ampwm7x",
@@ -332,7 +398,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 39,
+      "urgency": 36,
       "urgencyLevel": "basse"
     },
     {
@@ -350,7 +416,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 34,
+      "urgency": 31,
       "urgencyLevel": "basse"
     },
     {
@@ -368,7 +434,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -384,7 +450,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -400,7 +466,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -416,7 +482,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -432,7 +498,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -448,7 +514,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -466,25 +532,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a4ykfhf",
-      "title": "Comment la démonologie médiévale a inventé les pratiques de conversion",
-      "summary": "Une représentation de l’homosexualité tirée de la Bible moralisée de Vienne, du XIIIᵉ siècle. Bibliothèque nationale d’Autriche, Vienne / Wikimedia Commons, domaine public, CC BY L’ESSENTIEL Au XIᵉ siècle, le cardinal Pierre Damien attribuait le désir entre hommes aux démons et prescrivait de l’étouffer par le dégoût, ",
-      "link": "https://theconversation.com/comment-la-demonologie-medievale-a-invente-les-pratiques-de-conversion-298941",
-      "image": "https://images.theconversation.com/files/777743/original/file-20261118-64-62a1om.jpg?ixlib=rb-4.1.1&amp;rect=617%2C0%2C1245%2C830&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-29T09:46:06.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "education-medias",
-      "keywords": [
-        "représentation"
-      ],
-      "relevance": 56,
-      "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 27,
       "urgencyLevel": "basse"
     },
     {
@@ -500,7 +548,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 27,
       "urgencyLevel": "basse"
     },
     {
@@ -516,7 +564,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 27,
       "urgencyLevel": "basse"
     },
     {
@@ -532,7 +580,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 27,
       "urgencyLevel": "basse"
     },
     {
@@ -548,23 +596,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 30,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a29x44u",
-      "title": "Quiz - Truffe : que savez-vous de son histoire sensorielle à l’époque moderne ?",
-      "summary": "Truffes entières et coupée, à la chair marbrée : planche issue des Coloured Figures of English Fungi or Mushrooms de James Sowerby (1801). James Sowerby, 1801/Internet Archive, domaine public, CC BY La truffe vit en symbiose avec les racines d’arbres appelés « truffiers », comme d’autres champignons mycorhiziens. Mais ",
-      "link": "https://theconversation.com/quiz-truffe-que-savez-vous-de-son-histoire-sensorielle-a-lepoque-moderne-299668",
-      "image": "https://images.theconversation.com/files/780378/original/file-20261229-62-85v7cd.jpg?ixlib=rb-4.1.1&amp;rect=0%2C194%2C1280%2C853&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-29T09:40:47.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 30,
+      "urgency": 27,
       "urgencyLevel": "basse"
     },
     {
@@ -580,7 +612,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 28,
+      "urgency": 25,
       "urgencyLevel": "basse"
     },
     {
@@ -596,39 +628,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 24,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a49mc5l",
-      "title": "Cuba : l’attaque de Trump n’est pas une surprise après des mois de pression économique et politique",
-      "summary": "L’ESSENTIEL L’attaque états-unienne contre Cuba n’est pas une surprise, car Washington estime depuis environ un an que le gouvernement de l’île doit changer. Depuis le début de 2026, le blocus pétrolier a entraîné une baisse de 12 % du produit intérieur brut cubain, alors que l’inflation dépasse 30 %. L’attaque rend le",
-      "link": "https://theconversation.com/cuba-lattaque-de-trump-nest-pas-une-surprise-apres-des-mois-de-pression-economique-et-politique-299650",
-      "image": "https://counter.theconversation.com/content/299650/count.gif",
-      "publishedAt": "2026-12-28T14:01:03.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 23,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "a4y3shg",
-      "title": "Quiz - Prendre de « bonnes résolutions », une tradition vieille de 4000 ans",
-      "summary": "Enluminure représentant le banquet du paon, milieu du XVe siècle. Le Livre des conquêtes et faits d’Alexandre, Paris, musée du Petit-Palais, folio 86 recto Les bonnes résolutions sont-elles une tradition récente ou remontent-elles à plusieurs millénaires ? À travers les siècles, les sociétés ont imaginé différentes faç",
-      "link": "https://theconversation.com/quiz-prendre-de-bonnes-resolutions-une-tradition-vieille-de-4000-ans-299649",
-      "image": "https://images.theconversation.com/files/780305/original/file-20261228-62-g0a1mx.jpg?ixlib=rb-4.1.1&amp;rect=0%2C45%2C1920%2C1279&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-28T13:49:53.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 23,
+      "urgency": 21,
       "urgencyLevel": "basse"
     },
     {
