@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:56:11.841Z",
+  "generatedAt": "2027-01-02T13:02:56.982Z",
   "themes": [
     {
       "id": "education-medias",
@@ -119,6 +119,26 @@
   "count": 35,
   "items": [
     {
+      "id": "ayz47k0",
+      "title": "Royaume-Uni : une école sans professeurs traditionnels arrive à Londres",
+      "summary": "Après les États-Unis, le Royaume-Uni. Le réseau privé Alpha School prépare son implantation à Londres en 2027, révèle The Guardian. Les apprentissages reposent sur des applications utilisant l’intelligence artificielle. Des L’article Royaume-Uni : une école sans professeurs traditionnels arrive à Londres est apparu en ",
+      "link": "https://www.cafepedagogique.net/2027/01/02/royaume-uni-une-ecole-sans-professeurs-traditionnels-arrive-a-londres/",
+      "image": "https://www.cafepedagogique.net/wp-content/uploads/2027/01/the-guardian-logo-300x164.jpeg",
+      "publishedAt": "2027-01-02T09:27:04.000Z",
+      "source": "Le Café pédagogique",
+      "sourceId": "cafe-pedagogique",
+      "themeId": "enseignement",
+      "keywords": [
+        "école",
+        "professeur",
+        "apprentissage"
+      ],
+      "relevance": 93,
+      "relevanceLevel": "haute",
+      "urgency": 76,
+      "urgencyLevel": "haute"
+    },
+    {
       "id": "avay1m7",
       "title": "Il y a 100 000 ans, des humains gagnaient l’Arabie, avant de s’y éteindre",
       "summary": "Le plateau du Nejd dans le Dhofar, au sud d’Oman. J. I. Rose, ARDUQ project., Fourni par l'auteur L’ESSENTIEL Des outils de pierre découverts dans le sud d’Oman montrent que des groupes d'Homo sapiens ont quitté l’Afrique il y a 110 000 à 95 000 ans, bien avant la grande migration qui a donné naissance aux populations ",
@@ -133,7 +153,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 63,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -149,7 +169,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 63,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -165,7 +185,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 63,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -181,7 +201,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 63,
+      "urgency": 56,
       "urgencyLevel": "moyenne"
     },
     {
@@ -197,23 +217,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 54,
-      "urgencyLevel": "moyenne"
-    },
-    {
-      "id": "amwnj7y",
-      "title": "Seconde main, amis, houmous et lettre au député : quatre résolutions réalistes et bonnes pour le climat",
-      "summary": "Arrêter l’avion d’un coup est difficile. Mieux vaut prendre la résolution de prendre le train quand c’est possible. Jaromir Chalabala / shutterstock L’ESSENTIEL Au Royaume-Uni, quatre adultes sur cinq disent avoir changé leurs habitudes pour l’environnement, mais la volonté s’épuise quand la résolution repose sur la pr",
-      "link": "https://theconversation.com/seconde-main-amis-houmous-et-lettre-au-depute-quatre-resolutions-realistes-et-bonnes-pour-le-climat-299683",
-      "image": "https://images.theconversation.com/files/780434/original/file-20251212-63-u4o9q7.jpg?ixlib=rb-4.1.1&amp;rect=506%2C0%2C5470%2C3646&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-31T10:20:38.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 44,
+      "urgency": 49,
       "urgencyLevel": "moyenne"
     },
     {
@@ -231,8 +235,24 @@
       ],
       "relevance": 79,
       "relevanceLevel": "haute",
-      "urgency": 43,
+      "urgency": 40,
       "urgencyLevel": "moyenne"
+    },
+    {
+      "id": "amwnj7y",
+      "title": "Seconde main, amis, houmous et lettre au député : quatre résolutions réalistes et bonnes pour le climat",
+      "summary": "Arrêter l’avion d’un coup est difficile. Mieux vaut prendre la résolution de prendre le train quand c’est possible. Jaromir Chalabala / shutterstock L’ESSENTIEL Au Royaume-Uni, quatre adultes sur cinq disent avoir changé leurs habitudes pour l’environnement, mais la volonté s’épuise quand la résolution repose sur la pr",
+      "link": "https://theconversation.com/seconde-main-amis-houmous-et-lettre-au-depute-quatre-resolutions-realistes-et-bonnes-pour-le-climat-299683",
+      "image": "https://images.theconversation.com/files/780434/original/file-20251212-63-u4o9q7.jpg?ixlib=rb-4.1.1&amp;rect=506%2C0%2C5470%2C3646&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-31T10:20:38.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 39,
+      "urgencyLevel": "basse"
     },
     {
       "id": "a2m9l96",
@@ -247,8 +267,8 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 43,
-      "urgencyLevel": "moyenne"
+      "urgency": 38,
+      "urgencyLevel": "basse"
     },
     {
       "id": "aj5cu1d",
@@ -266,8 +286,8 @@
       ],
       "relevance": 64,
       "relevanceLevel": "moyenne",
-      "urgency": 42,
-      "urgencyLevel": "moyenne"
+      "urgency": 37,
+      "urgencyLevel": "basse"
     },
     {
       "id": "aebz0kc",
@@ -284,7 +304,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -300,7 +320,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -316,7 +336,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -332,7 +352,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -348,39 +368,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 33,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "anrigjd",
-      "title": "Patrons, prophètes, entraîneurs et rois : que vaut le livre de Jared Diamond sur le leadership ?",
-      "summary": "Depuis un balcon de Whitehall, à Londres, Winston Churchill salue la foule le 8 mai 1945, jour de la victoire en Europe. W. G. Horton/Imperial War Museums, domaine public, CC BY L’ESSENTIEL Pour mesurer le poids d’un dirigeant, Jared Diamond rejoue le passé sans lui : ce « test d’Hamlet » amuse l’esprit, mais aucune so",
-      "link": "https://theconversation.com/patrons-prophetes-entraineurs-et-rois-que-vaut-le-livre-de-jared-diamond-sur-le-leadership-296659",
-      "image": "https://images.theconversation.com/files/778128/original/file-20261212-62-cwb2ux.jpg?ixlib=rb-4.1.1&amp;rect=0%2C205%2C1782%2C1188&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publishedAt": "2026-12-30T15:12:40.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 33,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "aqjdt21",
-      "title": "Universités contre riverains : de l’Oxford médiéval à Columbia, une querelle séculaire",
-      "summary": "L’ESSENTIEL Depuis avril 2024 et les manifestations pour Gaza, le campus new-yorkais de Columbia est fermé au public. Les heurts entre ville et université remontent au Moyen Âge : à Oxford, au XIVe siècle, une dispute de taverne a dégénéré en bagarre. Aux États-Unis, les universités qui placent la responsabilité civiqu",
-      "link": "https://theconversation.com/universites-contre-riverains-de-loxford-medieval-a-columbia-une-querelle-seculaire-297885",
-      "image": "https://counter.theconversation.com/content/297885/count.gif",
-      "publishedAt": "2026-12-29T09:47:00.000Z",
-      "source": "The Conversation (FR)",
-      "sourceId": "the-conversation-fr",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 50,
-      "relevanceLevel": "moyenne",
-      "urgency": 32,
+      "urgency": 30,
       "urgencyLevel": "basse"
     },
     {
@@ -398,7 +386,39 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 31,
+      "urgency": 29,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "anrigjd",
+      "title": "Patrons, prophètes, entraîneurs et rois : que vaut le livre de Jared Diamond sur le leadership ?",
+      "summary": "Depuis un balcon de Whitehall, à Londres, Winston Churchill salue la foule le 8 mai 1945, jour de la victoire en Europe. W. G. Horton/Imperial War Museums, domaine public, CC BY L’ESSENTIEL Pour mesurer le poids d’un dirigeant, Jared Diamond rejoue le passé sans lui : ce « test d’Hamlet » amuse l’esprit, mais aucune so",
+      "link": "https://theconversation.com/patrons-prophetes-entraineurs-et-rois-que-vaut-le-livre-de-jared-diamond-sur-le-leadership-296659",
+      "image": "https://images.theconversation.com/files/778128/original/file-20261212-62-cwb2ux.jpg?ixlib=rb-4.1.1&amp;rect=0%2C205%2C1782%2C1188&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publishedAt": "2026-12-30T15:12:40.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 29,
+      "urgencyLevel": "basse"
+    },
+    {
+      "id": "aqjdt21",
+      "title": "Universités contre riverains : de l’Oxford médiéval à Columbia, une querelle séculaire",
+      "summary": "L’ESSENTIEL Depuis avril 2024 et les manifestations pour Gaza, le campus new-yorkais de Columbia est fermé au public. Les heurts entre ville et université remontent au Moyen Âge : à Oxford, au XIVe siècle, une dispute de taverne a dégénéré en bagarre. Aux États-Unis, les universités qui placent la responsabilité civiqu",
+      "link": "https://theconversation.com/universites-contre-riverains-de-loxford-medieval-a-columbia-une-querelle-seculaire-297885",
+      "image": "https://counter.theconversation.com/content/297885/count.gif",
+      "publishedAt": "2026-12-29T09:47:00.000Z",
+      "source": "The Conversation (FR)",
+      "sourceId": "the-conversation-fr",
+      "themeId": "enseignement",
+      "keywords": [],
+      "relevance": 50,
+      "relevanceLevel": "moyenne",
+      "urgency": 29,
       "urgencyLevel": "basse"
     },
     {
@@ -416,7 +436,7 @@
       ],
       "relevance": 55,
       "relevanceLevel": "moyenne",
-      "urgency": 27,
+      "urgency": 25,
       "urgencyLevel": "basse"
     },
     {
@@ -434,7 +454,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 24,
+      "urgency": 21,
       "urgencyLevel": "basse"
     },
     {
@@ -450,7 +470,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 24,
+      "urgency": 21,
       "urgencyLevel": "basse"
     },
     {
@@ -466,7 +486,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 24,
+      "urgency": 21,
       "urgencyLevel": "basse"
     },
     {
@@ -482,7 +502,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 24,
+      "urgency": 21,
       "urgencyLevel": "basse"
     },
     {
@@ -498,7 +518,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 24,
+      "urgency": 21,
       "urgencyLevel": "basse"
     },
     {
@@ -514,7 +534,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 24,
+      "urgency": 21,
       "urgencyLevel": "basse"
     },
     {
@@ -532,7 +552,7 @@
       ],
       "relevance": 56,
       "relevanceLevel": "moyenne",
-      "urgency": 22,
+      "urgency": 19,
       "urgencyLevel": "basse"
     },
     {
@@ -548,7 +568,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 22,
+      "urgency": 19,
       "urgencyLevel": "basse"
     },
     {
@@ -564,7 +584,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 22,
+      "urgency": 19,
       "urgencyLevel": "basse"
     },
     {
@@ -580,7 +600,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 22,
+      "urgency": 19,
       "urgencyLevel": "basse"
     },
     {
@@ -596,7 +616,7 @@
       "keywords": [],
       "relevance": 50,
       "relevanceLevel": "moyenne",
-      "urgency": 22,
+      "urgency": 19,
       "urgencyLevel": "basse"
     },
     {
@@ -612,7 +632,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 20,
+      "urgency": 18,
       "urgencyLevel": "basse"
     },
     {
@@ -628,7 +648,7 @@
       "keywords": [],
       "relevance": 48,
       "relevanceLevel": "moyenne",
-      "urgency": 17,
+      "urgency": 15,
       "urgencyLevel": "basse"
     },
     {
@@ -674,22 +694,6 @@
       "link": "https://www.cafepedagogique.net/2026/12/21/selection-de-5-films-a-voir-durant-ces-vacances/",
       "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/12/affiche-carmen-220x300.jpeg",
       "publishedAt": "2026-12-21T05:00:13.000Z",
-      "source": "Le Café pédagogique",
-      "sourceId": "cafe-pedagogique",
-      "themeId": "enseignement",
-      "keywords": [],
-      "relevance": 48,
-      "relevanceLevel": "moyenne",
-      "urgency": 1,
-      "urgencyLevel": "basse"
-    },
-    {
-      "id": "aetzko5",
-      "title": "5 expos à voir pendant ces vacances de Noël",
-      "summary": "Découvrez les conseils de Béatrice Flammang, notre spécialiste culture pour ces vacances de fin d’année Quatre siècles d’histoire et de gastronomie à Chambord, jusqu’au 24 janvier 2027 Le château L’article 5 expos à voir pendant ces vacances de Noël est apparu en premier sur Le Café pédagogique.",
-      "link": "https://www.cafepedagogique.net/2026/12/21/5-expos-a-voir-pendant-ces-vacances-de-noel/",
-      "image": "https://www.cafepedagogique.net/wp-content/uploads/2026/09/Les-festins-de-Chambord-300x169.png.webp",
-      "publishedAt": "2026-12-21T04:35:49.000Z",
       "source": "Le Café pédagogique",
       "sourceId": "cafe-pedagogique",
       "themeId": "enseignement",
